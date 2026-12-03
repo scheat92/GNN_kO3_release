@@ -1,0 +1,26 @@
+Dataset: 432 molecules, ECFP r=2 2048 bits
+
+### XGBoost: nested CV (5 outer x Optuna 60 trials) ...
+  fold 1: inner-CV R2=0.475
+  fold 2: inner-CV R2=0.493
+  fold 3: inner-CV R2=0.474
+  fold 4: inner-CV R2=0.450
+  fold 5: inner-CV R2=0.485
+  -> nested-CV  R2=0.511  RMSE=1.693  MAE=1.263
+  final best params (full-data inner-CV R2=0.494): {'n_estimators': 600, 'learning_rate': 0.105081699744618, 'max_depth': 3, 'min_child_weight': 2, 'subsample': 0.7861043273535979, 'colsample_bytree': 0.6906187171160686, 'reg_lambda': 0.0028508542613145836, 'reg_alpha': 0.7381848480411185, 'gamma': 0.00030719452816610227}
+
+### RandomForest: nested CV (5 outer x Optuna 60 trials) ...
+  fold 1: inner-CV R2=0.378
+  fold 2: inner-CV R2=0.377
+  fold 3: inner-CV R2=0.324
+  fold 4: inner-CV R2=0.342
+  fold 5: inner-CV R2=0.369
+  -> nested-CV  R2=0.380  RMSE=1.907  MAE=1.443
+  final best params (full-data inner-CV R2=0.399): {'n_estimators': 1200, 'max_depth': 27, 'min_samples_leaf': 2, 'min_samples_split': 2, 'max_features': 0.5}
+
+=== ECFP tuned performance (nested CV, unbiased) ===
+       Model  nestedCV_R2  nestedCV_RMSE  nestedCV_MAE
+     XGBoost        0.511          1.693         1.263
+RandomForest        0.380          1.907         1.443
+
+Saved outputs to: /home/weilu/GNN_kO3/Benchmark/ECFP_baseline

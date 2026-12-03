@@ -1,0 +1,12 @@
+FG_ID,FG_Name,Tier,N_compounds,Frac_NonReactive
+16,Aromatic_C_fallback,D,50,0.794
+17,Carbonyl_Generic,D,27,0.429
+27,Amide,D,14,0.222
+21,Halogenated_C,D,14,0.222
+20,Ether,D,8,0.127
+29,Carboxylic_Acid_Neutral,D,5,0.079
+8,5MR_Thiazole_like,E,3,0.048
+19,Alcohol_Aliphatic,D,3,0.048
+18,Carboxylate,D,2,0.032
+7,Aniline_like_fallback,E,1,0.016
+28,Nitro,D,1,0.016

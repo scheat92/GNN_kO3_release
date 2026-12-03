@@ -1,0 +1,12 @@
+{
+  "attn_dropout": 0.01911355380113756,
+  "batch_size": 32,
+  "feature_dropout": 0.05406244540413737,
+  "gat_hidden1": 25.0,
+  "gat_hidden2": 102.0,
+  "heads1": 2,
+  "heads2": 6,
+  "hidden1": 499.0,
+  "hidden2": 238.0,
+  "lr": 0.002766661196897116
+}

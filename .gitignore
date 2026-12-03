@@ -1,0 +1,32 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*:Zone.Identifier
+~$*
+
+# External code (KANO is cloned here or pointed to via $KANO_DIR)
+external/
+
+# ── results/: only light-weight summaries are versioned ────────────────────
+# Heavy artefacts (trained weights, per-atom attributions, per-compound
+# renderings, KANO split caches) are archived on Zenodo instead.
+results/**/fold_models/
+results/**/fold_norms/
+results/**/fold_scalers/
+results/**/fold_meta/
+results/**/shap_raw_peratom/
+results/**/ig_raw_peratom/
+results/**/*_individual_all_compounds_*/
+results/**/splits/
+results/**/tabular_features/
+results/**/*.pth
+results/**/*.pt
+results/**/*.pkl
+results/**/*.npy
+results/**/*.npz
+results/**/*.bak
+# SHAP/IG-derived SME (superseded by true SME; producing script not shipped) and FG diagnostics
+results/**/sme_results/shap/
+results/**/sme_results/ig/
+results/**/verify_fg_assignments/

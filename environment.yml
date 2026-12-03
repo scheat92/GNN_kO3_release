@@ -1,0 +1,29 @@
+# Versions are those used to produce the published results (Python 3.9).
+# Install PyTorch / PyG wheels matching your CUDA version if you need GPU training.
+name: gnn_ko3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - openbabel=3.1.1
+  - pip
+  - pip:
+      - rdkit==2025.9.2
+      - torch==2.4.1
+      - torch_geometric==2.6.1
+      - numpy==2.0.1
+      - pandas==2.3.1
+      - scipy==1.13.1
+      - scikit-learn==1.6.1
+      - hyperopt==0.2.7
+      - matplotlib==3.9.4
+      - seaborn==0.13.2
+      - openpyxl==3.1.5
+      - networkx==3.2.1
+      - pillow==11.3.0
+      # fingerprint baselines (models/baselines)
+      - xgboost==2.1.4
+      - optuna==4.9.0
+      # SI table builders (figures/Table_*)
+      - python-docx==1.2.0
+      - pypandoc==1.17

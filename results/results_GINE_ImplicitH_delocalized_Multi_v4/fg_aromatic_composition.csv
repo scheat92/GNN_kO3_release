@@ -1,0 +1,9 @@
+FG_Cohort,N_Total,N_Aromatic,N_NonAromatic,Frac_Aromatic,Example_NonAromatic_Compounds
+Alkene,77,8,69,0.104,"1,2-dibromoethene, 2-acetamidoacrylic acid, 2-hexenoic acid (anion), acrylic acid (anion), acrylonitrile"
+Alkylamine,77,11,66,0.143,"N-nitrosodimethylamine, Methionine, 1,4-Diazabicyclo[2.2.2]octane, 1,4-Diazabicyclo[2.2.2]octane (monoprotonated), 1-Methylpyrrolidine"
+Aliphatic S,30,11,19,0.367,"Molinate, thioacetic acid, bis(2-Hydroxyethyl)disulfide, Glutathione (protonated), S-ethyl-N,N-dipropylthiocarbamate"
+Non-reactive,63,50,13,0.794,"N,N-dimethylacetamide, N,N-dimethylformamide, Ammonia, Dimethyl sulfoxide, Methanesulfinate"
+Phenol/Phenoxide,64,64,0,1.0,
+Aryl Ether,26,26,0,1.0,
+Arylamine,55,55,0,1.0,
+e⁻-rich Hetarom.,39,39,0,1.0,

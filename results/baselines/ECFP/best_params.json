@@ -1,0 +1,26 @@
+{
+  "XGBoost": {
+    "best_params": {
+      "n_estimators": 600,
+      "learning_rate": 0.105081699744618,
+      "max_depth": 3,
+      "min_child_weight": 2,
+      "subsample": 0.7861043273535979,
+      "colsample_bytree": 0.6906187171160686,
+      "reg_lambda": 0.0028508542613145836,
+      "reg_alpha": 0.7381848480411185,
+      "gamma": 0.00030719452816610227
+    },
+    "inner_cv_r2": 0.493843307112609
+  },
+  "RandomForest": {
+    "best_params": {
+      "n_estimators": 1200,
+      "max_depth": 27,
+      "min_samples_leaf": 2,
+      "min_samples_split": 2,
+      "max_features": 0.5
+    },
+    "inner_cv_r2": 0.39935135112332243
+  }
+}

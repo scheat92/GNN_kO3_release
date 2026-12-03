@@ -1,0 +1,64 @@
+SampleIdx,Compound,FG_class,logk_obs,SMILES,N_detected_FGs,Detected_FGs,Reactive_FGs,TierDE_FGs,Is_Aromatic
+57,"1,3H-Thymine (anion)",Non-reactive,6.477121353149414,Cc1c[n-]c(=O)[nH]c1=O,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+242,Methanesulfinate,Non-reactive,6.301030158996582,CS(=O)[O-],0,—,—,—,False
+386,thioacetate,Non-reactive,6.176091194152832,CC(=O)[S-],1,Carbonyl_Generic,—,Carbonyl_Generic,False
+40,pyrrole,Non-reactive,6.130035877227783,C1=CNC=C1,2,"5MR_Thiazole_like, Aromatic_C_fallback",—,"5MR_Thiazole_like, Aromatic_C_fallback",True
+110,3H-5-Chlorouracil (anion),Non-reactive,6.113943576812744,O=c1[n-]cc(Cl)c(=O)[nH]1,2,"Aromatic_C_fallback, Halogenated_C",—,"Aromatic_C_fallback, Halogenated_C",True
+109,3H-5-Chlorouracil (anion),Non-reactive,6.113943576812744,O=c1[nH]cc(Cl)c(=O)[n-]1,2,"Aromatic_C_fallback, Halogenated_C",—,"Aromatic_C_fallback, Halogenated_C",True
+55,"1,3-H Uracil (anion)",Non-reactive,5.963788032531738,O=c1cc[n-]c(=O)[nH]1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+54,"1,3-H Uracil (anion)",Non-reactive,5.963788032531738,O=c1cc[nH]c(=O)[n-]1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+111,3H-6-Methyluracil (anion),Non-reactive,5.778151035308838,Cc1cc(=O)[n-]c(=O)[nH]1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+56,"1,3H-Thymine",Non-reactive,4.623249053955078,CC1=CNC(=O)NC1=O,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+29,vinylene carbonate,Non-reactive,4.414973258972168,C1=COC(=O)O1,2,"5MR_Thiazole_like, Aromatic_C_fallback",—,"5MR_Thiazole_like, Aromatic_C_fallback",True
+265,Orotic acid,Non-reactive,3.770852088928223,C1=C(NC(=O)NC1=O)C(=O)O,3,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",—,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",True
+144,5-Chlorouracil,Non-reactive,3.633468389511108,C1=C(C(=O)NC(=O)N1)Cl,2,"Aromatic_C_fallback, Halogenated_C",—,"Aromatic_C_fallback, Halogenated_C",True
+51,"1,3,5-Trimethylbenzene",Non-reactive,2.84509801864624,CC1=CC(=CC(=C1)C)C,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+58,"1,3H-Uracil",Non-reactive,2.812913417816162,C1=CNC(=O)NC1=O,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+396,3-butynoic acid (monoanion),Non-reactive,2.792391777038574,C#CCC(=O)[O-],2,"Carbonyl_Generic, Carboxylate",—,"Carbonyl_Generic, Carboxylate",False
+49,"1,2,3-Trimethylbenzene",Non-reactive,2.602060079574585,CC1=C(C(=CC=C1)C)C,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+429,acetone oxime,Non-reactive,2.409425973892212,CC(=NO)C,0,—,—,—,False
+35,imidazole (protonated),Non-reactive,2.28024435043335,c1c[nH+]c[nH]1,2,"5MR_Thiazole_like, Aromatic_C_fallback",—,"5MR_Thiazole_like, Aromatic_C_fallback",True
+395,3-butynoic acid,Non-reactive,2.255272388458252,C#CCC(=O)O,2,"Carbonyl_Generic, Carboxylic_Acid_Neutral",—,"Carbonyl_Generic, Carboxylic_Acid_Neutral",False
+391,2-ethylnylbenzaldehyde,Non-reactive,2.204119920730591,C#CC1=CC=CC=C1C=O,2,"Aromatic_C_fallback, Carbonyl_Generic",—,"Aromatic_C_fallback, Carbonyl_Generic",True
+233,Isoproturon,Non-reactive,2.149219036102295,CC(C)C1=CC=C(C=C1)NC(=O)N(C)C,3,"Aromatic_C_fallback, Carbonyl_Generic, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Amide",True
+278,p-Xylene,Non-reactive,2.146127939224243,CC1=CC=C(C=C1)C,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+149,6-Methyluracil,Non-reactive,2.146127939224243,CC1=CC(=O)NC(=O)N1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+219,Galaxolide,Non-reactive,2.146127939224243,CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C,2,"Aromatic_C_fallback, Ether",—,"Aromatic_C_fallback, Ether",True
+253,m-Xylene,Non-reactive,1.973127841949463,CC1=CC(=CC=C1)C,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+267,o-Xylene,Non-reactive,1.954242467880249,CC1=CC=CC=C1C,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+186,Chlorotoluron,Non-reactive,1.698969960212708,CC1=C(C=C(C=C1)NC(=O)N(C)C)Cl,4,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",True
+161,Ammonia,Non-reactive,1.301030039787292,N,1,Aniline_like_fallback,—,Aniline_like_fallback,False
+207,Diuron,Non-reactive,1.167317390441895,CN(C)C(=O)NC1=CC(=C(C=C1)Cl)Cl,4,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",True
+295,Toluene,Non-reactive,1.146128058433533,CC1=CC=CC=C1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+215,Ethylbenzene,Non-reactive,1.146128058433533,CCC1=CC=CC=C1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+232,Isopropylbenzene,Non-reactive,1.041392683982849,CC(C)C1=CC=CC=C1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+228,Ibuprofen,Non-reactive,0.9822712540626526,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,3,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",—,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",True
+296,Tonalide,Non-reactive,0.9030900001525879,CC1CC(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)(C)C,2,"Aromatic_C_fallback, Carbonyl_Generic",—,"Aromatic_C_fallback, Carbonyl_Generic",True
+202,Dimethyl sulfoxide,Non-reactive,0.9030900001525879,CS(=O)C,0,—,—,—,False
+394,3-butyn-1-ol,Non-reactive,0.6930230855941772,C#CCCO,1,Alcohol_Aliphatic,—,Alcohol_Aliphatic,False
+158,Alachlor,Non-reactive,0.5314789414405823,CCC1=C(C(=CC=C1)CC)N(COC)C(=O)CCl,5,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",True
+237,Linuron,Non-reactive,0.4771212637424469,CN(C(=O)NC1=CC(=C(C=C1)Cl)Cl)OC,4,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",True
+246,Metolachlor,Non-reactive,0.4771212637424469,CCC1=CC=CC(=C1N(C(C)COC)C(=O)CCl)C,5,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",True
+171,Benzaldehyde,Non-reactive,0.3979400098323822,C1=CC=C(C=C1)C=O,2,"Aromatic_C_fallback, Carbonyl_Generic",—,"Aromatic_C_fallback, Carbonyl_Generic",True
+428,acetochlor,Non-reactive,0.3783979117870331,CCC1=CC=CC(=C1N(COCC)C(=O)CCl)C,5,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether, Halogenated_C, Amide",True
+172,Benzene,Non-reactive,0.3010300099849701,C1=CC=CC=C1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+424,2-propanol,Non-reactive,0.2787536084651947,CC(O)C,1,Alcohol_Aliphatic,—,Alcohol_Aliphatic,False
+174,Benzoate (anion),Non-reactive,0.0791812464594841,O=C([O-])c1ccccc1,3,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylate",—,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylate",True
+22,Methyl benzoate,Non-reactive,0.04139268398284912,COC(=O)c1ccccc1,3,"Aromatic_C_fallback, Carbonyl_Generic, Ether",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether",True
+244,Methylbenzoate,Non-reactive,0.04139268398284912,COC(=O)C1=CC=CC=C1,3,"Aromatic_C_fallback, Carbonyl_Generic, Ether",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether",True
+343,primidone,Non-reactive,0.0,CCC1(c2ccccc2)C(=O)NCNC1=O,3,"Aromatic_C_fallback, Carbonyl_Generic, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Amide",True
+23,"N,N-dimethylacetamide",Non-reactive,0.0,CC(=O)N(C)C,2,"Carbonyl_Generic, Amide",—,"Carbonyl_Generic, Amide",False
+276,Propachlor,Non-reactive,-0.02687214687466621,CC(C)N(C1=CC=CC=C1)C(=O)CCl,4,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",True
+197,Diazepam,Non-reactive,-0.1249387338757515,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,4,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide",True
+185,Chlorobenzene,Non-reactive,-0.1249387338757515,C1=CC=C(C=C1)Cl,2,"Aromatic_C_fallback, Halogenated_C",—,"Aromatic_C_fallback, Halogenated_C",True
+52,"1,3-Dichlorobenzene",Non-reactive,-0.2441251426935196,C1=CC(=CC(=C1)Cl)Cl,2,"Aromatic_C_fallback, Halogenated_C",—,"Aromatic_C_fallback, Halogenated_C",True
+356,2-methyloxazoline,Non-reactive,-0.3010300099849701,CC1=NCCO1,1,Ether,—,Ether,False
+427,1-propanol,Non-reactive,-0.4317982792854309,CCCO,1,Alcohol_Aliphatic,—,Alcohol_Aliphatic,False
+24,"N,N-dimethylformamide",Non-reactive,-0.6197887659072876,CN(C)C=O,2,"Carbonyl_Generic, Amide",—,"Carbonyl_Generic, Amide",False
+173,Benzene sulfonate (anion),Non-reactive,-0.6382721662521362,O=S(=O)([O-])c1ccccc1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
+201,Diethyl-o-phthalate,Non-reactive,-0.8538719415664673,CCOC(=O)C1=CC=CC=C1C(=O)OCC,3,"Aromatic_C_fallback, Carbonyl_Generic, Ether",—,"Aromatic_C_fallback, Carbonyl_Generic, Ether",True
+331,"N,N'-Diethyltoluamide",Non-reactive,-0.9208187460899353,CCN(CC)C(=O)c1cccc(C)c1,3,"Aromatic_C_fallback, Carbonyl_Generic, Amide",—,"Aromatic_C_fallback, Carbonyl_Generic, Amide",True
+261,Nitrobenzene,Non-reactive,-1.045757532119751,C1=CC=C(C=C1)[N+](=O)[O-],2,"Aromatic_C_fallback, Nitro",—,"Aromatic_C_fallback, Nitro",True
+21,ketoprofen,Non-reactive,-1.136344790458679,CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O,3,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",—,"Aromatic_C_fallback, Carbonyl_Generic, Carboxylic_Acid_Neutral",True
+160,Amidotrizoic acid,Non-reactive,-1.301030039787292,CC(=O)NC1=C(C(=C(C(=C1I)C(=O)O)I)NC(=O)C)I,5,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide, Carboxylic_Acid_Neutral",—,"Aromatic_C_fallback, Carbonyl_Generic, Halogenated_C, Amide, Carboxylic_Acid_Neutral",True
+279,Pyridine (protonated),Non-reactive,-2.0,c1cc[nH+]cc1,1,Aromatic_C_fallback,—,Aromatic_C_fallback,True
