@@ -1,0 +1,5 @@
+model,outer_fold,epochs,inner_rmse,selected
+GINE_full,3,80,2.170766976362775,False
+GINE_full,3,160,1.5377241681901588,True
+GINE_graph,3,80,2.2530280149511284,False
+GINE_graph,3,160,1.363431885131452,True

@@ -1,0 +1,86 @@
+[
+  {
+    "wang_id": 451,
+    "compound": "geosmin",
+    "CID": 29746,
+    "SMILES": "C[C@H]1CCC[C@@]2([C@@]1(CCCC2)O)C",
+    "InChIKey": "JLPUXFOGCDVKGO-TUAOUCFPSA-N"
+  },
+  {
+    "wang_id": 459,
+    "compound": "2-methylisoborneol",
+    "CID": 11062802,
+    "SMILES": "C[C@@]12CC[C@@H](C1(C)C)C[C@@]2(C)O",
+    "InChIKey": "LFYXNXGVLGKVCJ-FBIMIBRVSA-N"
+  },
+  {
+    "wang_id": 119,
+    "compound": "levofloxacin",
+    "CID": 149096,
+    "SMILES": "C[C@H]1COC2=C3N1C=C(C(=O)C3=CC(=C2N4CCN(CC4)C)F)C(=O)O",
+    "InChIKey": "GSDSWSVVBLHKDQ-JTQLQIEISA-N"
+  },
+  {
+    "wang_id": 122,
+    "compound": "norfloxacin",
+    "CID": 4539,
+    "SMILES": "CCN1C=C(C(=O)C2=CC(=C(C=C21)N3CCNCC3)F)C(=O)O",
+    "InChIKey": "OGJPXUAPXNRGGI-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 37,
+    "compound": "3,4-bis(hydroxymethyl)furan",
+    "CID": 84477,
+    "SMILES": "C1=C(C(=CO1)CO)CO",
+    "InChIKey": "RNKXUVJWMOMTHV-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 40,
+    "compound": "furfuryl alcohol",
+    "CID": 7361,
+    "SMILES": "C1=COC(=C1)CO",
+    "InChIKey": "XPFVYQJUAUNWIW-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 27,
+    "compound": "diethyl vinylphosphonate",
+    "CID": 69629,
+    "SMILES": "CCOP(=O)(C=C)OCC",
+    "InChIKey": "DREPONDJUKIQLX-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 49,
+    "compound": "isoprene",
+    "CID": 6557,
+    "SMILES": "CC(=C)C=C",
+    "InChIKey": "RRHGJUQNOFWUDK-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 57,
+    "compound": "methacrolein",
+    "CID": 6562,
+    "SMILES": "CC(=C)C=O",
+    "InChIKey": "STNJBCKSHOAVAJ-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 66,
+    "compound": "methyl vinyl ketone",
+    "CID": 6570,
+    "SMILES": "CC(=O)C=C",
+    "InChIKey": "FUSUHKVFWTUUBE-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 437,
+    "compound": "1-butanol",
+    "CID": 263,
+    "SMILES": "CCCCO",
+    "InChIKey": "LRHPLDYGYMQRHN-UHFFFAOYSA-N"
+  },
+  {
+    "wang_id": 476,
+    "compound": "tetrahydrofuran",
+    "CID": 8028,
+    "SMILES": "C1CCOC1",
+    "InChIKey": "WYURNTSHIVDZCO-UHFFFAOYSA-N"
+  }
+]

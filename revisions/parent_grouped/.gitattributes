@@ -1,0 +1,3 @@
+# Preserve byte-level identities of archived inputs, manifests and checkpoint outputs.
+* -text
+*.md text eol=lf

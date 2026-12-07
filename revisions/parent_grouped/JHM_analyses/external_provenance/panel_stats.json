@@ -1,0 +1,112 @@
+[
+ {
+  "study": "Rath",
+  "conditions": 4,
+  "parents": 2,
+  "MAE": 1.5394896559344151,
+  "RMSE": 1.5553536401350385,
+  "bias": 1.5394896559344151,
+  "parent_macro_MAE": 1.5394896559344151,
+  "over100": 0,
+  "overpred": 4
+ },
+ {
+  "study": "Pryor",
+  "conditions": 5,
+  "parents": 2,
+  "MAE": 1.8630357096390244,
+  "RMSE": 1.912413336160387,
+  "bias": 1.8630357096390244,
+  "parent_macro_MAE": 1.91791546817513,
+  "over100": 2,
+  "overpred": 5
+ },
+ {
+  "study": "Tay",
+  "conditions": 12,
+  "parents": 4,
+  "MAE": 0.9046487152260703,
+  "RMSE": 0.9979516603726292,
+  "bias": 0.5752960256053338,
+  "parent_macro_MAE": 0.9046487152260703,
+  "over100": 0,
+  "overpred": 8
+ },
+ {
+  "study": "Hopkins",
+  "conditions": 4,
+  "parents": 3,
+  "MAE": 1.6859334346243406,
+  "RMSE": 1.841160824889947,
+  "bias": 1.6859334346243406,
+  "parent_macro_MAE": 1.5833525358174279,
+  "over100": 2,
+  "overpred": 4
+ },
+ {
+  "study": "Meyer",
+  "conditions": 15,
+  "parents": 15,
+  "MAE": 1.511103994698175,
+  "RMSE": 1.9446854202171155,
+  "bias": 1.1880648986943756,
+  "parent_macro_MAE": 1.511103994698175,
+  "over100": 6,
+  "overpred": 12
+ },
+ {
+  "study": "Real",
+  "conditions": 15,
+  "parents": 3,
+  "MAE": 0.49422080908896965,
+  "RMSE": 0.625658805544519,
+  "bias": 0.15279407757162283,
+  "parent_macro_MAE": 0.4942208090889697,
+  "over100": 0,
+  "overpred": 7
+ },
+ {
+  "study": "Sales-Alba",
+  "conditions": 1,
+  "parents": 1,
+  "MAE": 0.10401750753636423,
+  "RMSE": 0.10401750753636423,
+  "bias": -0.10401750753636423,
+  "parent_macro_MAE": 0.10401750753636423,
+  "over100": 0,
+  "overpred": 0
+ },
+ {
+  "study": "Original",
+  "conditions": 25,
+  "parents": 11,
+  "MAE": 1.3229062197257195,
+  "RMSE": 1.462511628054551,
+  "bias": 1.164816928707766,
+  "parent_macro_MAE": 1.3894057015068777,
+  "over100": 4,
+  "overpred": 21
+ },
+ {
+  "study": "Added",
+  "conditions": 31,
+  "parents": 18,
+  "MAE": 0.9736738569143075,
+  "RMSE": 1.4211487233502371,
+  "bias": 0.6454473269823745,
+  "parent_macro_MAE": 1.3415518988811999,
+  "over100": 6,
+  "overpred": 19
+ },
+ {
+  "study": "All scored",
+  "conditions": 56,
+  "parents": 29,
+  "MAE": 1.129581161740831,
+  "RMSE": 1.4397611475094303,
+  "bias": 0.8773087563240671,
+  "parent_macro_MAE": 1.359703341256457,
+  "over100": 10,
+  "overpred": 40
+ }
+]

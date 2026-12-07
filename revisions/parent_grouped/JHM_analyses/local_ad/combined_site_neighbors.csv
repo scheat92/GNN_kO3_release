@@ -1,0 +1,1510 @@
+fold,row_id,compound,state,query_parent,required_site_classes,qualifying_parents,rank,bottleneck_similarity,neighbor_parent,neighbor_compound,neighbor_row_id
+0,7,"3,4-Dihydroxycinnamic acid",encoded,QAIPRVGONGVQAS,carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,1,1,0.2647058823529412,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+0,7,"3,4-Dihydroxycinnamic acid",encoded,QAIPRVGONGVQAS,carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,1,2,0.0,,,
+0,7,"3,4-Dihydroxycinnamic acid",encoded,QAIPRVGONGVQAS,carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,1,3,0.0,,,
+0,11,4-(Methylsulfonyl)aniline,encoded,XJEVFFNOMKXBLU,f-:S:0:0 | neutral amine,1,1,0.041666666666666664,HDHLIWCXDDZUFH,irgarol,373.0
+0,11,4-(Methylsulfonyl)aniline,encoded,XJEVFFNOMKXBLU,f-:S:0:0 | neutral amine,1,2,0.0,,,
+0,11,4-(Methylsulfonyl)aniline,encoded,XJEVFFNOMKXBLU,f-:S:0:0 | neutral amine,1,3,0.0,,,
+0,23,"N,N-dimethylacetamide",encoded,FXHOOIRPVKKKFG,amide | f-:O:0:0,22,1,0.1724137931034483,OHLUUHNLEMFGTQ,N-methylacetamide (0),1210.0
+0,23,"N,N-dimethylacetamide",encoded,FXHOOIRPVKKKFG,amide | f-:O:0:0,22,2,0.15151515151515152,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,254.0
+0,23,"N,N-dimethylacetamide",encoded,FXHOOIRPVKKKFG,amide | f-:O:0:0,22,3,0.15151515151515152,RZVAJINKPMORJF,Acetaminophen,412.0
+0,25,N-nitrosodimethylamine,encoded,UMFJAHHVKNCGLG,f-:O:0:0,73,1,0.17647058823529413,WNYADZVDBIBLJJ,N-nitrosopyrrolidine,325.0
+0,25,N-nitrosodimethylamine,encoded,UMFJAHHVKNCGLG,f-:O:0:0,73,2,0.17647058823529413,ZMXDDKWLCZADIW,"N,N-dimethylformamide",24.0
+0,25,N-nitrosodimethylamine,encoded,UMFJAHHVKNCGLG,f-:O:0:0,73,3,0.10526315789473684,ACWQBUSCFPJUPN,trans-2-methyl-2-butenal,410.0
+0,33,Fumaric acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,1,0.4090909090909091,AFDXODALSZRGIH,4-Methoxycinnamic acid,128.0
+0,33,Fumaric acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,2,0.4090909090909091,TXXHDPDFNKHHGW,cis-cis-muconic acid,17.0
+0,33,Fumaric acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,3,0.4090909090909091,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+0,34,Fumaric acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:0:0 | nonaromatic alkene,2,1,0.4090909090909091,TXXHDPDFNKHHGW,"trans,trans-muconic acid (monoanion)",407.0
+0,34,Fumaric acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:0:0 | nonaromatic alkene,2,2,0.4090909090909091,WBYWAXJHAXSJNI,Cinnamic acid (anion),32.0
+0,34,Fumaric acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:0:0 | nonaromatic alkene,2,3,0.0,,,
+0,36,Maleic acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,1,0.4090909090909091,AFDXODALSZRGIH,4-Methoxycinnamic acid,128.0
+0,36,Maleic acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,2,0.4090909090909091,TXXHDPDFNKHHGW,cis-cis-muconic acid,17.0
+0,36,Maleic acid,encoded,VZCYOOQTPOCHFL,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,3,0.4090909090909091,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+0,37,maleic acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:-1:0 | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+0,37,maleic acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:-1:0 | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+0,37,maleic acid (dianion),encoded,VZCYOOQTPOCHFL,carboxylate | f-:O:-1:0 | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+0,39,Molinate,encoded,DEDOPGXGGQYYMW,amide | f-:S:0:0 | neutral divalent sulfur,5,1,0.21052631578947367,GUVLYNGULCJVDO,"S-ethyl-N,N-dipropylthiocarbamate",285.0
+0,39,Molinate,encoded,DEDOPGXGGQYYMW,amide | f-:S:0:0 | neutral divalent sulfur,5,2,0.0967741935483871,MDRSCZVLVWVUTC,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,379.0
+0,39,Molinate,encoded,DEDOPGXGGQYYMW,amide | f-:S:0:0 | neutral divalent sulfur,5,3,0.07142857142857142,UHXUZOCRWCRNSJ,Methomyl,374.0
+0,59,"1,4-Benzoquinone",encoded,AZQWKYJCGOJGHM,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.12121212121212122,VIKNJXKGJWUCNN,Norethindrone,262.0
+0,59,"1,4-Benzoquinone",encoded,AZQWKYJCGOJGHM,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.12121212121212122,WWYNJERNGUHSAO,Levonorgestrel,235.0
+0,59,"1,4-Benzoquinone",encoded,AZQWKYJCGOJGHM,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.1111111111111111,RJKFOVLPORLFTN,Progesterone,274.0
+0,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,IMNIMPAHZVJRPE,f-:N:0:0 | neutral amine,6,1,0.25,LNOQURRKNJKKBU,Ethyl N-piperazine carboxylate,214.0
+0,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,IMNIMPAHZVJRPE,f-:N:0:0 | neutral amine,6,2,0.2222222222222222,AVFZOVWCLRSYKC,1-Methylpyrrolidine,74.0
+0,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,IMNIMPAHZVJRPE,f-:N:0:0 | neutral amine,6,3,0.1111111111111111,YNAVUWVOSKDBBP,Morpholine,252.0
+0,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,IMNIMPAHZVJRPE,ammonium | f-:N:0:0 | neutral amine,0,1,0.0,,,
+0,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,IMNIMPAHZVJRPE,ammonium | f-:N:0:0 | neutral amine,0,2,0.0,,,
+0,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,IMNIMPAHZVJRPE,ammonium | f-:N:0:0 | neutral amine,0,3,0.0,,,
+0,62,"1,4-Dimethoxybenzene",encoded,OHBQPCCCRFSCAX,aryl ether | f-:O:0:0,12,1,0.6190476190476191,RDOXTESZEPMUJZ,Anisole,164.0
+0,62,"1,4-Dimethoxybenzene",encoded,OHBQPCCCRFSCAX,aryl ether | f-:O:0:0,12,2,0.3793103448275862,NPLRGULPDAYSHW,4-Methoxy-1-naphthalenesulfonic acid,127.0
+0,62,"1,4-Dimethoxybenzene",encoded,OHBQPCCCRFSCAX,aryl ether | f-:O:0:0,12,3,0.36666666666666664,GYPMBQZAVBFUIZ,"3,4-dimethoxytoluene",1401.0
+0,69,1H-7H-Guanosine (protonated),encoded,NYHBQMYGNKIUIF,amide | ammonium | aromatic nitrogen | f-:N:0:1,0,1,0.0,,,
+0,69,1H-7H-Guanosine (protonated),encoded,NYHBQMYGNKIUIF,amide | ammonium | aromatic nitrogen | f-:N:0:1,0,2,0.0,,,
+0,69,1H-7H-Guanosine (protonated),encoded,NYHBQMYGNKIUIF,amide | ammonium | aromatic nitrogen | f-:N:0:1,0,3,0.0,,,
+0,72,1H-Adenosine (protonated),encoded,OIRDTQYFTABQOQ,ammonium | aromatic nitrogen | f-:O:0:0,2,1,0.5806451612903226,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),65.0
+0,72,1H-Adenosine (protonated),encoded,OIRDTQYFTABQOQ,ammonium | aromatic nitrogen | f-:O:0:0,2,2,0.16666666666666666,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),68.0
+0,72,1H-Adenosine (protonated),encoded,OIRDTQYFTABQOQ,ammonium | aromatic nitrogen | f-:O:0:0,2,3,0.0,,,
+0,73,1H-Guanosine,encoded,NYHBQMYGNKIUIF,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,1,0.5806451612903226,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,66.0
+0,73,1H-Guanosine,encoded,NYHBQMYGNKIUIF,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,2,0.3055555555555556,MKUXAQIIEYXACX,1H-Aciclovir,71.0
+0,73,1H-Guanosine,encoded,NYHBQMYGNKIUIF,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,3,0.07692307692307693,OPTASPLRGRRNAP,3H-Cytosine,112.0
+0,77,"2,3-Dichlorophenol",encoded,UMPSXRYVXUPCOS,f-:Cl:0:0 | phenol,7,1,0.3684210526315789,ISPYQTSUDJAMAB,2-Chlorophenol,90.0
+0,77,"2,3-Dichlorophenol",encoded,UMPSXRYVXUPCOS,f-:Cl:0:0 | phenol,7,2,0.2727272727272727,SBQZVLLSNGZXLX,tetrachlorocatechol,421.0
+0,77,"2,3-Dichlorophenol",encoded,UMPSXRYVXUPCOS,f-:Cl:0:0 | phenol,7,3,0.23809523809523808,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol",422.0
+0,85,"2,4-Dichlorophenoxyacetic acid",encoded,OVSKIKFHRZPJSS,aryl ether | carboxylic acid | f-:Cl:0:0,4,1,0.5882352941176471,WHKUVVPPKQRRBV,2-Methyl-4-chlorophenoxyacetic acid,99.0
+0,85,"2,4-Dichlorophenoxyacetic acid",encoded,OVSKIKFHRZPJSS,aryl ether | carboxylic acid | f-:Cl:0:0,4,2,0.22580645161290322,IIBYAHWJQTYFKB,Bezafibrate,177.0
+0,85,"2,4-Dichlorophenoxyacetic acid",encoded,OVSKIKFHRZPJSS,aryl ether | carboxylic acid | f-:Cl:0:0,4,3,0.22580645161290322,TXCGAZHTZHNUAI,clofibric acid,18.0
+0,96,2-Hydroxyphenol,encoded,YCIMNLLNPGFGHC,f-:O:0:0 | phenol,17,1,0.48148148148148145,KJCVRFUGPWSIIH,1-naphthol,425.0
+0,96,2-Hydroxyphenol,encoded,YCIMNLLNPGFGHC,f-:O:0:0 | phenol,17,2,0.4,QWBBPBRQALCEIZ,"2,3-Dimethylphenol",78.0
+0,96,2-Hydroxyphenol,encoded,YCIMNLLNPGFGHC,f-:O:0:0 | phenol,17,3,0.3333333333333333,KUFFULVDNCHOFZ,"2,4-Dimethylphenol",86.0
+0,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,QAIPRVGONGVQAS,carboxylate | f-:O:0:0 | nonaromatic alkene | phenol,0,1,0.0,,,
+0,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,QAIPRVGONGVQAS,carboxylate | f-:O:0:0 | nonaromatic alkene | phenol,0,2,0.0,,,
+0,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,QAIPRVGONGVQAS,carboxylate | f-:O:0:0 | nonaromatic alkene | phenol,0,3,0.0,,,
+0,123,4-Dimethylaminoantipyrine,encoded,RMMXTBMQSGEXHJ,amide | aromatic nitrogen | f-:N:0:0 | neutral amine,0,1,0.0,,,
+0,123,4-Dimethylaminoantipyrine,encoded,RMMXTBMQSGEXHJ,amide | aromatic nitrogen | f-:N:0:0 | neutral amine,0,2,0.0,,,
+0,123,4-Dimethylaminoantipyrine,encoded,RMMXTBMQSGEXHJ,amide | aromatic nitrogen | f-:N:0:0 | neutral amine,0,3,0.0,,,
+0,126,4-Iodoaniline,encoded,VLVCDUSVTXIWGW,f-:I:0:0 | neutral amine,1,1,0.5714285714285714,FFCSRWGYGMRBGD,3-Iodoaniline,116.0
+0,126,4-Iodoaniline,encoded,VLVCDUSVTXIWGW,f-:I:0:0 | neutral amine,1,2,0.0,,,
+0,126,4-Iodoaniline,encoded,VLVCDUSVTXIWGW,f-:I:0:0 | neutral amine,1,3,0.0,,,
+0,133,4-Nitrocinnamic acid (anion),encoded,XMMRNCHTDONGRJ,carboxylate | f-:O:0:0 | nonaromatic alkene,2,1,1.0,WBYWAXJHAXSJNI,Cinnamic acid (anion),32.0
+0,133,4-Nitrocinnamic acid (anion),encoded,XMMRNCHTDONGRJ,carboxylate | f-:O:0:0 | nonaromatic alkene,2,2,0.2903225806451613,TXXHDPDFNKHHGW,"trans,trans-muconic acid (monoanion)",407.0
+0,133,4-Nitrocinnamic acid (anion),encoded,XMMRNCHTDONGRJ,carboxylate | f-:O:0:0 | nonaromatic alkene,2,3,0.0,,,
+0,141,5'-Adenylic acid,encoded,UDMBCSSLTHHNCD,aromatic nitrogen | f-:P:0:0 | neutral amine,2,1,0.23809523809523808,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,67.0
+0,141,5'-Adenylic acid,encoded,UDMBCSSLTHHNCD,aromatic nitrogen | f-:P:0:0 | neutral amine,2,2,0.12121212121212122,NCMVOABPESMRCP,5'-Deoxycytidylic acid,145.0
+0,141,5'-Adenylic acid,encoded,UDMBCSSLTHHNCD,aromatic nitrogen | f-:P:0:0 | neutral amine,2,3,0.0,,,
+0,142,5-Chlorobenzotriazole,encoded,PZBQVZFITSVHAW,aromatic nitrogen | f-:Cl:0:0,1,1,0.09375,ZFTBZKVVGZNMJR,5-Chlorouracil,144.0
+0,142,5-Chlorobenzotriazole,encoded,PZBQVZFITSVHAW,aromatic nitrogen | f-:Cl:0:0,1,2,0.0,,,
+0,142,5-Chlorobenzotriazole,encoded,PZBQVZFITSVHAW,aromatic nitrogen | f-:Cl:0:0,1,3,0.0,,,
+0,143,5-Chlorobenzotriazole (anion),encoded,PZBQVZFITSVHAW,anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,1,1,0.09375,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),109.0
+0,143,5-Chlorobenzotriazole (anion),encoded,PZBQVZFITSVHAW,anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,1,2,0.0,,,
+0,143,5-Chlorobenzotriazole (anion),encoded,PZBQVZFITSVHAW,anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,1,3,0.0,,,
+0,157,Adenosine,encoded,OIRDTQYFTABQOQ,aromatic nitrogen | f-:N:0:1 | neutral amine,8,1,0.5806451612903226,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,92.0
+0,157,Adenosine,encoded,OIRDTQYFTABQOQ,aromatic nitrogen | f-:N:0:1 | neutral amine,8,2,0.2,GFFGJBXGBJISGV,"(7,9H-)Adenine",46.0
+0,157,Adenosine,encoded,OIRDTQYFTABQOQ,aromatic nitrogen | f-:N:0:1 | neutral amine,8,3,0.13513513513513514,IEDVJHCEMCRBQM,Trimethoprim,306.0
+0,163,Aniline,encoded,PAYRUJLWNCNPSJ,f-:N:0:0 | neutral amine,14,1,1.0,TYMLOMAKGOJONV,4-Nitroaniline,132.0
+0,163,Aniline,encoded,PAYRUJLWNCNPSJ,f-:N:0:0 | neutral amine,14,2,0.5714285714285714,JJYPMNFTHPTTDI,3-Methylaniline,117.0
+0,163,Aniline,encoded,PAYRUJLWNCNPSJ,f-:N:0:0 | neutral amine,14,3,0.5714285714285714,QZVQQUVWFIZUBQ,3-Fluoroaniline,108.0
+0,172,Benzene,encoded,UHOVQNZJYSORNB,f-:C:0:1,14,1,0.42857142857142855,HJWLCRVIBGQPNF,Allylbenzene,431.0
+0,172,Benzene,encoded,UHOVQNZJYSORNB,f-:C:0:1,14,2,0.42857142857142855,PPBRXRYQALVLMV,styrene,342.0
+0,172,Benzene,encoded,UHOVQNZJYSORNB,f-:C:0:1,14,3,0.42857142857142855,RWGFKTVRMDUZSP,Isopropylbenzene,232.0
+0,175,Benzotriazole,encoded,QRUDEWIWKLJBPS,aromatic nitrogen | f-:N:0:1,19,1,0.6666666666666666,LRUDIIUSNGCQKF,5-Methylbenzotriazole,146.0
+0,175,Benzotriazole,encoded,QRUDEWIWKLJBPS,aromatic nitrogen | f-:N:0:1,19,2,0.6666666666666666,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",139.0
+0,175,Benzotriazole,encoded,QRUDEWIWKLJBPS,aromatic nitrogen | f-:N:0:1,19,3,0.1875,QWENRTYMTSOGBR,"1,2,3-triazole",346.0
+0,179,Bisphenol-A,encoded,IISBACLAFKSPIT,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+0,179,Bisphenol-A,encoded,IISBACLAFKSPIT,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+0,179,Bisphenol-A,encoded,IISBACLAFKSPIT,f-:O:0:0 | phenol,17,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+0,180,Bisphenol-A (monoanion),encoded,IISBACLAFKSPIT,f-:O:-1:0 | phenol | phenolate,1,1,0.13333333333333333,SBQZVLLSNGZXLX,tetrachlorocatechol (anion),420.0
+0,180,Bisphenol-A (monoanion),encoded,IISBACLAFKSPIT,f-:O:-1:0 | phenol | phenolate,1,2,0.0,,,
+0,180,Bisphenol-A (monoanion),encoded,IISBACLAFKSPIT,f-:O:-1:0 | phenol | phenolate,1,3,0.0,,,
+0,181,But-1-en-2-ol,encoded,IKZZIQXKLWDPCD,f-:O:0:0 | nonaromatic alkene,15,1,0.08695652173913043,CERQOIWHTDAKMF,Methacrylic acid,240.0
+0,181,But-1-en-2-ol,encoded,IKZZIQXKLWDPCD,f-:O:0:0 | nonaromatic alkene,15,2,0.07142857142857142,ZSPTYLOMNJNZNG,3-buten-1-ol,392.0
+0,181,But-1-en-2-ol,encoded,IKZZIQXKLWDPCD,f-:O:0:0 | nonaromatic alkene,15,3,0.043478260869565216,FUSUHKVFWTUUBE,methyl vinyl ketone,1066.0
+0,184,Cephalexin (anion),encoded,ZAIPMKNFIOOWCQ,amide | carboxylate | f-:O:0:0 | neutral amine | neutral divalent sulfur | nonaromatic alkene,0,1,0.0,,,
+0,184,Cephalexin (anion),encoded,ZAIPMKNFIOOWCQ,amide | carboxylate | f-:O:0:0 | neutral amine | neutral divalent sulfur | nonaromatic alkene,0,2,0.0,,,
+0,184,Cephalexin (anion),encoded,ZAIPMKNFIOOWCQ,amide | carboxylate | f-:O:0:0 | neutral amine | neutral divalent sulfur | nonaromatic alkene,0,3,0.0,,,
+0,185,Chlorobenzene,encoded,MVPPADPHJFYWMZ,f-:Cl:0:0,37,1,1.0,IIBYAHWJQTYFKB,Bezafibrate,177.0
+0,185,Chlorobenzene,encoded,MVPPADPHJFYWMZ,f-:Cl:0:0,37,2,1.0,QSNSCYSYFYORTR,4-Chloroaniline,120.0
+0,185,Chlorobenzene,encoded,MVPPADPHJFYWMZ,f-:Cl:0:0,37,3,1.0,TXCGAZHTZHNUAI,clofibric acid,18.0
+0,190,cis-3-Hexen-1-ol,encoded,UFLHIIWVXFIJGU,f-:O:0:0 | nonaromatic alkene,15,1,0.25,ZSPTYLOMNJNZNG,3-buten-1-ol,392.0
+0,190,cis-3-Hexen-1-ol,encoded,UFLHIIWVXFIJGU,f-:O:0:0 | nonaromatic alkene,15,2,0.13636363636363635,ORTVZLZNOYNASJ,"cis-2-buten-1,4-diol",401.0
+0,190,cis-3-Hexen-1-ol,encoded,UFLHIIWVXFIJGU,f-:O:0:0 | nonaromatic alkene,15,3,0.05263157894736842,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+0,200,Diethylamine,encoded,HPNMFZURTQLUMO,f-:N:0:0 | neutral amine,12,1,0.2,ZMANZCXQSJIPKH,Triethylamine,303.0
+0,200,Diethylamine,encoded,HPNMFZURTQLUMO,f-:N:0:0 | neutral amine,12,2,0.13636363636363635,GOEMGAFJFRBGGG,Acebutolol,151.0
+0,200,Diethylamine,encoded,HPNMFZURTQLUMO,f-:N:0:0 | neutral amine,12,3,0.13636363636363635,METKIMKYRPQLGS,Atenolol,169.0
+0,204,Dimethylaniline,encoded,JLTDJTHDQAWBAV,f-:N:0:0 | neutral amine,19,1,0.21052631578947367,TYMLOMAKGOJONV,4-Nitroaniline,132.0
+0,204,Dimethylaniline,encoded,JLTDJTHDQAWBAV,f-:N:0:0 | neutral amine,19,2,0.19047619047619047,JJYPMNFTHPTTDI,3-Methylaniline,117.0
+0,204,Dimethylaniline,encoded,JLTDJTHDQAWBAV,f-:N:0:0 | neutral amine,19,3,0.19047619047619047,QZVQQUVWFIZUBQ,3-Fluoroaniline,108.0
+0,207,Diuron,encoded,XMTQQYYKAHVGBJ,amide | f-:Cl:0:0,8,1,0.42105263157894735,JXCGFZXSOMJFOA,Chlorotoluron,186.0
+0,207,Diuron,encoded,XMTQQYYKAHVGBJ,amide | f-:Cl:0:0,8,2,0.0975609756097561,IIBYAHWJQTYFKB,Bezafibrate,177.0
+0,207,Diuron,encoded,XMTQQYYKAHVGBJ,amide | f-:Cl:0:0,8,3,0.08695652173913043,AAOVKJBEBIDNHE,Diazepam,197.0
+0,209,Estriol,encoded,PROQIPRRNZUXQM,f-:O:0:0 | phenol,18,1,1.0,BFPYWIDHMRZLRN,17a-ethinylestradiol,1.0
+0,209,Estriol,encoded,PROQIPRRNZUXQM,f-:O:0:0 | phenol,18,2,1.0,VOXZDWNPVJITMN,17β-Estradiol,63.0
+0,209,Estriol,encoded,PROQIPRRNZUXQM,f-:O:0:0 | phenol,18,3,0.6521739130434783,YCOXTKKNXUZSKD,"3,4-Dimethylphenol",105.0
+0,210,Estriol (anion),encoded,PROQIPRRNZUXQM,f-:O:-1:0 | phenol,3,1,0.041666666666666664,SBQZVLLSNGZXLX,tetrachlorocatechol (anion),420.0
+0,210,Estriol (anion),encoded,PROQIPRRNZUXQM,f-:O:-1:0 | phenol,3,2,0.04,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid (anion),9.0
+0,210,Estriol (anion),encoded,PROQIPRRNZUXQM,f-:O:-1:0 | phenol,3,3,0.038461538461538464,YGSDEFSMJLZEOE,Salicylic acid (anion),282.0
+0,219,Galaxolide,encoded,ONKNPOPIGWHAQC,f-:O:0:0,81,1,0.15384615384615385,IQFYYKKMVGJFEH,Thymidine,293.0
+0,219,Galaxolide,encoded,ONKNPOPIGWHAQC,f-:O:0:0,81,2,0.15384615384615385,QWBBPBRQALCEIZ,"2,3-Dimethylphenol",78.0
+0,219,Galaxolide,encoded,ONKNPOPIGWHAQC,f-:O:0:0,81,3,0.13636363636363635,WYURNTSHIVDZCO,tetrahydrofuran,1476.0
+0,224,Guanosine (anion),encoded,NYHBQMYGNKIUIF,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,1,0.3055555555555556,MKUXAQIIEYXACX,Aciclovir (anion),152.0
+0,224,Guanosine (anion),encoded,NYHBQMYGNKIUIF,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,2,0.07692307692307693,OPTASPLRGRRNAP,3H-Cytosine (anion),113.0
+0,224,Guanosine (anion),encoded,NYHBQMYGNKIUIF,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,3,0.0,,,
+0,226,Hexachlorocyclopentadiene,encoded,VUNCWTMEJYMOOR,f-:Cl:0:0 | nonaromatic alkene,11,1,0.07692307692307693,RCBKHVTUYAGMLB,"1,1,2,3-tetrachloro-1,3-butadiene",1083.0
+0,226,Hexachlorocyclopentadiene,encoded,VUNCWTMEJYMOOR,f-:Cl:0:0 | nonaromatic alkene,11,2,0.045454545454545456,XFCLJVABOIYOMF,toremifene (+1),1104.0
+0,226,Hexachlorocyclopentadiene,encoded,VUNCWTMEJYMOOR,f-:Cl:0:0 | nonaromatic alkene,11,3,0.041666666666666664,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+0,228,Ibuprofen,encoded,HEFNNWSXXWATRW,carboxylic acid | f-:O:0:0,15,1,0.18181818181818182,CERQOIWHTDAKMF,Methacrylic acid,240.0
+0,228,Ibuprofen,encoded,HEFNNWSXXWATRW,carboxylic acid | f-:O:0:0,15,2,0.16666666666666666,GSDSWSVVBLHKDQ,levofloxacin (+1),1121.0
+0,228,Ibuprofen,encoded,HEFNNWSXXWATRW,carboxylic acid | f-:O:0:0,15,3,0.16666666666666666,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),321.0
+0,237,Linuron,encoded,XKJMBINCVNINCA,amide | f-:Cl:0:0,8,1,0.42105263157894735,JXCGFZXSOMJFOA,Chlorotoluron,186.0
+0,237,Linuron,encoded,XKJMBINCVNINCA,amide | f-:Cl:0:0,8,2,0.08695652173913043,IIBYAHWJQTYFKB,Bezafibrate,177.0
+0,237,Linuron,encoded,XKJMBINCVNINCA,amide | f-:Cl:0:0,8,3,0.0784313725490196,AAOVKJBEBIDNHE,Diazepam,197.0
+0,243,Methoxychlor,encoded,IAKOZHOLGAGEJT,aryl ether | f-:O:0:0,12,1,0.6190476190476191,RDOXTESZEPMUJZ,Anisole,164.0
+0,243,Methoxychlor,encoded,IAKOZHOLGAGEJT,aryl ether | f-:O:0:0,12,2,0.3793103448275862,NPLRGULPDAYSHW,4-Methoxy-1-naphthalenesulfonic acid,127.0
+0,243,Methoxychlor,encoded,IAKOZHOLGAGEJT,aryl ether | f-:O:0:0,12,3,0.36666666666666664,GYPMBQZAVBFUIZ,"3,4-dimethoxytoluene",1401.0
+0,247,Metoprolol,encoded,IUBSYMUCCVWXPE,aryl ether | f-:N:0:0 | neutral amine,2,1,1.0,METKIMKYRPQLGS,Atenolol,169.0
+0,247,Metoprolol,encoded,IUBSYMUCCVWXPE,aryl ether | f-:N:0:0 | neutral amine,2,2,0.42857142857142855,GOEMGAFJFRBGGG,Acebutolol,151.0
+0,247,Metoprolol,encoded,IUBSYMUCCVWXPE,aryl ether | f-:N:0:0 | neutral amine,2,3,0.0,,,
+0,248,Metoprolol (protonated),encoded,IUBSYMUCCVWXPE,ammonium | aryl ether | f-:O:0:0,2,1,0.08695652173913043,METKIMKYRPQLGS,Atenolol (protonated),168.0
+0,248,Metoprolol (protonated),encoded,IUBSYMUCCVWXPE,ammonium | aryl ether | f-:O:0:0,2,2,0.04,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+0,248,Metoprolol (protonated),encoded,IUBSYMUCCVWXPE,ammonium | aryl ether | f-:O:0:0,2,3,0.0,,,
+0,253,m-Xylene,encoded,IVSZLXZYQVIEFR,f-:C:0:1,14,1,0.3333333333333333,QIMMUPPBPVKWKM,2-Methylnaphthalene,101.0
+0,253,m-Xylene,encoded,IVSZLXZYQVIEFR,f-:C:0:1,14,2,0.3,HJWLCRVIBGQPNF,Allylbenzene,431.0
+0,253,m-Xylene,encoded,IVSZLXZYQVIEFR,f-:C:0:1,14,3,0.3,PPBRXRYQALVLMV,styrene,342.0
+0,258,Naproxen (anion),encoded,CMWTZPSULFXXJA,aryl ether | carboxylate | f-:O:-1:0,3,1,0.15151515151515152,AFDXODALSZRGIH,4-Methoxycinnamic acid (anion),129.0
+0,258,Naproxen (anion),encoded,CMWTZPSULFXXJA,aryl ether | carboxylate | f-:O:-1:0,3,2,0.15151515151515152,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid (anion),9.0
+0,258,Naproxen (anion),encoded,CMWTZPSULFXXJA,aryl ether | carboxylate | f-:O:-1:0,3,3,0.0851063829787234,GSDSWSVVBLHKDQ,levofloxacin (-1),1119.0
+0,263,N-α-Acetyllysine,encoded,VEYYWZRYIYDQJM,amide | carboxylate | f-:O:-1:0 | neutral amine,3,1,0.14285714285714285,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+0,263,N-α-Acetyllysine,encoded,VEYYWZRYIYDQJM,amide | carboxylate | f-:O:-1:0 | neutral amine,3,2,0.13157894736842105,ZDXPYRJPNDTMRX,Glutamine,220.0
+0,263,N-α-Acetyllysine,encoded,VEYYWZRYIYDQJM,amide | carboxylate | f-:O:-1:0 | neutral amine,3,3,0.07317073170731707,DCXYFEDJOCDNAF,Asparagine,166.0
+0,269,Pentabromophenol (anion),encoded,SVHOVVJFOWGYJO,f-:O:-1:0 | phenolate,18,1,0.3076923076923077,IZUPBVBPLAPZRR,Pentachlorophenol (anion),270.0
+0,269,Pentabromophenol (anion),encoded,SVHOVVJFOWGYJO,f-:O:-1:0 | phenolate,18,2,0.27586206896551724,SBQZVLLSNGZXLX,tetrachlorocatechol (anion),420.0
+0,269,Pentabromophenol (anion),encoded,SVHOVVJFOWGYJO,f-:O:-1:0 | phenolate,18,3,0.2692307692307692,BPRYUXCVCCNUFE,"2,4,6-trimethylphenol (anion)",3.0
+0,277,Propene,encoded,QQONPFPTGQHPMA,f-:C:0:0 | nonaromatic alkene,2,1,0.10526315789473684,RRHGJUQNOFWUDK,isoprene,1049.0
+0,277,Propene,encoded,QQONPFPTGQHPMA,f-:C:0:0 | nonaromatic alkene,2,2,0.06666666666666667,VGGSQFUCUMXWEO,Ethene,213.0
+0,277,Propene,encoded,QQONPFPTGQHPMA,f-:C:0:0 | nonaromatic alkene,2,3,0.0,,,
+0,279,Pyridine (protonated),encoded,JUJWROOIHBZHMG,aromatic nitrogen | f-:N:1:1,0,1,0.0,,,
+0,279,Pyridine (protonated),encoded,JUJWROOIHBZHMG,aromatic nitrogen | f-:N:1:1,0,2,0.0,,,
+0,279,Pyridine (protonated),encoded,JUJWROOIHBZHMG,aromatic nitrogen | f-:N:1:1,0,3,0.0,,,
+0,281,Roxithromycin,encoded,RXZBMPWDPOLZGW,f-:O:0:0 | neutral amine,6,1,0.06666666666666667,SGNXVBOIDPPRJJ,Anatoxin-a,162.0
+0,281,Roxithromycin,encoded,RXZBMPWDPOLZGW,f-:O:0:0 | neutral amine,6,2,0.03571428571428571,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+0,281,Roxithromycin,encoded,RXZBMPWDPOLZGW,f-:O:0:0 | neutral amine,6,3,0.03571428571428571,OGJPXUAPXNRGGI,norfloxacin (-1),1122.0
+0,291,tert-Butylamine,encoded,YBRBMKDOPFTVDT,f-:N:0:0 | neutral amine,16,1,0.10526315789473684,BHRZNVHARXXAHW,sec-Butylamine,283.0
+0,291,tert-Butylamine,encoded,YBRBMKDOPFTVDT,f-:N:0:0 | neutral amine,16,2,0.058823529411764705,ZMANZCXQSJIPKH,Triethylamine,303.0
+0,291,tert-Butylamine,encoded,YBRBMKDOPFTVDT,f-:N:0:0 | neutral amine,16,3,0.05555555555555555,AVKNGPAMCBSNSO,Cyclohexanemethylamine,191.0
+0,297,Tramadol,encoded,TVYLLZQTGLZFBW,aryl ether | f-:N:0:0 | neutral amine,2,1,0.034482758620689655,GOEMGAFJFRBGGG,Acebutolol,151.0
+0,297,Tramadol,encoded,TVYLLZQTGLZFBW,aryl ether | f-:N:0:0 | neutral amine,2,2,0.034482758620689655,METKIMKYRPQLGS,Atenolol,169.0
+0,297,Tramadol,encoded,TVYLLZQTGLZFBW,aryl ether | f-:N:0:0 | neutral amine,2,3,0.0,,,
+0,312,Vinyl acetate,encoded,XTXRWKRVRITETP,f-:O:0:0 | nonaromatic alkene,20,1,0.13636363636363635,JLIDVCMBCGBIEY,1-Penten-3-one,75.0
+0,312,Vinyl acetate,encoded,XTXRWKRVRITETP,f-:O:0:0 | nonaromatic alkene,20,2,0.1111111111111111,FUSUHKVFWTUUBE,methyl vinyl ketone,1066.0
+0,312,Vinyl acetate,encoded,XTXRWKRVRITETP,f-:O:0:0 | nonaromatic alkene,20,3,0.1111111111111111,HRPVXLWXLXDGHG,Acrylamide,153.0
+0,313,Vinyl bromide,encoded,INLLPKCGLOXCIV,f-:Br:0:0 | nonaromatic alkene,1,1,0.1875,UWTUEMKLYAGTNQ,"cis-1,2-Dibromoethene",188.0
+0,313,Vinyl bromide,encoded,INLLPKCGLOXCIV,f-:Br:0:0 | nonaromatic alkene,1,2,0.0,,,
+0,313,Vinyl bromide,encoded,INLLPKCGLOXCIV,f-:Br:0:0 | nonaromatic alkene,1,3,0.0,,,
+0,330,metformin,encoded,XZWYZXLIPXDOLR,f-:N:0:0,3,1,0.125,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+0,330,metformin,encoded,XZWYZXLIPXDOLR,f-:N:0:0,3,2,0.08,PUIYMUZLKQOUOZ,Isoproturon,233.0
+0,330,metformin,encoded,XZWYZXLIPXDOLR,f-:N:0:0,3,3,0.043478260869565216,PXAJQJMDEXJWFB,acetone oxime,429.0
+0,332,atrazine,encoded,MXWJVTOOROXGIU,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,1,0.30434782608695654,ODCWYMIRDDJXKW,Simazine,286.0
+0,332,atrazine,encoded,MXWJVTOOROXGIU,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,2,0.0,,,
+0,332,atrazine,encoded,MXWJVTOOROXGIU,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,3,0.0,,,
+0,343,primidone,encoded,DQMZLTXERSFNPB,amide | f-:O:0:0,22,1,0.1590909090909091,RWQNBRDOKXIBIV,"1,3H-Thymine",56.0
+0,343,primidone,encoded,DQMZLTXERSFNPB,amide | f-:O:0:0,22,2,0.15217391304347827,SHVCSCWHWMSGTE,6-Methyluracil,149.0
+0,343,primidone,encoded,DQMZLTXERSFNPB,amide | f-:O:0:0,22,3,0.13333333333333333,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",54.0
+0,352,1-benzofuran,encoded,IANQTJSKSUMEQM,aromatic oxygen | f-:O:0:1,1,1,0.2,YLQBMQCUIZJEEH,furan,369.0
+0,352,1-benzofuran,encoded,IANQTJSKSUMEQM,aromatic oxygen | f-:O:0:1,1,2,0.0,,,
+0,352,1-benzofuran,encoded,IANQTJSKSUMEQM,aromatic oxygen | f-:O:0:1,1,3,0.0,,,
+0,355,2-methyloxazole-4-carboxamide,encoded,OBFUZQPNGSXDLY,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,1,0.2916666666666667,VAELWSLNTRVXQS,oxazole-4-carboxamide,377.0
+0,355,2-methyloxazole-4-carboxamide,encoded,OBFUZQPNGSXDLY,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,2,0.08823529411764706,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,254.0
+0,355,2-methyloxazole-4-carboxamide,encoded,OBFUZQPNGSXDLY,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,3,0.0,,,
+0,366,benzotriazole (monoanion),encoded,QRUDEWIWKLJBPS,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,1,1.0,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),147.0
+0,366,benzotriazole (monoanion),encoded,QRUDEWIWKLJBPS,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,2,0.6666666666666666,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",140.0
+0,366,benzotriazole (monoanion),encoded,QRUDEWIWKLJBPS,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,3,0.08,GFFGJBXGBJISGV,Adenine (anion),156.0
+0,382,tetrazole,encoded,KJUGUADJHNHALS,aromatic nitrogen | f-:N:0:1,23,1,0.16666666666666666,QWENRTYMTSOGBR,"1,2,3-triazole",346.0
+0,382,tetrazole,encoded,KJUGUADJHNHALS,aromatic nitrogen | f-:N:0:1,23,2,0.08,RAXXELZNTBOGNW,imidazole,371.0
+0,382,tetrazole,encoded,KJUGUADJHNHALS,aromatic nitrogen | f-:N:0:1,23,3,0.08,WTKZEGDFNFYCGP,pyrazole,378.0
+0,384,thiazole-4-carboxaldehyde,encoded,WRFKSVINLIQRKF,aromatic nitrogen | aromatic sulfur | carbonyl | f-:S:0:1,0,1,0.0,,,
+0,384,thiazole-4-carboxaldehyde,encoded,WRFKSVINLIQRKF,aromatic nitrogen | aromatic sulfur | carbonyl | f-:S:0:1,0,2,0.0,,,
+0,384,thiazole-4-carboxaldehyde,encoded,WRFKSVINLIQRKF,aromatic nitrogen | aromatic sulfur | carbonyl | f-:S:0:1,0,3,0.0,,,
+0,386,thioacetate,encoded,DUYAAUVXQSMXQP,carbonyl | f-:S:-1:0 | thiolate,0,1,0.0,,,
+0,386,thioacetate,encoded,DUYAAUVXQSMXQP,carbonyl | f-:S:-1:0 | thiolate,0,2,0.0,,,
+0,386,thioacetate,encoded,DUYAAUVXQSMXQP,carbonyl | f-:S:-1:0 | thiolate,0,3,0.0,,,
+0,387,thiophene,encoded,YTPLMLYBLZKORZ,aromatic sulfur | f-:S:0:1,6,1,0.29411764705882354,FZWLAAWBMGSTSO,thiazole,383.0
+0,387,thiophene,encoded,YTPLMLYBLZKORZ,aromatic sulfur | f-:S:0:1,6,2,0.29411764705882354,ZLTPDFXIESTBQG,"1,2-isothiazole",348.0
+0,387,thiophene,encoded,YTPLMLYBLZKORZ,aromatic sulfur | f-:S:0:1,6,3,0.2,FCEHBMOGCRZNNI,1-benzothiophene,353.0
+0,390,2-cyclopenten-1-one,encoded,BZKFMUIJRXWWQK,carbonyl | f-:O:0:0 | nonaromatic alkene,15,1,0.22857142857142856,VIKNJXKGJWUCNN,Norethindrone,262.0
+0,390,2-cyclopenten-1-one,encoded,BZKFMUIJRXWWQK,carbonyl | f-:O:0:0 | nonaromatic alkene,15,2,0.22857142857142856,WWYNJERNGUHSAO,Levonorgestrel,235.0
+0,390,2-cyclopenten-1-one,encoded,BZKFMUIJRXWWQK,carbonyl | f-:O:0:0 | nonaromatic alkene,15,3,0.21052631578947367,RJKFOVLPORLFTN,Progesterone,274.0
+0,397,"4-cyclopentene-1,3-dione",encoded,MCFZBCCYOPSZLG,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.1935483870967742,VIKNJXKGJWUCNN,Norethindrone,262.0
+0,397,"4-cyclopentene-1,3-dione",encoded,MCFZBCCYOPSZLG,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.1935483870967742,WWYNJERNGUHSAO,Levonorgestrel,235.0
+0,397,"4-cyclopentene-1,3-dione",encoded,MCFZBCCYOPSZLG,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.17647058823529413,RJKFOVLPORLFTN,Progesterone,274.0
+0,402,fumaric acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,1,0.32142857142857145,TXXHDPDFNKHHGW,"trans,trans-muconic acid (monoanion)",407.0
+0,402,fumaric acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,2,0.0,,,
+0,402,fumaric acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,3,0.0,,,
+0,403,maleic acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:-1:0 | nonaromatic alkene,0,1,0.0,,,
+0,403,maleic acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:-1:0 | nonaromatic alkene,0,2,0.0,,,
+0,403,maleic acid (monoanion),encoded,VZCYOOQTPOCHFL,carboxylate | carboxylic acid | f-:O:-1:0 | nonaromatic alkene,0,3,0.0,,,
+0,404,sorbic alcohol,encoded,MEIRRNXMZYDVDW,f-:O:0:0 | nonaromatic alkene,18,1,0.1111111111111111,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+0,404,sorbic alcohol,encoded,MEIRRNXMZYDVDW,f-:O:0:0 | nonaromatic alkene,18,2,0.1111111111111111,JGEMYUOFGVHXKV,"cis-2-buten-1,4-dial",400.0
+0,404,sorbic alcohol,encoded,MEIRRNXMZYDVDW,f-:O:0:0 | nonaromatic alkene,18,3,0.1,TXXHDPDFNKHHGW,cis-cis-muconic acid,17.0
+0,411,trans-2-pentanal,encoded,DTCCTIQRPGSLPT,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.4,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+0,411,trans-2-pentanal,encoded,DTCCTIQRPGSLPT,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.3684210526315789,JGEMYUOFGVHXKV,"cis-2-buten-1,4-dial",400.0
+0,411,trans-2-pentanal,encoded,DTCCTIQRPGSLPT,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.2692307692307692,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+0,418,4-chloroguaiacol,encoded,FVZQMMMRFNURSH,aryl ether | f-:Cl:0:0 | phenol,1,1,0.34210526315789475,XEFQLINVKFYRCS,Triclosan,301.0
+0,418,4-chloroguaiacol,encoded,FVZQMMMRFNURSH,aryl ether | f-:Cl:0:0 | phenol,1,2,0.0,,,
+0,418,4-chloroguaiacol,encoded,FVZQMMMRFNURSH,aryl ether | f-:Cl:0:0 | phenol,1,3,0.0,,,
+0,424,2-propanol,encoded,KFZMGEQAYNKOFK,f-:O:0:0,40,1,0.3125,MKUWVMRNQOOSAT,3-buten-2-ol,393.0
+0,424,2-propanol,encoded,KFZMGEQAYNKOFK,f-:O:0:0,40,2,0.125,LFQSCWFLJHTTHZ,ethanol ,1448.0
+0,424,2-propanol,encoded,KFZMGEQAYNKOFK,f-:O:0:0,40,3,0.08333333333333333,LFYXNXGVLGKVCJ,2-methylisoborneol,1459.0
+0,430,Allyl alcohol,encoded,XXROGKLTLUQVRX,f-:O:0:0 | nonaromatic alkene,17,1,0.29411764705882354,ORTVZLZNOYNASJ,"cis-2-buten-1,4-diol",401.0
+0,430,Allyl alcohol,encoded,XXROGKLTLUQVRX,f-:O:0:0 | nonaromatic alkene,17,2,0.17647058823529413,ZSPTYLOMNJNZNG,3-buten-1-ol,392.0
+0,430,Allyl alcohol,encoded,XXROGKLTLUQVRX,f-:O:0:0 | nonaromatic alkene,17,3,0.15789473684210525,MKUWVMRNQOOSAT,3-buten-2-ol,393.0
+0,1040,furfuryl alcohol,encoded,XPFVYQJUAUNWIW,aromatic oxygen | f-:O:0:0,4,1,0.08333333333333333,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",1037.0
+0,1040,furfuryl alcohol,encoded,XPFVYQJUAUNWIW,aromatic oxygen | f-:O:0:0,4,2,0.07142857142857142,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,361.0
+0,1040,furfuryl alcohol,encoded,XPFVYQJUAUNWIW,aromatic oxygen | f-:O:0:0,4,3,0.07142857142857142,VAELWSLNTRVXQS,oxazole-4-carboxamide,377.0
+0,1057,methacrolein,encoded,STNJBCKSHOAVAJ,carbonyl | f-:O:0:0 | nonaromatic alkene,15,1,0.25925925925925924,ACWQBUSCFPJUPN,trans-2-methyl-2-butenal,410.0
+0,1057,methacrolein,encoded,STNJBCKSHOAVAJ,carbonyl | f-:O:0:0 | nonaromatic alkene,15,2,0.11538461538461539,JGEMYUOFGVHXKV,"cis-2-buten-1,4-dial",400.0
+0,1057,methacrolein,encoded,STNJBCKSHOAVAJ,carbonyl | f-:O:0:0 | nonaromatic alkene,15,3,0.10344827586206896,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+0,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,WVFBDVFCOCLEFM,f-:Cl:0:0 | nonaromatic alkene,10,1,0.25925925925925924,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+0,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,WVFBDVFCOCLEFM,f-:Cl:0:0 | nonaromatic alkene,10,2,0.16666666666666666,RCBKHVTUYAGMLB,"1,1,2,3-tetrachloro-1,3-butadiene",1083.0
+0,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,WVFBDVFCOCLEFM,f-:Cl:0:0 | nonaromatic alkene,10,3,0.13043478260869565,CYTYCFOTNPOANT,tetrachloroethene,27.0
+0,1437,1-butanol,encoded,LRHPLDYGYMQRHN,f-:O:0:0,41,1,0.42857142857142855,BDERNNFJNOPAEC,1-propanol,427.0
+0,1437,1-butanol,encoded,LRHPLDYGYMQRHN,f-:O:0:0,41,2,0.42857142857142855,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),68.0
+0,1437,1-butanol,encoded,LRHPLDYGYMQRHN,f-:O:0:0,41,3,0.42857142857142855,OTJZCIYGRUNXTP,3-butyn-1-ol,394.0
+0,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,1,0.043478260869565216,PXQPEWDEAKTCGB,Orotic acid,265.0
+0,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,2,0.0,,,
+0,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,3,0.0,,,
+0,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,1,0.15151515151515152,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+0,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,2,0.1111111111111111,ZDXPYRJPNDTMRX,Glutamine,220.0
+0,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,3,0.10810810810810811,DCXYFEDJOCDNAF,Asparagine,166.0
+0,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+0,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+0,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+0,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,1,0.2777777777777778,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+0,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,2,0.10256410256410256,ZDXPYRJPNDTMRX,Glutamine,220.0
+0,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,3,0.07317073170731707,DCXYFEDJOCDNAF,Asparagine,166.0
+0,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.047619047619047616,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+0,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+0,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+0,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.044444444444444446,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+0,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+0,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+0,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+0,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+0,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+0,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,1,0.08333333333333333,NLHHRLWOUZZQLW,acrylonitrile,15.0
+0,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,2,0.0,,,
+0,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,3,0.0,,,
+0,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+0,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+0,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+0,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+0,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+0,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+0,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,19,1,0.14285714285714285,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+0,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,19,2,0.13636363636363635,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+0,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,19,3,0.13636363636363635,RZVAJINKPMORJF,Acetaminophen,412.0
+0,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,18,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+0,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,18,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+0,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,18,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+0,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+0,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+0,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+0,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,18,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+0,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,18,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+0,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,18,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+0,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+0,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+0,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+0,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,18,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+0,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,18,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+0,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,18,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+0,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+0,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+0,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+0,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,18,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+0,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,18,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+0,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,18,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+1,1,17a-ethinylestradiol,encoded,BFPYWIDHMRZLRN,alkyne | f-:O:0:0 | phenol,0,1,0.0,,,
+1,1,17a-ethinylestradiol,encoded,BFPYWIDHMRZLRN,alkyne | f-:O:0:0 | phenol,0,2,0.0,,,
+1,1,17a-ethinylestradiol,encoded,BFPYWIDHMRZLRN,alkyne | f-:O:0:0 | phenol,0,3,0.0,,,
+1,2,17a-ethinylestradiol (anion),encoded,BFPYWIDHMRZLRN,alkyne | f-:O:-1:0 | phenolate,0,1,0.0,,,
+1,2,17a-ethinylestradiol (anion),encoded,BFPYWIDHMRZLRN,alkyne | f-:O:-1:0 | phenolate,0,2,0.0,,,
+1,2,17a-ethinylestradiol (anion),encoded,BFPYWIDHMRZLRN,alkyne | f-:O:-1:0 | phenolate,0,3,0.0,,,
+1,14,acrylic acid (anion),encoded,NIXOWILDQLNWCW,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,1,0.34615384615384615,VZCYOOQTPOCHFL,maleic acid (dianion),37.0
+1,14,acrylic acid (anion),encoded,NIXOWILDQLNWCW,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,2,0.25,NIONDZDPPYHYKY,2-hexenoic acid (anion),5.0
+1,14,acrylic acid (anion),encoded,NIXOWILDQLNWCW,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,3,0.25,WBYWAXJHAXSJNI,Cinnamate,398.0
+1,17,cis-cis-muconic acid,encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,1,0.4090909090909091,VZCYOOQTPOCHFL,Fumaric acid,33.0
+1,17,cis-cis-muconic acid,encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,2,0.2903225806451613,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+1,17,cis-cis-muconic acid,encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,3,0.2727272727272727,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+1,18,clofibric acid,encoded,TXCGAZHTZHNUAI,aryl ether | carboxylic acid | f-:Cl:0:0,2,1,0.22580645161290322,OVSKIKFHRZPJSS,"2,4-Dichlorophenoxyacetic acid",85.0
+1,18,clofibric acid,encoded,TXCGAZHTZHNUAI,aryl ether | carboxylic acid | f-:Cl:0:0,2,2,0.22580645161290322,WHKUVVPPKQRRBV,2-Methyl-4-chlorophenoxyacetic acid,99.0
+1,18,clofibric acid,encoded,TXCGAZHTZHNUAI,aryl ether | carboxylic acid | f-:Cl:0:0,2,3,0.0,,,
+1,27,tetrachloroethene,encoded,CYTYCFOTNPOANT,f-:Cl:0:0 | nonaromatic alkene,10,1,0.2631578947368421,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+1,27,tetrachloroethene,encoded,CYTYCFOTNPOANT,f-:Cl:0:0 | nonaromatic alkene,10,2,0.2,LGXVIGDEPROXKC,"1,1-Dichloroethene",47.0
+1,27,tetrachloroethene,encoded,CYTYCFOTNPOANT,f-:Cl:0:0 | nonaromatic alkene,10,3,0.16666666666666666,PNNFEYPWPCDLOC,Dichloromaleic acid,19.0
+1,30,β-ionone,encoded,PSQYTAPXSHCGMF,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.125,LTYLUDGDHUEBGX,1-acetyl-1-cyclohexane,389.0
+1,30,β-ionone,encoded,PSQYTAPXSHCGMF,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.047619047619047616,DTCCTIQRPGSLPT,trans-2-pentanal,411.0
+1,30,β-ionone,encoded,PSQYTAPXSHCGMF,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.046511627906976744,ACWQBUSCFPJUPN,trans-2-methyl-2-butenal,410.0
+1,41,Sorbic acid,encoded,WSWCOQWTEOXDQX,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,1,0.038461538461538464,VZCYOOQTPOCHFL,Fumaric acid,33.0
+1,41,Sorbic acid,encoded,WSWCOQWTEOXDQX,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,2,0.030303030303030304,CERQOIWHTDAKMF,Methacrylic acid,240.0
+1,41,Sorbic acid,encoded,WSWCOQWTEOXDQX,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,3,0.02857142857142857,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+1,42,sorbic acid (anion),encoded,WSWCOQWTEOXDQX,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,1,0.038461538461538464,VZCYOOQTPOCHFL,maleic acid (dianion),37.0
+1,42,sorbic acid (anion),encoded,WSWCOQWTEOXDQX,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,2,0.030303030303030304,CERQOIWHTDAKMF,Methacrylic acid (anion),241.0
+1,42,sorbic acid (anion),encoded,WSWCOQWTEOXDQX,carboxylate | f-:O:-1:0 | nonaromatic alkene,5,3,0.02857142857142857,NIONDZDPPYHYKY,2-hexenoic acid (anion),5.0
+1,49,"1,2,3-Trimethylbenzene",encoded,FYGHSUNMUKGBRK,f-:C:0:1,15,1,0.5384615384615384,CTQNGGLPUBDAKN,o-Xylene,267.0
+1,49,"1,2,3-Trimethylbenzene",encoded,FYGHSUNMUKGBRK,f-:C:0:1,15,2,0.3076923076923077,YXFVVABEGXRONW,Toluene,295.0
+1,49,"1,2,3-Trimethylbenzene",encoded,FYGHSUNMUKGBRK,f-:C:0:1,15,3,0.25806451612903225,GSNUFIFRDBKVIE,"2,5-dimethylfuran",1030.0
+1,74,1-Methylpyrrolidine,encoded,AVFZOVWCLRSYKC,f-:N:0:0 | neutral amine,7,1,0.2222222222222222,IMNIMPAHZVJRPE,"1,4-Diazabicyclo[2.2.2]octane",60.0
+1,74,1-Methylpyrrolidine,encoded,AVFZOVWCLRSYKC,f-:N:0:0 | neutral amine,7,2,0.13333333333333333,MQTOSJVFKKJCRP,Azithromycin,170.0
+1,74,1-Methylpyrrolidine,encoded,AVFZOVWCLRSYKC,f-:N:0:0 | neutral amine,7,3,0.041666666666666664,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+1,75,1-Penten-3-one,encoded,JLIDVCMBCGBIEY,carbonyl | f-:O:0:0 | nonaromatic alkene,15,1,0.25925925925925924,FUSUHKVFWTUUBE,methyl vinyl ketone,1066.0
+1,75,1-Penten-3-one,encoded,JLIDVCMBCGBIEY,carbonyl | f-:O:0:0 | nonaromatic alkene,15,2,0.08571428571428572,LTYLUDGDHUEBGX,1-acetyl-1-cyclohexane,389.0
+1,75,1-Penten-3-one,encoded,JLIDVCMBCGBIEY,carbonyl | f-:O:0:0 | nonaromatic alkene,15,3,0.06666666666666667,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+1,78,"2,3-Dimethylphenol",encoded,QWBBPBRQALCEIZ,f-:O:0:0 | phenol,16,1,0.4482758620689655,KJCVRFUGPWSIIH,1-naphthol,425.0
+1,78,"2,3-Dimethylphenol",encoded,QWBBPBRQALCEIZ,f-:O:0:0 | phenol,16,2,0.4,YCIMNLLNPGFGHC,2-Hydroxyphenol,96.0
+1,78,"2,3-Dimethylphenol",encoded,QWBBPBRQALCEIZ,f-:O:0:0 | phenol,16,3,0.3225806451612903,RLSSMJSEOOYNOY,3-Methylphenol,118.0
+1,81,"2,4,6-Triiodophenol (anion)",encoded,VAPDZNUFNKUROY,f-:I:0:0 | phenolate,0,1,0.0,,,
+1,81,"2,4,6-Triiodophenol (anion)",encoded,VAPDZNUFNKUROY,f-:I:0:0 | phenolate,0,2,0.0,,,
+1,81,"2,4,6-Triiodophenol (anion)",encoded,VAPDZNUFNKUROY,f-:I:0:0 | phenolate,0,3,0.0,,,
+1,86,"2,4-Dimethylphenol",encoded,KUFFULVDNCHOFZ,f-:O:0:0 | phenol,15,1,0.3333333333333333,KJCVRFUGPWSIIH,1-naphthol,425.0
+1,86,"2,4-Dimethylphenol",encoded,KUFFULVDNCHOFZ,f-:O:0:0 | phenol,15,2,0.3333333333333333,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+1,86,"2,4-Dimethylphenol",encoded,KUFFULVDNCHOFZ,f-:O:0:0 | phenol,15,3,0.3333333333333333,YCIMNLLNPGFGHC,2-Hydroxyphenol,96.0
+1,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,WNTGYJSOUMFZEP,aryl ether | carboxylic acid | f-:Cl:0:0,2,1,0.22580645161290322,OVSKIKFHRZPJSS,"2,4-Dichlorophenoxyacetic acid",85.0
+1,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,WNTGYJSOUMFZEP,aryl ether | carboxylic acid | f-:Cl:0:0,2,2,0.22580645161290322,WHKUVVPPKQRRBV,2-Methyl-4-chlorophenoxyacetic acid,99.0
+1,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,WNTGYJSOUMFZEP,aryl ether | carboxylic acid | f-:Cl:0:0,2,3,0.0,,,
+1,111,3H-6-Methyluracil (anion),encoded,SHVCSCWHWMSGTE,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,6,1,0.34615384615384615,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",54.0
+1,111,3H-6-Methyluracil (anion),encoded,SHVCSCWHWMSGTE,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,6,2,0.19047619047619047,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",57.0
+1,111,3H-6-Methyluracil (anion),encoded,SHVCSCWHWMSGTE,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,6,3,0.15789473684210525,IQFYYKKMVGJFEH,Thymidine (anion),294.0
+1,115,3-Hydroxyphenol,encoded,GHMLBKRAJCXXBS,f-:O:0:0 | phenol,16,1,0.6521739130434783,RLSSMJSEOOYNOY,3-Methylphenol,118.0
+1,115,3-Hydroxyphenol,encoded,GHMLBKRAJCXXBS,f-:O:0:0 | phenol,16,2,0.46153846153846156,PROQIPRRNZUXQM,Estriol,209.0
+1,115,3-Hydroxyphenol,encoded,GHMLBKRAJCXXBS,f-:O:0:0 | phenol,16,3,0.46153846153846156,VOXZDWNPVJITMN,17β-Estradiol,63.0
+1,127,4-Methoxy-1-naphthalenesulfonic acid,encoded,NPLRGULPDAYSHW,aryl ether | f-:O:0:0,13,1,0.46875,GYPMBQZAVBFUIZ,"3,4-dimethoxytoluene",1401.0
+1,127,4-Methoxy-1-naphthalenesulfonic acid,encoded,NPLRGULPDAYSHW,aryl ether | f-:O:0:0,13,2,0.42424242424242425,ABDKAPXRBAPSQN,"3,4-dimethoxybenzene",8.0
+1,127,4-Methoxy-1-naphthalenesulfonic acid,encoded,NPLRGULPDAYSHW,aryl ether | f-:O:0:0,13,3,0.3793103448275862,IAKOZHOLGAGEJT,Methoxychlor,243.0
+1,128,4-Methoxycinnamic acid,encoded,AFDXODALSZRGIH,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,1,0.2727272727272727,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+1,128,4-Methoxycinnamic acid,encoded,AFDXODALSZRGIH,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,128,4-Methoxycinnamic acid,encoded,AFDXODALSZRGIH,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,129,4-Methoxycinnamic acid (anion),encoded,AFDXODALSZRGIH,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene,1,1,0.2727272727272727,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid (anion),9.0
+1,129,4-Methoxycinnamic acid (anion),encoded,AFDXODALSZRGIH,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene,1,2,0.0,,,
+1,129,4-Methoxycinnamic acid (anion),encoded,AFDXODALSZRGIH,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene,1,3,0.0,,,
+1,145,5'-Deoxycytidylic acid,encoded,NCMVOABPESMRCP,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,1,0.07547169811320754,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,67.0
+1,145,5'-Deoxycytidylic acid,encoded,NCMVOABPESMRCP,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,2,0.0,,,
+1,145,5'-Deoxycytidylic acid,encoded,NCMVOABPESMRCP,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,3,0.0,,,
+1,149,6-Methyluracil,encoded,SHVCSCWHWMSGTE,amide | aromatic nitrogen | f-:O:0:0,12,1,0.34615384615384615,ISAKRJDGNUQOIC,"1,3H-Uracil",58.0
+1,149,6-Methyluracil,encoded,SHVCSCWHWMSGTE,amide | aromatic nitrogen | f-:O:0:0,12,2,0.25,RWQNBRDOKXIBIV,"1,3H-Thymine",56.0
+1,149,6-Methyluracil,encoded,SHVCSCWHWMSGTE,amide | aromatic nitrogen | f-:O:0:0,12,3,0.16129032258064516,IQFYYKKMVGJFEH,Thymidine,293.0
+1,153,Acrylamide,encoded,HRPVXLWXLXDGHG,amide | f-:O:0:0 | nonaromatic alkene,1,1,0.06976744186046512,ZAIPMKNFIOOWCQ,Cephalexin (anion),184.0
+1,153,Acrylamide,encoded,HRPVXLWXLXDGHG,amide | f-:O:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,153,Acrylamide,encoded,HRPVXLWXLXDGHG,amide | f-:O:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,154,Acrylic acid,encoded,NIXOWILDQLNWCW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,1,0.34615384615384615,VZCYOOQTPOCHFL,Fumaric acid,33.0
+1,154,Acrylic acid,encoded,NIXOWILDQLNWCW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,2,0.25,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+1,154,Acrylic acid,encoded,NIXOWILDQLNWCW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,3,0.23333333333333334,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+1,160,Amidotrizoic acid,encoded,YVPYQUNUQOZFHG,amide | carboxylic acid | f-:I:0:0,0,1,0.0,,,
+1,160,Amidotrizoic acid,encoded,YVPYQUNUQOZFHG,amide | carboxylic acid | f-:I:0:0,0,2,0.0,,,
+1,160,Amidotrizoic acid,encoded,YVPYQUNUQOZFHG,amide | carboxylic acid | f-:I:0:0,0,3,0.0,,,
+1,162,Anatoxin-a,encoded,SGNXVBOIDPPRJJ,carbonyl | f-:O:0:0 | neutral amine | nonaromatic alkene,0,1,0.0,,,
+1,162,Anatoxin-a,encoded,SGNXVBOIDPPRJJ,carbonyl | f-:O:0:0 | neutral amine | nonaromatic alkene,0,2,0.0,,,
+1,162,Anatoxin-a,encoded,SGNXVBOIDPPRJJ,carbonyl | f-:O:0:0 | neutral amine | nonaromatic alkene,0,3,0.0,,,
+1,166,Asparagine,encoded,DCXYFEDJOCDNAF,amide | carboxylate | f-:O:-1:0 | neutral amine,2,1,0.32142857142857145,ZDXPYRJPNDTMRX,Glutamine,220.0
+1,166,Asparagine,encoded,DCXYFEDJOCDNAF,amide | carboxylate | f-:O:-1:0 | neutral amine,2,2,0.07317073170731707,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+1,166,Asparagine,encoded,DCXYFEDJOCDNAF,amide | carboxylate | f-:O:-1:0 | neutral amine,2,3,0.0,,,
+1,168,Atenolol (protonated),encoded,METKIMKYRPQLGS,amide | ammonium | aryl ether | f-:O:0:0,1,1,0.1282051282051282,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+1,168,Atenolol (protonated),encoded,METKIMKYRPQLGS,amide | ammonium | aryl ether | f-:O:0:0,1,2,0.0,,,
+1,168,Atenolol (protonated),encoded,METKIMKYRPQLGS,amide | ammonium | aryl ether | f-:O:0:0,1,3,0.0,,,
+1,169,Atenolol,encoded,METKIMKYRPQLGS,amide | aryl ether | f-:N:0:0 | neutral amine,1,1,0.1282051282051282,GOEMGAFJFRBGGG,Acebutolol,151.0
+1,169,Atenolol,encoded,METKIMKYRPQLGS,amide | aryl ether | f-:N:0:0 | neutral amine,1,2,0.0,,,
+1,169,Atenolol,encoded,METKIMKYRPQLGS,amide | aryl ether | f-:N:0:0 | neutral amine,1,3,0.0,,,
+1,177,Bezafibrate,encoded,IIBYAHWJQTYFKB,amide | aryl ether | carboxylic acid | f-:Cl:0:0,0,1,0.0,,,
+1,177,Bezafibrate,encoded,IIBYAHWJQTYFKB,amide | aryl ether | carboxylic acid | f-:Cl:0:0,0,2,0.0,,,
+1,177,Bezafibrate,encoded,IIBYAHWJQTYFKB,amide | aryl ether | carboxylic acid | f-:Cl:0:0,0,3,0.0,,,
+1,178,bis(2-Hydroxyethyl)disulfide,encoded,KYNFOMQIXZUKRK,f-:S:0:0 | neutral divalent sulfur,10,1,0.18518518518518517,MDRSCZVLVWVUTC,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,379.0
+1,178,bis(2-Hydroxyethyl)disulfide,encoded,KYNFOMQIXZUKRK,f-:S:0:0 | neutral divalent sulfur,10,2,0.10344827586206896,GUVLYNGULCJVDO,"S-ethyl-N,N-dipropylthiocarbamate",285.0
+1,178,bis(2-Hydroxyethyl)disulfide,encoded,KYNFOMQIXZUKRK,f-:S:0:0 | neutral divalent sulfur,10,3,0.07407407407407407,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,370.0
+1,182,Carbamazepine,encoded,FFGPTBGBLSHEPO,amide | f-:O:0:0 | nonaromatic alkene,1,1,0.023255813953488372,ZAIPMKNFIOOWCQ,Cephalexin (anion),184.0
+1,182,Carbamazepine,encoded,FFGPTBGBLSHEPO,amide | f-:O:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,182,Carbamazepine,encoded,FFGPTBGBLSHEPO,amide | f-:O:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,183,Carbofuran,encoded,DUEPRVBVGDRKAG,amide | aryl ether | f-:O:0:0,1,1,0.0784313725490196,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+1,183,Carbofuran,encoded,DUEPRVBVGDRKAG,amide | aryl ether | f-:O:0:0,1,2,0.0,,,
+1,183,Carbofuran,encoded,DUEPRVBVGDRKAG,amide | aryl ether | f-:O:0:0,1,3,0.0,,,
+1,187,Ciprofloxacin (anion),encoded,MYSWGUAQZAJSOK,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,1,0.3939393939393939,OGJPXUAPXNRGGI,norfloxacin (-1),1122.0
+1,187,Ciprofloxacin (anion),encoded,MYSWGUAQZAJSOK,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,2,0.19047619047619047,SPFYMRJSYKOXGV,Enrofloxacin,208.0
+1,187,Ciprofloxacin (anion),encoded,MYSWGUAQZAJSOK,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,3,0.0,,,
+1,188,"cis-1,2-Dibromoethene",encoded,UWTUEMKLYAGTNQ,f-:Br:0:0 | nonaromatic alkene,1,1,0.1875,INLLPKCGLOXCIV,Vinyl bromide,313.0
+1,188,"cis-1,2-Dibromoethene",encoded,UWTUEMKLYAGTNQ,f-:Br:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,188,"cis-1,2-Dibromoethene",encoded,UWTUEMKLYAGTNQ,f-:Br:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,192,Cyclohexylamine,encoded,PAFZNILMFXTMIY,f-:N:0:0 | neutral amine,17,1,0.1111111111111111,AVKNGPAMCBSNSO,Cyclohexanemethylamine,191.0
+1,192,Cyclohexylamine,encoded,PAFZNILMFXTMIY,f-:N:0:0 | neutral amine,17,2,0.06666666666666667,MQTOSJVFKKJCRP,Azithromycin,170.0
+1,192,Cyclohexylamine,encoded,PAFZNILMFXTMIY,f-:N:0:0 | neutral amine,17,3,0.05555555555555555,YBRBMKDOPFTVDT,tert-Butylamine,291.0
+1,195,Cytidine,encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,1,0.59375,CKTSBUTUHBMZGZ,2'-Deoxycytidine,93.0
+1,195,Cytidine,encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,2,0.0,,,
+1,195,Cytidine,encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,3,0.0,,,
+1,196,Cytidine (protonated),encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,0,1,0.0,,,
+1,196,Cytidine (protonated),encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,0,2,0.0,,,
+1,196,Cytidine (protonated),encoded,UHDGCWIWMRVCDJ,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,0,3,0.0,,,
+1,203,Dimethylamine,encoded,ROSDSFDQCJNGOL,f-:N:0:0 | neutral amine,9,1,0.15,UNFWWIHTNXNPBV,Spectinomycin,287.0
+1,203,Dimethylamine,encoded,ROSDSFDQCJNGOL,f-:N:0:0 | neutral amine,9,2,0.06666666666666667,HPNMFZURTQLUMO,Diethylamine,200.0
+1,203,Dimethylamine,encoded,ROSDSFDQCJNGOL,f-:N:0:0 | neutral amine,9,3,0.05263157894736842,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+1,206,Dimethylethanolamine,encoded,UEEJHVSXFDXPFK,f-:N:0:0 | neutral amine,14,1,0.2857142857142857,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,102.0
+1,206,Dimethylethanolamine,encoded,UEEJHVSXFDXPFK,f-:N:0:0 | neutral amine,14,2,0.2857142857142857,TVYLLZQTGLZFBW,Tramadol,297.0
+1,206,Dimethylethanolamine,encoded,UEEJHVSXFDXPFK,f-:N:0:0 | neutral amine,14,3,0.13043478260869565,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+1,214,Ethyl N-piperazine carboxylate,encoded,LNOQURRKNJKKBU,amide | f-:N:0:0 | neutral amine,1,1,0.04,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,123.0
+1,214,Ethyl N-piperazine carboxylate,encoded,LNOQURRKNJKKBU,amide | f-:N:0:0 | neutral amine,1,2,0.0,,,
+1,214,Ethyl N-piperazine carboxylate,encoded,LNOQURRKNJKKBU,amide | f-:N:0:0 | neutral amine,1,3,0.0,,,
+1,223,Glycine,encoded,DHMQDGOQFOQNFH,carboxylate | f-:O:-1:0 | neutral amine,8,1,0.19047619047619047,COLNVLDHVKWLRT,Phenylalanine,273.0
+1,223,Glycine,encoded,DHMQDGOQFOQNFH,carboxylate | f-:O:-1:0 | neutral amine,8,2,0.19047619047619047,KZSNJWFQEVHDMF,Valine,311.0
+1,223,Glycine,encoded,DHMQDGOQFOQNFH,carboxylate | f-:O:-1:0 | neutral amine,8,3,0.19047619047619047,MTCFGRXMJLQNBG,Serine,284.0
+1,242,Methanesulfinate,encoded,XNEFVTBPCXGIRX,f-:S:0:0,10,1,0.2777777777777778,IAZDPXIOMUYVGZ,Dimethyl sulfoxide,202.0
+1,242,Methanesulfinate,encoded,XNEFVTBPCXGIRX,f-:S:0:0,10,2,0.07407407407407407,NFYQSNJGHMJTRQ,Indigotrisulfonate,230.0
+1,242,Methanesulfinate,encoded,XNEFVTBPCXGIRX,f-:S:0:0,10,3,0.07407407407407407,SRSXLGNVWSONIS,Benzene sulfonate (anion),173.0
+1,249,Microcystin-LR,encoded,ZYZCGGRZINLQBL,amide | carboxylic acid | f-:N:0:0 | nonaromatic alkene,0,1,0.0,,,
+1,249,Microcystin-LR,encoded,ZYZCGGRZINLQBL,amide | carboxylic acid | f-:N:0:0 | nonaromatic alkene,0,2,0.0,,,
+1,249,Microcystin-LR,encoded,ZYZCGGRZINLQBL,amide | carboxylic acid | f-:N:0:0 | nonaromatic alkene,0,3,0.0,,,
+1,252,Morpholine,encoded,YNAVUWVOSKDBBP,f-:N:0:0 | neutral amine,3,1,0.1111111111111111,IMNIMPAHZVJRPE,"1,4-Diazabicyclo[2.2.2]octane",60.0
+1,252,Morpholine,encoded,YNAVUWVOSKDBBP,f-:N:0:0 | neutral amine,3,2,0.04,UNFWWIHTNXNPBV,Spectinomycin,287.0
+1,252,Morpholine,encoded,YNAVUWVOSKDBBP,f-:N:0:0 | neutral amine,3,3,0.03225806451612903,MQTOSJVFKKJCRP,Azithromycin,170.0
+1,256,"N,N-Dimethylcyclohexylamine",encoded,SVYKKECYCPFKGB,f-:N:0:0 | neutral amine,9,1,0.17391304347826086,TVYLLZQTGLZFBW,Tramadol,297.0
+1,256,"N,N-Dimethylcyclohexylamine",encoded,SVYKKECYCPFKGB,f-:N:0:0 | neutral amine,9,2,0.13043478260869565,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+1,256,"N,N-Dimethylcyclohexylamine",encoded,SVYKKECYCPFKGB,f-:N:0:0 | neutral amine,9,3,0.125,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,102.0
+1,264,N-ϵ-Acetyllysine,encoded,DTERQYGMUDWYAZ,amide | carboxylate | f-:O:-1:0 | neutral amine,2,1,0.14705882352941177,ZDXPYRJPNDTMRX,Glutamine,220.0
+1,264,N-ϵ-Acetyllysine,encoded,DTERQYGMUDWYAZ,amide | carboxylate | f-:O:-1:0 | neutral amine,2,2,0.14285714285714285,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+1,264,N-ϵ-Acetyllysine,encoded,DTERQYGMUDWYAZ,amide | carboxylate | f-:O:-1:0 | neutral amine,2,3,0.0,,,
+1,265,Orotic acid,encoded,PXQPEWDEAKTCGB,amide | aromatic nitrogen | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+1,265,Orotic acid,encoded,PXQPEWDEAKTCGB,amide | aromatic nitrogen | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+1,265,Orotic acid,encoded,PXQPEWDEAKTCGB,amide | aromatic nitrogen | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+1,271,Phenol,encoded,ISWSIDIOOBJBQZ,f-:O:0:0 | phenol,15,1,0.5555555555555556,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+1,271,Phenol,encoded,ISWSIDIOOBJBQZ,f-:O:0:0 | phenol,15,2,0.5555555555555556,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+1,271,Phenol,encoded,ISWSIDIOOBJBQZ,f-:O:0:0 | phenol,15,3,0.5555555555555556,IISBACLAFKSPIT,Bisphenol-A,179.0
+1,272,Phenol (anion),encoded,ISWSIDIOOBJBQZ,f-:O:-1:0 | phenolate,17,1,0.5555555555555556,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+1,272,Phenol (anion),encoded,ISWSIDIOOBJBQZ,f-:O:-1:0 | phenolate,17,2,0.5555555555555556,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+1,272,Phenol (anion),encoded,ISWSIDIOOBJBQZ,f-:O:-1:0 | phenolate,17,3,0.5555555555555556,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+1,280,Quinoline,encoded,SMWDFEZZVXVKRB,aromatic nitrogen | f-:N:0:1,20,1,0.375,HYZJCKYKOHLVJF,benzimidazole,365.0
+1,280,Quinoline,encoded,SMWDFEZZVXVKRB,aromatic nitrogen | f-:N:0:1,20,2,0.2916666666666667,SIKJAQJRHWYJAI,indole,372.0
+1,280,Quinoline,encoded,SMWDFEZZVXVKRB,aromatic nitrogen | f-:N:0:1,20,3,0.2692307692307692,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),147.0
+1,292,Threonine,encoded,AYFVYJQAPQTCCC,carboxylate | f-:O:-1:0 | neutral amine,8,1,0.6111111111111112,KZSNJWFQEVHDMF,Valine,311.0
+1,292,Threonine,encoded,AYFVYJQAPQTCCC,carboxylate | f-:O:-1:0 | neutral amine,8,2,0.5789473684210527,AGPKZVBTJJNPAG,Isoleucine,231.0
+1,292,Threonine,encoded,AYFVYJQAPQTCCC,carboxylate | f-:O:-1:0 | neutral amine,8,3,0.38095238095238093,MTCFGRXMJLQNBG,Serine,284.0
+1,307,Trimethylamine,encoded,GETQZCLCWQTVFV,f-:N:0:0 | neutral amine,7,1,0.17647058823529413,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+1,307,Trimethylamine,encoded,GETQZCLCWQTVFV,f-:N:0:0 | neutral amine,7,2,0.16666666666666666,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,102.0
+1,307,Trimethylamine,encoded,GETQZCLCWQTVFV,f-:N:0:0 | neutral amine,7,3,0.16666666666666666,TVYLLZQTGLZFBW,Tramadol,297.0
+1,309,Tylosin (protonated),encoded,WBPYTXDJUQJLPQ,ammonium | carbonyl | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+1,309,Tylosin (protonated),encoded,WBPYTXDJUQJLPQ,ammonium | carbonyl | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+1,309,Tylosin (protonated),encoded,WBPYTXDJUQJLPQ,ammonium | carbonyl | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+1,310,Tylosine,encoded,WBPYTXDJUQJLPQ,carbonyl | f-:N:0:0 | neutral amine | nonaromatic alkene,0,1,0.0,,,
+1,310,Tylosine,encoded,WBPYTXDJUQJLPQ,carbonyl | f-:N:0:0 | neutral amine | nonaromatic alkene,0,2,0.0,,,
+1,310,Tylosine,encoded,WBPYTXDJUQJLPQ,carbonyl | f-:N:0:0 | neutral amine | nonaromatic alkene,0,3,0.0,,,
+1,318,Vinylsulfonate ion (anion),encoded,NLVXSWCKKBEXTG,f-:S:0:0 | nonaromatic alkene,1,1,0.2692307692307692,CILDJVVXNMDAGY,phenyl vinylsulfonate,26.0
+1,318,Vinylsulfonate ion (anion),encoded,NLVXSWCKKBEXTG,f-:S:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,318,Vinylsulfonate ion (anion),encoded,NLVXSWCKKBEXTG,f-:S:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,321,Ciprofloxacin (protonated),encoded,MYSWGUAQZAJSOK,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,2,1,0.23809523809523808,OGJPXUAPXNRGGI,norfloxacin (+1),1124.0
+1,321,Ciprofloxacin (protonated),encoded,MYSWGUAQZAJSOK,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,2,2,0.21052631578947367,GSDSWSVVBLHKDQ,levofloxacin (+1),1121.0
+1,321,Ciprofloxacin (protonated),encoded,MYSWGUAQZAJSOK,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,2,3,0.0,,,
+1,325,N-nitrosopyrrolidine,encoded,WNYADZVDBIBLJJ,f-:O:0:0,66,1,0.17647058823529413,UMFJAHHVKNCGLG,N-nitrosodimethylamine,25.0
+1,325,N-nitrosopyrrolidine,encoded,WNYADZVDBIBLJJ,f-:O:0:0,66,2,0.09523809523809523,BZKFMUIJRXWWQK,2-cyclopenten-1-one,390.0
+1,325,N-nitrosopyrrolidine,encoded,WNYADZVDBIBLJJ,f-:O:0:0,66,3,0.09523809523809523,FRQMUZJSZHZSGN,Medroxyprogesterone,239.0
+1,329,sulfamethazine,encoded,ASWVTGNCAZCNNR,aromatic nitrogen | f-:N:0:1 | neutral amine,7,1,0.23333333333333334,JLKIGFTWXXRPMT,Sulfamethoxazole,289.0
+1,329,sulfamethazine,encoded,ASWVTGNCAZCNNR,aromatic nitrogen | f-:N:0:1 | neutral amine,7,2,0.15625,IEDVJHCEMCRBQM,Trimethoprim,306.0
+1,329,sulfamethazine,encoded,ASWVTGNCAZCNNR,aromatic nitrogen | f-:N:0:1 | neutral amine,7,3,0.15625,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",82.0
+1,337,3-chloromethylparaben (anion),encoded,ZSBIMTDWIGWJPW,f-:Cl:0:0 | phenolate,0,1,0.0,,,
+1,337,3-chloromethylparaben (anion),encoded,ZSBIMTDWIGWJPW,f-:Cl:0:0 | phenolate,0,2,0.0,,,
+1,337,3-chloromethylparaben (anion),encoded,ZSBIMTDWIGWJPW,f-:Cl:0:0 | phenolate,0,3,0.0,,,
+1,346,"1,2,3-triazole",encoded,QWENRTYMTSOGBR,aromatic nitrogen | f-:N:0:1,15,1,0.2857142857142857,WTKZEGDFNFYCGP,pyrazole,378.0
+1,346,"1,2,3-triazole",encoded,QWENRTYMTSOGBR,aromatic nitrogen | f-:N:0:1,15,2,0.1875,QRUDEWIWKLJBPS,Benzotriazole,175.0
+1,346,"1,2,3-triazole",encoded,QWENRTYMTSOGBR,aromatic nitrogen | f-:N:0:1,15,3,0.18518518518518517,LRUDIIUSNGCQKF,5-Methylbenzotriazole,146.0
+1,347,"1,2,3-triazole (monoanion)",encoded,QWENRTYMTSOGBR,anionic nitrogen | aromatic nitrogen | f-:N:-1:1,0,1,0.0,,,
+1,347,"1,2,3-triazole (monoanion)",encoded,QWENRTYMTSOGBR,anionic nitrogen | aromatic nitrogen | f-:N:-1:1,0,2,0.0,,,
+1,347,"1,2,3-triazole (monoanion)",encoded,QWENRTYMTSOGBR,anionic nitrogen | aromatic nitrogen | f-:N:-1:1,0,3,0.0,,,
+1,348,"1,2-isothiazole",encoded,ZLTPDFXIESTBQG,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,1,0.20833333333333334,VZWOXDYRBDIHMA,2-methylthiazole,357.0
+1,348,"1,2-isothiazole",encoded,ZLTPDFXIESTBQG,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,2,0.1111111111111111,IOJUPLGTWVMSFF,"1,3-benzothiazole",350.0
+1,348,"1,2-isothiazole",encoded,ZLTPDFXIESTBQG,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,3,0.08,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,384.0
+1,351,"1,3-benzoxazole",encoded,BCMCBBGGLRIHSE,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,1,0.13333333333333333,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",106.0
+1,351,"1,3-benzoxazole",encoded,BCMCBBGGLRIHSE,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,2,0.12903225806451613,JLKIGFTWXXRPMT,Sulfamethoxazole,289.0
+1,351,"1,3-benzoxazole",encoded,BCMCBBGGLRIHSE,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,3,0.1111111111111111,CTAPFRYPJLPFDF,"1,2-isoxazole",349.0
+1,353,1-benzothiophene,encoded,FCEHBMOGCRZNNI,aromatic sulfur | f-:S:0:1,5,1,0.391304347826087,IOJUPLGTWVMSFF,"1,3-benzothiazole",350.0
+1,353,1-benzothiophene,encoded,FCEHBMOGCRZNNI,aromatic sulfur | f-:S:0:1,5,2,0.24,VZWOXDYRBDIHMA,2-methylthiazole,357.0
+1,353,1-benzothiophene,encoded,FCEHBMOGCRZNNI,aromatic sulfur | f-:S:0:1,5,3,0.2,YTPLMLYBLZKORZ,thiophene,387.0
+1,354,2-methyloxazole,encoded,ZCHCHJQEWYIJDQ,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,1,0.20833333333333334,CTAPFRYPJLPFDF,"1,2-isoxazole",349.0
+1,354,2-methyloxazole,encoded,ZCHCHJQEWYIJDQ,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,2,0.17857142857142858,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",106.0
+1,354,2-methyloxazole,encoded,ZCHCHJQEWYIJDQ,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,3,0.0967741935483871,JLKIGFTWXXRPMT,Sulfamethoxazole,289.0
+1,361,4-oxazolecarboxaldehyde,encoded,JBWIIXBEPINWPB,aromatic nitrogen | aromatic oxygen | carbonyl | f-:O:0:0,0,1,0.0,,,
+1,361,4-oxazolecarboxaldehyde,encoded,JBWIIXBEPINWPB,aromatic nitrogen | aromatic oxygen | carbonyl | f-:O:0:0,0,2,0.0,,,
+1,361,4-oxazolecarboxaldehyde,encoded,JBWIIXBEPINWPB,aromatic nitrogen | aromatic oxygen | carbonyl | f-:O:0:0,0,3,0.0,,,
+1,368,dipheynyl sulfide,encoded,LTYMSROWYAPPGB,f-:S:0:0 | neutral divalent sulfur,10,1,0.09090909090909091,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,370.0
+1,368,dipheynyl sulfide,encoded,LTYMSROWYAPPGB,f-:S:0:0 | neutral divalent sulfur,10,2,0.0625,QMMFVYPAHWMCMS,dimethyl sulfide,367.0
+1,368,dipheynyl sulfide,encoded,LTYMSROWYAPPGB,f-:S:0:0 | neutral divalent sulfur,10,3,0.041666666666666664,QGLZXHRNAYXIBU,aldicarb,364.0
+1,373,irgarol,encoded,HDHLIWCXDDZUFH,aromatic nitrogen | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,1,0.0,,,
+1,373,irgarol,encoded,HDHLIWCXDDZUFH,aromatic nitrogen | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,2,0.0,,,
+1,373,irgarol,encoded,HDHLIWCXDDZUFH,aromatic nitrogen | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,3,0.0,,,
+1,376,oxazole,encoded,ZCQWOFVYLHDMMC,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,1,0.23809523809523808,CTAPFRYPJLPFDF,"1,2-isoxazole",349.0
+1,376,oxazole,encoded,ZCQWOFVYLHDMMC,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,2,0.07142857142857142,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",106.0
+1,376,oxazole,encoded,ZCQWOFVYLHDMMC,aromatic nitrogen | aromatic oxygen | f-:N:0:1,3,3,0.06896551724137931,JLKIGFTWXXRPMT,Sulfamethoxazole,289.0
+1,383,thiazole,encoded,FZWLAAWBMGSTSO,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,1,0.2608695652173913,VZWOXDYRBDIHMA,2-methylthiazole,357.0
+1,383,thiazole,encoded,FZWLAAWBMGSTSO,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,2,0.22727272727272727,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,384.0
+1,383,thiazole,encoded,FZWLAAWBMGSTSO,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,3,0.2,IOJUPLGTWVMSFF,"1,3-benzothiazole",350.0
+1,394,3-butyn-1-ol,encoded,OTJZCIYGRUNXTP,alkyne | f-:O:0:0,1,1,0.1,KKAHGSQLSTUDAV,3-butynoic acid,395.0
+1,394,3-butyn-1-ol,encoded,OTJZCIYGRUNXTP,alkyne | f-:O:0:0,1,2,0.0,,,
+1,394,3-butyn-1-ol,encoded,OTJZCIYGRUNXTP,alkyne | f-:O:0:0,1,3,0.0,,,
+1,405,sorbic aldehyde,encoded,BATOPAZDIZEVQF,carbonyl | f-:O:0:0 | nonaromatic alkene,7,1,0.13636363636363635,JGEMYUOFGVHXKV,"cis-2-buten-1,4-dial",400.0
+1,405,sorbic aldehyde,encoded,BATOPAZDIZEVQF,carbonyl | f-:O:0:0 | nonaromatic alkene,7,2,0.13333333333333333,ACWQBUSCFPJUPN,trans-2-methyl-2-butenal,410.0
+1,405,sorbic aldehyde,encoded,BATOPAZDIZEVQF,carbonyl | f-:O:0:0 | nonaromatic alkene,7,3,0.13333333333333333,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+1,406,"trans,trans-muconic acid",encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,1,0.4090909090909091,VZCYOOQTPOCHFL,Fumaric acid,33.0
+1,406,"trans,trans-muconic acid",encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,2,0.2903225806451613,WBYWAXJHAXSJNI,Cinnamic acid,31.0
+1,406,"trans,trans-muconic acid",encoded,TXXHDPDFNKHHGW,carboxylic acid | f-:O:0:0 | nonaromatic alkene,5,3,0.2727272727272727,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+1,407,"trans,trans-muconic acid (monoanion)",encoded,TXXHDPDFNKHHGW,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,1,0.32142857142857145,VZCYOOQTPOCHFL,fumaric acid (monoanion),402.0
+1,407,"trans,trans-muconic acid (monoanion)",encoded,TXXHDPDFNKHHGW,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,2,0.0,,,
+1,407,"trans,trans-muconic acid (monoanion)",encoded,TXXHDPDFNKHHGW,carboxylate | carboxylic acid | f-:O:0:0 | nonaromatic alkene,1,3,0.0,,,
+1,408,"trans,trans-muconic acid (dianion)",encoded,TXXHDPDFNKHHGW,carboxylate | f-:O:0:0 | nonaromatic alkene,5,1,0.4090909090909091,VZCYOOQTPOCHFL,Fumaric acid (dianion),34.0
+1,408,"trans,trans-muconic acid (dianion)",encoded,TXXHDPDFNKHHGW,carboxylate | f-:O:0:0 | nonaromatic alkene,5,2,0.2903225806451613,WBYWAXJHAXSJNI,Cinnamic acid (anion),32.0
+1,408,"trans,trans-muconic acid (dianion)",encoded,TXXHDPDFNKHHGW,carboxylate | f-:O:0:0 | nonaromatic alkene,5,3,0.2903225806451613,XMMRNCHTDONGRJ,4-Nitrocinnamic acid (anion),133.0
+1,420,tetrachlorocatechol (anion),encoded,SBQZVLLSNGZXLX,f-:O:-1:0 | phenol | phenolate,1,1,0.13333333333333333,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+1,420,tetrachlorocatechol (anion),encoded,SBQZVLLSNGZXLX,f-:O:-1:0 | phenol | phenolate,1,2,0.0,,,
+1,420,tetrachlorocatechol (anion),encoded,SBQZVLLSNGZXLX,f-:O:-1:0 | phenol | phenolate,1,3,0.0,,,
+1,421,tetrachlorocatechol,encoded,SBQZVLLSNGZXLX,f-:Cl:0:0 | phenol,8,1,0.3684210526315789,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol",422.0
+1,421,tetrachlorocatechol,encoded,SBQZVLLSNGZXLX,f-:Cl:0:0 | phenol,8,2,0.2727272727272727,UMPSXRYVXUPCOS,"2,3-Dichlorophenol",77.0
+1,421,tetrachlorocatechol,encoded,SBQZVLLSNGZXLX,f-:Cl:0:0 | phenol,8,3,0.21052631578947367,LINPIYWFGCPVIE,"2,4,6-trichlorophenol",416.0
+1,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,RCBKHVTUYAGMLB,f-:Cl:0:0 | nonaromatic alkene,11,1,0.1935483870967742,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+1,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,RCBKHVTUYAGMLB,f-:Cl:0:0 | nonaromatic alkene,11,2,0.13793103448275862,PNNFEYPWPCDLOC,Dichloromaleic acid,19.0
+1,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,RCBKHVTUYAGMLB,f-:Cl:0:0 | nonaromatic alkene,11,3,0.11538461538461539,LGXVIGDEPROXKC,"1,1-Dichloroethene",47.0
+1,1103,tamoxifen (+1),encoded,NKANXQFJJICGDU,ammonium | aryl ether | f-:C:0:0 | nonaromatic alkene,0,1,0.0,,,
+1,1103,tamoxifen (+1),encoded,NKANXQFJJICGDU,ammonium | aryl ether | f-:C:0:0 | nonaromatic alkene,0,2,0.0,,,
+1,1103,tamoxifen (+1),encoded,NKANXQFJJICGDU,ammonium | aryl ether | f-:C:0:0 | nonaromatic alkene,0,3,0.0,,,
+1,1112,1-ethinyl-1-cyclohexanol,encoded,QYLFHLNFIHBCPR,alkyne | f-:O:0:0,2,1,0.08333333333333333,VIKNJXKGJWUCNN,Norethindrone,262.0
+1,1112,1-ethinyl-1-cyclohexanol,encoded,QYLFHLNFIHBCPR,alkyne | f-:O:0:0,2,2,0.08333333333333333,WWYNJERNGUHSAO,Levonorgestrel,235.0
+1,1112,1-ethinyl-1-cyclohexanol,encoded,QYLFHLNFIHBCPR,alkyne | f-:O:0:0,2,3,0.0,,,
+1,1477,tetranitromethane,encoded,NYTOUQBROMCLBJ,f-:O:0:0,63,1,0.09090909090909091,DCOPUUMXTXDBNB,diclofenac (anion),45.0
+1,1477,tetranitromethane,encoded,NYTOUQBROMCLBJ,f-:O:0:0,63,2,0.09090909090909091,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid (anion)",104.0
+1,1477,tetranitromethane,encoded,NYTOUQBROMCLBJ,f-:O:0:0,63,3,0.09090909090909091,VZCYOOQTPOCHFL,Fumaric acid (dianion),34.0
+1,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+1,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+1,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+1,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,2,1,0.21875,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+1,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,2,2,0.1111111111111111,ZDXPYRJPNDTMRX,Glutamine,220.0
+1,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,2,3,0.0,,,
+1,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+1,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+1,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+1,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,2,1,0.68,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+1,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,2,2,0.10256410256410256,ZDXPYRJPNDTMRX,Glutamine,220.0
+1,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,2,3,0.0,,,
+1,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.047619047619047616,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+1,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+1,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+1,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.044444444444444446,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+1,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+1,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+1,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+1,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+1,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+1,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,1,0.08333333333333333,NLHHRLWOUZZQLW,acrylonitrile,15.0
+1,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,2,0.0,,,
+1,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,3,0.0,,,
+1,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+1,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+1,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+1,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+1,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+1,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+1,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,18,1,0.14285714285714285,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+1,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,18,2,0.13636363636363635,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+1,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,18,3,0.13636363636363635,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid",7.0
+1,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+1,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+1,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+1,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+1,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+1,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+1,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+1,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+1,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+1,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+1,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+1,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+1,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+1,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+1,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+1,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+1,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+1,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+1,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+1,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+1,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,6,2-methoxyphenol (anion),encoded,LHGVFZTZFXWLCP,aryl ether | f-:O:-1:0 | phenolate,1,1,0.32432432432432434,XEFQLINVKFYRCS,Triclosan (anion),302.0
+2,6,2-methoxyphenol (anion),encoded,LHGVFZTZFXWLCP,aryl ether | f-:O:-1:0 | phenolate,1,2,0.0,,,
+2,6,2-methoxyphenol (anion),encoded,LHGVFZTZFXWLCP,aryl ether | f-:O:-1:0 | phenolate,1,3,0.0,,,
+2,8,"3,4-dimethoxybenzene",encoded,ABDKAPXRBAPSQN,aryl ether | f-:O:0:0,13,1,0.6551724137931034,GYPMBQZAVBFUIZ,"3,4-dimethoxytoluene",1401.0
+2,8,"3,4-dimethoxybenzene",encoded,ABDKAPXRBAPSQN,aryl ether | f-:O:0:0,13,2,0.42424242424242425,NPLRGULPDAYSHW,4-Methoxy-1-naphthalenesulfonic acid,127.0
+2,8,"3,4-dimethoxybenzene",encoded,ABDKAPXRBAPSQN,aryl ether | f-:O:0:0,13,3,0.4,KCIZTNZGSBSSRM,"3,4,5-Trimethoxytoluene",103.0
+2,15,acrylonitrile,encoded,NLHHRLWOUZZQLW,f-:N:0:0 | nitrile | nonaromatic alkene,0,1,0.0,,,
+2,15,acrylonitrile,encoded,NLHHRLWOUZZQLW,f-:N:0:0 | nitrile | nonaromatic alkene,0,2,0.0,,,
+2,15,acrylonitrile,encoded,NLHHRLWOUZZQLW,f-:N:0:0 | nitrile | nonaromatic alkene,0,3,0.0,,,
+2,21,ketoprofen,encoded,DKYWVDODHFEZIM,carbonyl | carboxylic acid | f-:O:0:0,4,1,0.16666666666666666,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),321.0
+2,21,ketoprofen,encoded,DKYWVDODHFEZIM,carbonyl | carboxylic acid | f-:O:0:0,4,2,0.15,OGJPXUAPXNRGGI,norfloxacin (+1),1124.0
+2,21,ketoprofen,encoded,DKYWVDODHFEZIM,carbonyl | carboxylic acid | f-:O:0:0,4,3,0.1388888888888889,DPSPPJIUMHPXMA,Flumequine,216.0
+2,28,"trans-1,2-dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,1,0.17647058823529413,XSTXAVWGXDQKEL,Trichloroethene,300.0
+2,28,"trans-1,2-dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,2,0.09090909090909091,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+2,28,"trans-1,2-dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,3,0.08333333333333333,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+2,44,β-cyclocitral,encoded,MOQGCGNUWBPGTQ,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.10344827586206896,STNJBCKSHOAVAJ,methacrolein,1057.0
+2,44,β-cyclocitral,encoded,MOQGCGNUWBPGTQ,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.10256410256410256,DTCCTIQRPGSLPT,trans-2-pentanal,411.0
+2,44,β-cyclocitral,encoded,MOQGCGNUWBPGTQ,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.1,ACWQBUSCFPJUPN,trans-2-methyl-2-butenal,410.0
+2,46,"(7,9H-)Adenine",encoded,GFFGJBXGBJISGV,aromatic nitrogen | f-:N:0:1 | neutral amine,7,1,0.20689655172413793,OIRDTQYFTABQOQ,Adenosine,157.0
+2,46,"(7,9H-)Adenine",encoded,GFFGJBXGBJISGV,aromatic nitrogen | f-:N:0:1 | neutral amine,7,2,0.20689655172413793,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,92.0
+2,46,"(7,9H-)Adenine",encoded,GFFGJBXGBJISGV,aromatic nitrogen | f-:N:0:1 | neutral amine,7,3,0.13333333333333333,IEDVJHCEMCRBQM,Trimethoprim,306.0
+2,47,"1,1-Dichloroethene",encoded,LGXVIGDEPROXKC,f-:Cl:0:0 | nonaromatic alkene,8,1,0.2,CYTYCFOTNPOANT,tetrachloroethene,27.0
+2,47,"1,1-Dichloroethene",encoded,LGXVIGDEPROXKC,f-:Cl:0:0 | nonaromatic alkene,8,2,0.15,RCBKHVTUYAGMLB,"1,1,2,3-tetrachloro-1,3-butadiene",1083.0
+2,47,"1,1-Dichloroethene",encoded,LGXVIGDEPROXKC,f-:Cl:0:0 | nonaromatic alkene,8,3,0.13636363636363635,PNNFEYPWPCDLOC,Dichloromaleic acid,19.0
+2,48,"1,1-Dichloropropene",encoded,ZAIDIVBQUMFXEC,f-:Cl:0:0 | nonaromatic alkene,8,1,0.24,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+2,48,"1,1-Dichloropropene",encoded,ZAIDIVBQUMFXEC,f-:Cl:0:0 | nonaromatic alkene,8,2,0.2222222222222222,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+2,48,"1,1-Dichloropropene",encoded,ZAIDIVBQUMFXEC,f-:Cl:0:0 | nonaromatic alkene,8,3,0.16666666666666666,CYTYCFOTNPOANT,tetrachloroethene,27.0
+2,51,"1,3,5-Trimethylbenzene",encoded,AUHZEENZYGFFBQ,f-:C:0:1,11,1,0.2857142857142857,URLKBWYHVLBVBO,p-Xylene,278.0
+2,51,"1,3,5-Trimethylbenzene",encoded,AUHZEENZYGFFBQ,f-:C:0:1,11,2,0.25,FYGHSUNMUKGBRK,"1,2,3-Trimethylbenzene",49.0
+2,51,"1,3,5-Trimethylbenzene",encoded,AUHZEENZYGFFBQ,f-:C:0:1,11,3,0.23076923076923078,GSNUFIFRDBKVIE,"2,5-dimethylfuran",1030.0
+2,67,1H-5'-Deoxyguanylic acid,encoded,LTFMZDNNPPEQNG,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,1,0.1276595744680851,NCMVOABPESMRCP,5'-Deoxycytidylic acid,145.0
+2,67,1H-5'-Deoxyguanylic acid,encoded,LTFMZDNNPPEQNG,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,2,0.0,,,
+2,67,1H-5'-Deoxyguanylic acid,encoded,LTFMZDNNPPEQNG,amide | aromatic nitrogen | f-:P:0:0 | neutral amine,1,3,0.0,,,
+2,70,1H-9H-Adenine (protonated),encoded,GFFGJBXGBJISGV,ammonium | aromatic nitrogen | f-:N:0:1 | neutral amine,0,1,0.0,,,
+2,70,1H-9H-Adenine (protonated),encoded,GFFGJBXGBJISGV,ammonium | aromatic nitrogen | f-:N:0:1 | neutral amine,0,2,0.0,,,
+2,70,1H-9H-Adenine (protonated),encoded,GFFGJBXGBJISGV,ammonium | aromatic nitrogen | f-:N:0:1 | neutral amine,0,3,0.0,,,
+2,76,1-Phenoxy-2-propanol,encoded,IBLKWZIFZMJLFL,aryl ether | f-:O:0:0,13,1,0.25,RDOXTESZEPMUJZ,Anisole,164.0
+2,76,1-Phenoxy-2-propanol,encoded,IBLKWZIFZMJLFL,aryl ether | f-:O:0:0,13,2,0.1951219512195122,HEMJJKBWTPKOJG,Gemfibrozil,20.0
+2,76,1-Phenoxy-2-propanol,encoded,IBLKWZIFZMJLFL,aryl ether | f-:O:0:0,13,3,0.1875,IAKOZHOLGAGEJT,Methoxychlor,243.0
+2,93,2'-Deoxycytidine,encoded,CKTSBUTUHBMZGZ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,1,0.59375,UHDGCWIWMRVCDJ,Cytidine,195.0
+2,93,2'-Deoxycytidine,encoded,CKTSBUTUHBMZGZ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,2,0.0,,,
+2,93,2'-Deoxycytidine,encoded,CKTSBUTUHBMZGZ,amide | aromatic nitrogen | f-:N:0:1 | neutral amine,1,3,0.0,,,
+2,95,2-Fluoroaniline,encoded,FTZQXOJYPFINKJ,f-:N:0:0 | neutral amine,15,1,0.5294117647058824,VMPITZXILSNTON,2-Methoxyaniline,98.0
+2,95,2-Fluoroaniline,encoded,FTZQXOJYPFINKJ,f-:N:0:0 | neutral amine,15,2,0.35294117647058826,PAYRUJLWNCNPSJ,Aniline,163.0
+2,95,2-Fluoroaniline,encoded,FTZQXOJYPFINKJ,f-:N:0:0 | neutral amine,15,3,0.35294117647058826,TYMLOMAKGOJONV,4-Nitroaniline,132.0
+2,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,WHKUVVPPKQRRBV,aryl ether | carboxylic acid | f-:Cl:0:0,4,1,0.5882352941176471,OVSKIKFHRZPJSS,"2,4-Dichlorophenoxyacetic acid",85.0
+2,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,WHKUVVPPKQRRBV,aryl ether | carboxylic acid | f-:Cl:0:0,4,2,0.22580645161290322,IIBYAHWJQTYFKB,Bezafibrate,177.0
+2,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,WHKUVVPPKQRRBV,aryl ether | carboxylic acid | f-:Cl:0:0,4,3,0.22580645161290322,TXCGAZHTZHNUAI,clofibric acid,18.0
+2,101,2-Methylnaphthalene,encoded,QIMMUPPBPVKWKM,f-:C:0:1,11,1,0.3333333333333333,IVSZLXZYQVIEFR,m-Xylene,253.0
+2,101,2-Methylnaphthalene,encoded,QIMMUPPBPVKWKM,f-:C:0:1,11,2,0.20689655172413793,CTQNGGLPUBDAKN,o-Xylene,267.0
+2,101,2-Methylnaphthalene,encoded,QIMMUPPBPVKWKM,f-:C:0:1,11,3,0.1935483870967742,FYGHSUNMUKGBRK,"1,2,3-Trimethylbenzene",49.0
+2,109,3H-5-Chlorouracil (anion),encoded,ZFTBZKVVGZNMJR,amide | anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,0,1,0.0,,,
+2,109,3H-5-Chlorouracil (anion),encoded,ZFTBZKVVGZNMJR,amide | anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,0,2,0.0,,,
+2,109,3H-5-Chlorouracil (anion),encoded,ZFTBZKVVGZNMJR,amide | anionic nitrogen | aromatic nitrogen | f-:Cl:0:0,0,3,0.0,,,
+2,112,3H-Cytosine,encoded,OPTASPLRGRRNAP,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,1,0.08888888888888889,MKUXAQIIEYXACX,1H-Aciclovir,71.0
+2,112,3H-Cytosine,encoded,OPTASPLRGRRNAP,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,2,0.08888888888888889,NYHBQMYGNKIUIF,1H-Guanosine,73.0
+2,112,3H-Cytosine,encoded,OPTASPLRGRRNAP,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,3,0.08888888888888889,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,66.0
+2,113,3H-Cytosine (anion),encoded,OPTASPLRGRRNAP,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,1,0.08888888888888889,MKUXAQIIEYXACX,Aciclovir (anion),152.0
+2,113,3H-Cytosine (anion),encoded,OPTASPLRGRRNAP,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,2,0.08888888888888889,NYHBQMYGNKIUIF,Guanosine (anion),224.0
+2,113,3H-Cytosine (anion),encoded,OPTASPLRGRRNAP,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,3,0.0,,,
+2,114,3H-Cytosine (protonated),encoded,OPTASPLRGRRNAP,amide | ammonium | f-:N:0:0 | neutral amine | nonaromatic alkene,0,1,0.0,,,
+2,114,3H-Cytosine (protonated),encoded,OPTASPLRGRRNAP,amide | ammonium | f-:N:0:0 | neutral amine | nonaromatic alkene,0,2,0.0,,,
+2,114,3H-Cytosine (protonated),encoded,OPTASPLRGRRNAP,amide | ammonium | f-:N:0:0 | neutral amine | nonaromatic alkene,0,3,0.0,,,
+2,116,3-Iodoaniline,encoded,FFCSRWGYGMRBGD,f-:I:0:0 | neutral amine,1,1,0.5714285714285714,VLVCDUSVTXIWGW,4-Iodoaniline,126.0
+2,116,3-Iodoaniline,encoded,FFCSRWGYGMRBGD,f-:I:0:0 | neutral amine,1,2,0.0,,,
+2,116,3-Iodoaniline,encoded,FFCSRWGYGMRBGD,f-:I:0:0 | neutral amine,1,3,0.0,,,
+2,119,3-Nitroaniline,encoded,XJCVRTZCHMZPBD,f-:N:0:0 | neutral amine,15,1,1.0,JJYPMNFTHPTTDI,3-Methylaniline,117.0
+2,119,3-Nitroaniline,encoded,XJCVRTZCHMZPBD,f-:N:0:0 | neutral amine,15,2,1.0,QZVQQUVWFIZUBQ,3-Fluoroaniline,108.0
+2,119,3-Nitroaniline,encoded,XJCVRTZCHMZPBD,f-:N:0:0 | neutral amine,15,3,0.5714285714285714,PAYRUJLWNCNPSJ,Aniline,163.0
+2,124,4-Fluoroaniline,encoded,KRZCOLNOCZKSDF,f-:F:0:0 | neutral amine,0,1,0.0,,,
+2,124,4-Fluoroaniline,encoded,KRZCOLNOCZKSDF,f-:F:0:0 | neutral amine,0,2,0.0,,,
+2,124,4-Fluoroaniline,encoded,KRZCOLNOCZKSDF,f-:F:0:0 | neutral amine,0,3,0.0,,,
+2,130,4-Methylimidazole,encoded,XLSZMDLNRCVEIJ,aromatic nitrogen | f-:N:0:1,21,1,0.22727272727272727,RAXXELZNTBOGNW,imidazole,371.0
+2,130,4-Methylimidazole,encoded,XLSZMDLNRCVEIJ,aromatic nitrogen | f-:N:0:1,21,2,0.11538461538461539,KJUGUADJHNHALS,tetrazole,382.0
+2,130,4-Methylimidazole,encoded,XLSZMDLNRCVEIJ,aromatic nitrogen | f-:N:0:1,21,3,0.10714285714285714,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",106.0
+2,131,4-Methylphenol,encoded,IWDCLRJOBJJRNH,f-:O:0:0 | phenol,17,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+2,131,4-Methylphenol,encoded,IWDCLRJOBJJRNH,f-:O:0:0 | phenol,17,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+2,131,4-Methylphenol,encoded,IWDCLRJOBJJRNH,f-:O:0:0 | phenol,17,3,1.0,NTDQQZYCCIDJRK,4-n-Octylphenol,138.0
+2,134,4-Nitrophenol,encoded,BTJIUGUIPKRLHP,f-:O:0:0 | phenol,17,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+2,134,4-Nitrophenol,encoded,BTJIUGUIPKRLHP,f-:O:0:0 | phenol,17,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+2,134,4-Nitrophenol,encoded,BTJIUGUIPKRLHP,f-:O:0:0 | phenol,17,3,1.0,NTDQQZYCCIDJRK,4-n-Octylphenol,138.0
+2,135,4-Nitrophenol (anion),encoded,BTJIUGUIPKRLHP,f-:O:-1:0 | phenolate,15,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+2,135,4-Nitrophenol (anion),encoded,BTJIUGUIPKRLHP,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,135,4-Nitrophenol (anion),encoded,BTJIUGUIPKRLHP,f-:O:-1:0 | phenolate,15,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+2,144,5-Chlorouracil,encoded,ZFTBZKVVGZNMJR,amide | aromatic nitrogen | f-:Cl:0:0,0,1,0.0,,,
+2,144,5-Chlorouracil,encoded,ZFTBZKVVGZNMJR,amide | aromatic nitrogen | f-:Cl:0:0,0,2,0.0,,,
+2,144,5-Chlorouracil,encoded,ZFTBZKVVGZNMJR,amide | aromatic nitrogen | f-:Cl:0:0,0,3,0.0,,,
+2,146,5-Methylbenzotriazole,encoded,LRUDIIUSNGCQKF,aromatic nitrogen | f-:N:0:1,17,1,0.6666666666666666,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",139.0
+2,146,5-Methylbenzotriazole,encoded,LRUDIIUSNGCQKF,aromatic nitrogen | f-:N:0:1,17,2,0.6666666666666666,QRUDEWIWKLJBPS,Benzotriazole,175.0
+2,146,5-Methylbenzotriazole,encoded,LRUDIIUSNGCQKF,aromatic nitrogen | f-:N:0:1,17,3,0.18518518518518517,QWENRTYMTSOGBR,"1,2,3-triazole",346.0
+2,147,5-Methylbenzotriazole (anion),encoded,LRUDIIUSNGCQKF,anionic nitrogen | aromatic nitrogen | f-:N:0:1,2,1,0.6666666666666666,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",140.0
+2,147,5-Methylbenzotriazole (anion),encoded,LRUDIIUSNGCQKF,anionic nitrogen | aromatic nitrogen | f-:N:0:1,2,2,0.6666666666666666,QRUDEWIWKLJBPS,benzotriazole (monoanion),366.0
+2,147,5-Methylbenzotriazole (anion),encoded,LRUDIIUSNGCQKF,anionic nitrogen | aromatic nitrogen | f-:N:0:1,2,3,0.0,,,
+2,156,Adenine (anion),encoded,GFFGJBXGBJISGV,anionic nitrogen | aromatic nitrogen | f-:N:0:1 | neutral amine,0,1,0.0,,,
+2,156,Adenine (anion),encoded,GFFGJBXGBJISGV,anionic nitrogen | aromatic nitrogen | f-:N:0:1 | neutral amine,0,2,0.0,,,
+2,156,Adenine (anion),encoded,GFFGJBXGBJISGV,anionic nitrogen | aromatic nitrogen | f-:N:0:1 | neutral amine,0,3,0.0,,,
+2,158,Alachlor,encoded,XCSGPAVHZFQHGE,amide | f-:Cl:0:0,7,1,0.7352941176470589,VTNQPKFIQCLBDU,acetochlor,428.0
+2,158,Alachlor,encoded,XCSGPAVHZFQHGE,amide | f-:Cl:0:0,7,2,0.4,WVQBLGZPHOPPFO,Metolachlor,246.0
+2,158,Alachlor,encoded,XCSGPAVHZFQHGE,amide | f-:Cl:0:0,7,3,0.05,IIBYAHWJQTYFKB,Bezafibrate,177.0
+2,170,Azithromycin,encoded,MQTOSJVFKKJCRP,f-:N:0:0 | neutral amine,18,1,0.125,TVYLLZQTGLZFBW,Tramadol,297.0
+2,170,Azithromycin,encoded,MQTOSJVFKKJCRP,f-:N:0:0 | neutral amine,18,2,0.11764705882352941,WBPYTXDJUQJLPQ,Tylosine,310.0
+2,170,Azithromycin,encoded,MQTOSJVFKKJCRP,f-:N:0:0 | neutral amine,18,3,0.09375,SVYKKECYCPFKGB,"N,N-Dimethylcyclohexylamine",256.0
+2,189,"cis-1,2-Dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,1,0.17647058823529413,XSTXAVWGXDQKEL,Trichloroethene,300.0
+2,189,"cis-1,2-Dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,2,0.09090909090909091,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+2,189,"cis-1,2-Dichloroethene",encoded,KFUSEUYYWQURPO,f-:Cl:0:0 | nonaromatic alkene,7,3,0.08333333333333333,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+2,199,Diethyl vinylphosphonate,encoded,DREPONDJUKIQLX,f-:P:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,199,Diethyl vinylphosphonate,encoded,DREPONDJUKIQLX,f-:P:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,199,Diethyl vinylphosphonate,encoded,DREPONDJUKIQLX,f-:P:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,202,Dimethyl sulfoxide,encoded,IAZDPXIOMUYVGZ,f-:S:0:0,11,1,0.2777777777777778,XNEFVTBPCXGIRX,Methanesulfinate,242.0
+2,202,Dimethyl sulfoxide,encoded,IAZDPXIOMUYVGZ,f-:S:0:0,11,2,0.08333333333333333,XJEVFFNOMKXBLU,4-(Methylsulfonyl)aniline,11.0
+2,202,Dimethyl sulfoxide,encoded,IAZDPXIOMUYVGZ,f-:S:0:0,11,3,0.0625,QMMFVYPAHWMCMS,dimethyl sulfide,367.0
+2,205,Dimethylchloramine,encoded,MAGVJLLHDZWQFM,f-:Cl:0:0,34,1,0.05555555555555555,IIBYAHWJQTYFKB,Bezafibrate,177.0
+2,205,Dimethylchloramine,encoded,MAGVJLLHDZWQFM,f-:Cl:0:0,34,2,0.05555555555555555,MVPPADPHJFYWMZ,Chlorobenzene,185.0
+2,205,Dimethylchloramine,encoded,MAGVJLLHDZWQFM,f-:Cl:0:0,34,3,0.05555555555555555,MXWJVTOOROXGIU,atrazine,332.0
+2,208,Enrofloxacin,encoded,SPFYMRJSYKOXGV,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,1,0.19047619047619047,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+2,208,Enrofloxacin,encoded,SPFYMRJSYKOXGV,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,2,0.19047619047619047,OGJPXUAPXNRGGI,norfloxacin (-1),1122.0
+2,208,Enrofloxacin,encoded,SPFYMRJSYKOXGV,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,3,0.0,,,
+2,211,Estrone,encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+2,211,Estrone,encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+2,211,Estrone,encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+2,212,Estrone (anion),encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+2,212,Estrone (anion),encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+2,212,Estrone (anion),encoded,DNXHEGUUPJUMQT,carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+2,213,Ethene,encoded,VGGSQFUCUMXWEO,f-:C:0:0 | nonaromatic alkene,2,1,0.06666666666666667,QQONPFPTGQHPMA,Propene,277.0
+2,213,Ethene,encoded,VGGSQFUCUMXWEO,f-:C:0:0 | nonaromatic alkene,2,2,0.05555555555555555,RRHGJUQNOFWUDK,isoprene,1049.0
+2,213,Ethene,encoded,VGGSQFUCUMXWEO,f-:C:0:0 | nonaromatic alkene,2,3,0.0,,,
+2,235,Levonorgestrel,encoded,WWYNJERNGUHSAO,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,235,Levonorgestrel,encoded,WWYNJERNGUHSAO,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,235,Levonorgestrel,encoded,WWYNJERNGUHSAO,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,245,Methylchloramine,encoded,QXJIABOUHLYVHP,f-:Cl:0:0,34,1,0.05555555555555555,IIBYAHWJQTYFKB,Bezafibrate,177.0
+2,245,Methylchloramine,encoded,QXJIABOUHLYVHP,f-:Cl:0:0,34,2,0.05555555555555555,MVPPADPHJFYWMZ,Chlorobenzene,185.0
+2,245,Methylchloramine,encoded,QXJIABOUHLYVHP,f-:Cl:0:0,34,3,0.05555555555555555,MXWJVTOOROXGIU,atrazine,332.0
+2,254,N-(4)-Acetylsulfamethoxazole,encoded,GXPIUNZCALHVBA,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,1,0.08823529411764706,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,355.0
+2,254,N-(4)-Acetylsulfamethoxazole,encoded,GXPIUNZCALHVBA,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,2,0.06896551724137931,VAELWSLNTRVXQS,oxazole-4-carboxamide,377.0
+2,254,N-(4)-Acetylsulfamethoxazole,encoded,GXPIUNZCALHVBA,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,3,0.0,,,
+2,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,GXPIUNZCALHVBA,amide | anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0,0,1,0.0,,,
+2,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,GXPIUNZCALHVBA,amide | anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0,0,2,0.0,,,
+2,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,GXPIUNZCALHVBA,amide | anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0,0,3,0.0,,,
+2,257,Naphthalene,encoded,UFWIBTONFRDIAS,f-:C:0:1,11,1,0.3,PPBRXRYQALVLMV,styrene,342.0
+2,257,Naphthalene,encoded,UFWIBTONFRDIAS,f-:C:0:1,11,2,0.3,RWGFKTVRMDUZSP,Isopropylbenzene,232.0
+2,257,Naphthalene,encoded,UFWIBTONFRDIAS,f-:C:0:1,11,3,0.3,UHOVQNZJYSORNB,Benzene,172.0
+2,262,Norethindrone,encoded,VIKNJXKGJWUCNN,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,262,Norethindrone,encoded,VIKNJXKGJWUCNN,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,262,Norethindrone,encoded,VIKNJXKGJWUCNN,alkyne | carbonyl | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,276,Propachlor,encoded,MFOUDYKPLGXPGO,amide | f-:Cl:0:0,7,1,0.4418604651162791,WVQBLGZPHOPPFO,Metolachlor,246.0
+2,276,Propachlor,encoded,MFOUDYKPLGXPGO,amide | f-:Cl:0:0,7,2,0.28888888888888886,VTNQPKFIQCLBDU,acetochlor,428.0
+2,276,Propachlor,encoded,MFOUDYKPLGXPGO,amide | f-:Cl:0:0,7,3,0.05,IIBYAHWJQTYFKB,Bezafibrate,177.0
+2,282,Salicylic acid (anion),encoded,YGSDEFSMJLZEOE,carboxylate | f-:O:-1:0 | phenol,1,1,0.14705882352941177,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid (anion),9.0
+2,282,Salicylic acid (anion),encoded,YGSDEFSMJLZEOE,carboxylate | f-:O:-1:0 | phenol,1,2,0.0,,,
+2,282,Salicylic acid (anion),encoded,YGSDEFSMJLZEOE,carboxylate | f-:O:-1:0 | phenol,1,3,0.0,,,
+2,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,GUVLYNGULCJVDO,amide | f-:S:0:0 | neutral divalent sulfur,4,1,0.21052631578947367,DEDOPGXGGQYYMW,Molinate,39.0
+2,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,GUVLYNGULCJVDO,amide | f-:S:0:0 | neutral divalent sulfur,4,2,0.13157894736842105,MDRSCZVLVWVUTC,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,379.0
+2,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,GUVLYNGULCJVDO,amide | f-:S:0:0 | neutral divalent sulfur,4,3,0.075,UHXUZOCRWCRNSJ,Methomyl,374.0
+2,287,Spectinomycin,encoded,UNFWWIHTNXNPBV,carbonyl | f-:N:0:0 | neutral amine,2,1,0.09523809523809523,WBPYTXDJUQJLPQ,Tylosine,310.0
+2,287,Spectinomycin,encoded,UNFWWIHTNXNPBV,carbonyl | f-:N:0:0 | neutral amine,2,2,0.022727272727272728,GOEMGAFJFRBGGG,Acebutolol,151.0
+2,287,Spectinomycin,encoded,UNFWWIHTNXNPBV,carbonyl | f-:N:0:0 | neutral amine,2,3,0.0,,,
+2,288,Spectinomycin (protonated),encoded,UNFWWIHTNXNPBV,ammonium | carbonyl | f-:O:0:0 | neutral amine,1,1,0.02857142857142857,GSDSWSVVBLHKDQ,levofloxacin (+1),1121.0
+2,288,Spectinomycin (protonated),encoded,UNFWWIHTNXNPBV,ammonium | carbonyl | f-:O:0:0 | neutral amine,1,2,0.0,,,
+2,288,Spectinomycin (protonated),encoded,UNFWWIHTNXNPBV,ammonium | carbonyl | f-:O:0:0 | neutral amine,1,3,0.0,,,
+2,293,Thymidine,encoded,IQFYYKKMVGJFEH,amide | aromatic nitrogen | f-:O:0:0,10,1,0.2558139534883721,RWQNBRDOKXIBIV,"1,3H-Thymine",56.0
+2,293,Thymidine,encoded,IQFYYKKMVGJFEH,amide | aromatic nitrogen | f-:O:0:0,10,2,0.17391304347826086,ISAKRJDGNUQOIC,"1,3H-Uracil",58.0
+2,293,Thymidine,encoded,IQFYYKKMVGJFEH,amide | aromatic nitrogen | f-:O:0:0,10,3,0.14285714285714285,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),111.0
+2,294,Thymidine (anion),encoded,IQFYYKKMVGJFEH,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,1,0.17391304347826086,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",54.0
+2,294,Thymidine (anion),encoded,IQFYYKKMVGJFEH,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,2,0.17391304347826086,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",57.0
+2,294,Thymidine (anion),encoded,IQFYYKKMVGJFEH,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,3,0.14285714285714285,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),111.0
+2,295,Toluene,encoded,YXFVVABEGXRONW,f-:C:0:1,11,1,0.5294117647058824,URLKBWYHVLBVBO,p-Xylene,278.0
+2,295,Toluene,encoded,YXFVVABEGXRONW,f-:C:0:1,11,2,0.3333333333333333,CTQNGGLPUBDAKN,o-Xylene,267.0
+2,295,Toluene,encoded,YXFVVABEGXRONW,f-:C:0:1,11,3,0.3076923076923077,FYGHSUNMUKGBRK,"1,2,3-Trimethylbenzene",49.0
+2,299,"trans-cis-2,6-Nonadienal",encoded,HZYHMHHBBBSGHB,carbonyl | f-:O:0:0 | nonaromatic alkene,10,1,0.2692307692307692,DTCCTIQRPGSLPT,trans-2-pentanal,411.0
+2,299,"trans-cis-2,6-Nonadienal",encoded,HZYHMHHBBBSGHB,carbonyl | f-:O:0:0 | nonaromatic alkene,10,2,0.06666666666666667,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+2,299,"trans-cis-2,6-Nonadienal",encoded,HZYHMHHBBBSGHB,carbonyl | f-:O:0:0 | nonaromatic alkene,10,3,0.06666666666666667,JLIDVCMBCGBIEY,1-Penten-3-one,75.0
+2,303,Triethylamine,encoded,ZMANZCXQSJIPKH,f-:N:0:0 | neutral amine,17,1,0.2,HPNMFZURTQLUMO,Diethylamine,200.0
+2,303,Triethylamine,encoded,ZMANZCXQSJIPKH,f-:N:0:0 | neutral amine,17,2,0.1,UEEJHVSXFDXPFK,Dimethylethanolamine,206.0
+2,303,Triethylamine,encoded,ZMANZCXQSJIPKH,f-:N:0:0 | neutral amine,17,3,0.09523809523809523,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,102.0
+2,314,Vinyl chloride,encoded,BZHJMEDXRYGGRV,f-:Cl:0:0 | nonaromatic alkene,7,1,0.14285714285714285,XSTXAVWGXDQKEL,Trichloroethene,300.0
+2,314,Vinyl chloride,encoded,BZHJMEDXRYGGRV,f-:Cl:0:0 | nonaromatic alkene,7,2,0.05,CYTYCFOTNPOANT,tetrachloroethene,27.0
+2,314,Vinyl chloride,encoded,BZHJMEDXRYGGRV,f-:Cl:0:0 | nonaromatic alkene,7,3,0.05,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+2,315,Vinyl phosphonic acid,encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,315,Vinyl phosphonic acid,encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,315,Vinyl phosphonic acid,encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,316,Vinyl phosphonic acid (monoanion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,316,Vinyl phosphonic acid (monoanion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,316,Vinyl phosphonic acid (monoanion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,317,Vinyl phosphonic acid (dianion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,317,Vinyl phosphonic acid (dianion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,317,Vinyl phosphonic acid (dianion),encoded,ZTWTYVWXUKTLCP,f-:P:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,324,N-nitrosodi-n-propylamine,encoded,YLKFDHTUAUWZPQ,f-:N:0:0,10,1,0.5294117647058824,WBNQDOYYEUMPFS,N-nitrosodiethylamine,323.0
+2,324,N-nitrosodi-n-propylamine,encoded,YLKFDHTUAUWZPQ,f-:N:0:0,10,2,0.12,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+2,324,N-nitrosodi-n-propylamine,encoded,YLKFDHTUAUWZPQ,f-:N:0:0,10,3,0.09523809523809523,HQABUPZFAYXKJW,n-Butylamine,259.0
+2,326,Caffeine,encoded,RYYVLZVUVIJVGH,amide | aromatic nitrogen | f-:O:0:0,10,1,0.1875,JSDBKAHWADVXFU,"1,3-Dimethyluracil",53.0
+2,326,Caffeine,encoded,RYYVLZVUVIJVGH,amide | aromatic nitrogen | f-:O:0:0,10,2,0.14285714285714285,MKUXAQIIEYXACX,1H-Aciclovir,71.0
+2,326,Caffeine,encoded,RYYVLZVUVIJVGH,amide | aromatic nitrogen | f-:O:0:0,10,3,0.14285714285714285,NYHBQMYGNKIUIF,1H-Guanosine,73.0
+2,331,"N,N'-Diethyltoluamide",encoded,MMOXZBCLCQITDF,amide | f-:O:0:0,21,1,0.23809523809523808,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+2,331,"N,N'-Diethyltoluamide",encoded,MMOXZBCLCQITDF,amide | f-:O:0:0,21,2,0.15,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,355.0
+2,331,"N,N'-Diethyltoluamide",encoded,MMOXZBCLCQITDF,amide | f-:O:0:0,21,3,0.15,VAELWSLNTRVXQS,oxazole-4-carboxamide,377.0
+2,340,3-chloro-5-bromomethylparaben,encoded,VWBVKTLKVPLPTE,f-:Br:0:0 | phenol,0,1,0.0,,,
+2,340,3-chloro-5-bromomethylparaben,encoded,VWBVKTLKVPLPTE,f-:Br:0:0 | phenol,0,2,0.0,,,
+2,340,3-chloro-5-bromomethylparaben,encoded,VWBVKTLKVPLPTE,f-:Br:0:0 | phenol,0,3,0.0,,,
+2,341,"3,5-dibromomethylparaben",encoded,NVGJGYZKXBLIKY,f-:Br:0:0 | phenol,0,1,0.0,,,
+2,341,"3,5-dibromomethylparaben",encoded,NVGJGYZKXBLIKY,f-:Br:0:0 | phenol,0,2,0.0,,,
+2,341,"3,5-dibromomethylparaben",encoded,NVGJGYZKXBLIKY,f-:Br:0:0 | phenol,0,3,0.0,,,
+2,345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,encoded,ZFKIFCIQBZYNIQ,f-:S:0:0 | neutral divalent sulfur,10,1,0.13333333333333333,MDRSCZVLVWVUTC,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,379.0
+2,345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,encoded,ZFKIFCIQBZYNIQ,f-:S:0:0 | neutral divalent sulfur,10,2,0.13043478260869565,WMXCDAVJEZZYLT,tert-butyl thiol,380.0
+2,345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,encoded,ZFKIFCIQBZYNIQ,f-:S:0:0 | neutral divalent sulfur,10,3,0.0967741935483871,DEDOPGXGGQYYMW,Molinate,39.0
+2,359,2-methylthiazoline,encoded,JUIQOABNSLTJSW,f-:S:0:0 | neutral divalent sulfur,7,1,0.19047619047619047,RAOIDOHSFRTOEL,tetrahydrothiophene,381.0
+2,359,2-methylthiazoline,encoded,JUIQOABNSLTJSW,f-:S:0:0 | neutral divalent sulfur,7,2,0.10344827586206896,YPGMOWHXEQDBBV,"trans-1,2-Dithiane-4,5-diol",298.0
+2,359,2-methylthiazoline,encoded,JUIQOABNSLTJSW,f-:S:0:0 | neutral divalent sulfur,7,3,0.07407407407407407,HDHLIWCXDDZUFH,irgarol,373.0
+2,364,aldicarb,encoded,QGLZXHRNAYXIBU,amide | f-:S:0:0 | neutral divalent sulfur,4,1,0.15384615384615385,UHXUZOCRWCRNSJ,Methomyl,374.0
+2,364,aldicarb,encoded,QGLZXHRNAYXIBU,amide | f-:S:0:0 | neutral divalent sulfur,4,2,0.08333333333333333,OJMMVQQUTAEWLP,Lincomycin,236.0
+2,364,aldicarb,encoded,QGLZXHRNAYXIBU,amide | f-:S:0:0 | neutral divalent sulfur,4,3,0.06666666666666667,DEDOPGXGGQYYMW,Molinate,39.0
+2,365,benzimidazole,encoded,HYZJCKYKOHLVJF,aromatic nitrogen | f-:N:0:1,21,1,0.25925925925925924,QRUDEWIWKLJBPS,Benzotriazole,175.0
+2,365,benzimidazole,encoded,HYZJCKYKOHLVJF,aromatic nitrogen | f-:N:0:1,21,2,0.23076923076923078,SIKJAQJRHWYJAI,indole,372.0
+2,365,benzimidazole,encoded,HYZJCKYKOHLVJF,aromatic nitrogen | f-:N:0:1,21,3,0.2222222222222222,SMWDFEZZVXVKRB,Quinoline,280.0
+2,378,pyrazole,encoded,WTKZEGDFNFYCGP,aromatic nitrogen | f-:N:0:1,21,1,0.2857142857142857,QWENRTYMTSOGBR,"1,2,3-triazole",346.0
+2,378,pyrazole,encoded,WTKZEGDFNFYCGP,aromatic nitrogen | f-:N:0:1,21,2,0.23809523809523808,RAXXELZNTBOGNW,imidazole,371.0
+2,378,pyrazole,encoded,WTKZEGDFNFYCGP,aromatic nitrogen | f-:N:0:1,21,3,0.13043478260869565,CTAPFRYPJLPFDF,"1,2-isoxazole",349.0
+2,391,2-ethylnylbenzaldehyde,encoded,ZEDSAJWVTKUHHK,alkyne | carbonyl | f-:O:0:0,0,1,0.0,,,
+2,391,2-ethylnylbenzaldehyde,encoded,ZEDSAJWVTKUHHK,alkyne | carbonyl | f-:O:0:0,0,2,0.0,,,
+2,391,2-ethylnylbenzaldehyde,encoded,ZEDSAJWVTKUHHK,alkyne | carbonyl | f-:O:0:0,0,3,0.0,,,
+2,393,3-buten-2-ol,encoded,MKUWVMRNQOOSAT,f-:O:0:0 | nonaromatic alkene,27,1,0.15789473684210525,XXROGKLTLUQVRX,Allyl alcohol,430.0
+2,393,3-buten-2-ol,encoded,MKUWVMRNQOOSAT,f-:O:0:0 | nonaromatic alkene,27,2,0.09090909090909091,HRPVXLWXLXDGHG,Acrylamide,153.0
+2,393,3-buten-2-ol,encoded,MKUWVMRNQOOSAT,f-:O:0:0 | nonaromatic alkene,27,3,0.09090909090909091,NIXOWILDQLNWCW,Acrylic acid,154.0
+2,399,"cis-1,4-dichloro-2-butene",encoded,FQDIANVAWVHZIR,f-:Cl:0:0 | nonaromatic alkene,6,1,0.07692307692307693,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+2,399,"cis-1,4-dichloro-2-butene",encoded,FQDIANVAWVHZIR,f-:Cl:0:0 | nonaromatic alkene,6,2,0.047619047619047616,XSTXAVWGXDQKEL,Trichloroethene,300.0
+2,399,"cis-1,4-dichloro-2-butene",encoded,FQDIANVAWVHZIR,f-:Cl:0:0 | nonaromatic alkene,6,3,0.04,NDJKZBLOOIFFAS,"1,1,4,4-tetrachloro-1,3-butadiene",1084.0
+2,414,"2,4-dichlorophenol",encoded,HFZWRUODUSTPEG,f-:Cl:0:0 | phenol,7,1,0.4642857142857143,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+2,414,"2,4-dichlorophenol",encoded,HFZWRUODUSTPEG,f-:Cl:0:0 | phenol,7,2,0.3157894736842105,ISPYQTSUDJAMAB,2-Chlorophenol,90.0
+2,414,"2,4-dichlorophenol",encoded,HFZWRUODUSTPEG,f-:Cl:0:0 | phenol,7,3,0.3157894736842105,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol",422.0
+2,415,"2,4-dichlorophenol (anion)",encoded,HFZWRUODUSTPEG,f-:O:-1:0 | phenolate,15,1,0.6,ISPYQTSUDJAMAB,2-Chlorophenol (anion),91.0
+2,415,"2,4-dichlorophenol (anion)",encoded,HFZWRUODUSTPEG,f-:O:-1:0 | phenolate,15,2,0.3333333333333333,KJCVRFUGPWSIIH,1-naphthol (anion),426.0
+2,415,"2,4-dichlorophenol (anion)",encoded,HFZWRUODUSTPEG,f-:O:-1:0 | phenolate,15,3,0.3225806451612903,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol (anion)",423.0
+2,416,"2,4,6-trichlorophenol",encoded,LINPIYWFGCPVIE,f-:Cl:0:0 | phenol,7,1,0.35294117647058826,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol",422.0
+2,416,"2,4,6-trichlorophenol",encoded,LINPIYWFGCPVIE,f-:Cl:0:0 | phenol,7,2,0.23333333333333334,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+2,416,"2,4,6-trichlorophenol",encoded,LINPIYWFGCPVIE,f-:Cl:0:0 | phenol,7,3,0.21052631578947367,ISPYQTSUDJAMAB,2-Chlorophenol,90.0
+2,417,"2,4,6-trichlorophenol (anion)",encoded,LINPIYWFGCPVIE,f-:O:-1:0 | phenolate,15,1,0.5416666666666666,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol (anion)",423.0
+2,417,"2,4,6-trichlorophenol (anion)",encoded,LINPIYWFGCPVIE,f-:O:-1:0 | phenolate,15,2,0.391304347826087,BPRYUXCVCCNUFE,"2,4,6-trimethylphenol (anion)",3.0
+2,417,"2,4,6-trichlorophenol (anion)",encoded,LINPIYWFGCPVIE,f-:O:-1:0 | phenolate,15,3,0.375,IZUPBVBPLAPZRR,Pentachlorophenol (anion),270.0
+2,431,Allylbenzene,encoded,HJWLCRVIBGQPNF,f-:C:0:1 | nonaromatic alkene,1,1,0.16666666666666666,PPBRXRYQALVLMV,styrene,342.0
+2,431,Allylbenzene,encoded,HJWLCRVIBGQPNF,f-:C:0:1 | nonaromatic alkene,1,2,0.0,,,
+2,431,Allylbenzene,encoded,HJWLCRVIBGQPNF,f-:C:0:1 | nonaromatic alkene,1,3,0.0,,,
+2,1066,methyl vinyl ketone,encoded,FUSUHKVFWTUUBE,carbonyl | f-:O:0:0 | nonaromatic alkene,14,1,0.25925925925925924,JLIDVCMBCGBIEY,1-Penten-3-one,75.0
+2,1066,methyl vinyl ketone,encoded,FUSUHKVFWTUUBE,carbonyl | f-:O:0:0 | nonaromatic alkene,14,2,0.22580645161290322,PSQYTAPXSHCGMF,β-ionone,30.0
+2,1066,methyl vinyl ketone,encoded,FUSUHKVFWTUUBE,carbonyl | f-:O:0:0 | nonaromatic alkene,14,3,0.15625,LTYLUDGDHUEBGX,1-acetyl-1-cyclohexane,389.0
+2,1210,N-methylacetamide (0),encoded,OHLUUHNLEMFGTQ,amide | f-:O:0:0,21,1,0.3103448275862069,RZVAJINKPMORJF,Acetaminophen,412.0
+2,1210,N-methylacetamide (0),encoded,OHLUUHNLEMFGTQ,amide | f-:O:0:0,21,2,0.1724137931034483,FXHOOIRPVKKKFG,"N,N-dimethylacetamide",23.0
+2,1210,N-methylacetamide (0),encoded,OHLUUHNLEMFGTQ,amide | f-:O:0:0,21,3,0.10256410256410256,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+2,1459,2-methylisoborneol,encoded,LFYXNXGVLGKVCJ,f-:O:0:0,68,1,0.28,JLPUXFOGCDVKGO,geosmin,1451.0
+2,1459,2-methylisoborneol,encoded,LFYXNXGVLGKVCJ,f-:O:0:0,68,2,0.2,QYLFHLNFIHBCPR,1-ethinyl-1-cyclohexanol,1112.0
+2,1459,2-methylisoborneol,encoded,LFYXNXGVLGKVCJ,f-:O:0:0,68,3,0.14285714285714285,WBPYTXDJUQJLPQ,Tylosin (protonated),309.0
+2,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,1,0.043478260869565216,PXQPEWDEAKTCGB,Orotic acid,265.0
+2,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,2,0.0,,,
+2,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,3,0.0,,,
+2,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,1,0.21875,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+2,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,2,0.15151515151515152,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+2,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,3,0.1111111111111111,ZDXPYRJPNDTMRX,Glutamine,220.0
+2,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+2,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+2,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+2,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,1,0.68,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+2,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,2,0.2777777777777778,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+2,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,3,0.10256410256410256,ZDXPYRJPNDTMRX,Glutamine,220.0
+2,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.047619047619047616,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+2,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+2,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+2,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.044444444444444446,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+2,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+2,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+2,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+2,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+2,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+2,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,0,1,0.0,,,
+2,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,0,2,0.0,,,
+2,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,0,3,0.0,,,
+2,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+2,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+2,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+2,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+2,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+2,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+2,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,1,0.14285714285714285,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+2,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,2,0.13636363636363635,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+2,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,3,0.13636363636363635,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid",7.0
+2,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+2,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+2,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+2,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+2,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,3,1.0,NTDQQZYCCIDJRK,4-n-Octylphenol,138.0
+2,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+2,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+2,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+2,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+2,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,3,1.0,NTDQQZYCCIDJRK,4-n-Octylphenol,138.0
+2,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+2,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+2,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+2,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+2,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,3,1.0,NTDQQZYCCIDJRK,4-n-Octylphenol,138.0
+2,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,1,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+2,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+2,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,3,1.0,RZVAJINKPMORJF,Acetaminophen (anion),413.0
+3,5,2-hexenoic acid (anion),encoded,NIONDZDPPYHYKY,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,1,0.4090909090909091,VZCYOOQTPOCHFL,maleic acid (dianion),37.0
+3,5,2-hexenoic acid (anion),encoded,NIONDZDPPYHYKY,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,2,0.3333333333333333,WSWCOQWTEOXDQX,sorbic acid (anion),42.0
+3,5,2-hexenoic acid (anion),encoded,NIONDZDPPYHYKY,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,3,0.2903225806451613,AFDXODALSZRGIH,4-Methoxycinnamic acid (anion),129.0
+3,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,KSEBMYQBYZTDHS,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene | phenol,0,1,0.0,,,
+3,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,KSEBMYQBYZTDHS,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene | phenol,0,2,0.0,,,
+3,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,KSEBMYQBYZTDHS,aryl ether | carboxylate | f-:O:-1:0 | nonaromatic alkene | phenol,0,3,0.0,,,
+3,10,3-methoxy-4-hydroxycinnamic acid,encoded,KSEBMYQBYZTDHS,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,0,1,0.0,,,
+3,10,3-methoxy-4-hydroxycinnamic acid,encoded,KSEBMYQBYZTDHS,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,0,2,0.0,,,
+3,10,3-methoxy-4-hydroxycinnamic acid,encoded,KSEBMYQBYZTDHS,aryl ether | carboxylic acid | f-:O:0:0 | nonaromatic alkene | phenol,0,3,0.0,,,
+3,20,Gemfibrozil,encoded,HEMJJKBWTPKOJG,aryl ether | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+3,20,Gemfibrozil,encoded,HEMJJKBWTPKOJG,aryl ether | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+3,20,Gemfibrozil,encoded,HEMJJKBWTPKOJG,aryl ether | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+3,22,Methyl benzoate,encoded,QPJVMBTYPHYUOC,f-:O:0:0,93,1,0.35294117647058826,DKYWVDODHFEZIM,ketoprofen,21.0
+3,22,Methyl benzoate,encoded,QPJVMBTYPHYUOC,f-:O:0:0,93,2,0.3,MMOXZBCLCQITDF,"N,N'-Diethyltoluamide",331.0
+3,22,Methyl benzoate,encoded,QPJVMBTYPHYUOC,f-:O:0:0,93,3,0.23809523809523808,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+3,24,"N,N-dimethylformamide",encoded,ZMXDDKWLCZADIW,amide | f-:O:0:0,22,1,0.14285714285714285,FXHOOIRPVKKKFG,"N,N-dimethylacetamide",23.0
+3,24,"N,N-dimethylformamide",encoded,ZMXDDKWLCZADIW,amide | f-:O:0:0,22,2,0.06666666666666667,OHLUUHNLEMFGTQ,N-methylacetamide (0),1210.0
+3,24,"N,N-dimethylformamide",encoded,ZMXDDKWLCZADIW,amide | f-:O:0:0,22,3,0.05263157894736842,MMOXZBCLCQITDF,"N,N'-Diethyltoluamide",331.0
+3,26,phenyl vinylsulfonate,encoded,CILDJVVXNMDAGY,f-:S:0:0 | nonaromatic alkene,1,1,0.2692307692307692,NLVXSWCKKBEXTG,Vinylsulfonate ion (anion),318.0
+3,26,phenyl vinylsulfonate,encoded,CILDJVVXNMDAGY,f-:S:0:0 | nonaromatic alkene,1,2,0.0,,,
+3,26,phenyl vinylsulfonate,encoded,CILDJVVXNMDAGY,f-:S:0:0 | nonaromatic alkene,1,3,0.0,,,
+3,29,vinylene carbonate,encoded,VAYTZRYEBVHVLE,aromatic oxygen | f-:O:0:0,5,1,0.09523809523809523,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,355.0
+3,29,vinylene carbonate,encoded,VAYTZRYEBVHVLE,aromatic oxygen | f-:O:0:0,5,2,0.07142857142857142,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,361.0
+3,29,vinylene carbonate,encoded,VAYTZRYEBVHVLE,aromatic oxygen | f-:O:0:0,5,3,0.05,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",1037.0
+3,40,pyrrole,encoded,KAESVJOAVNADME,aromatic nitrogen | f-:C:0:1,1,1,0.2857142857142857,RAXXELZNTBOGNW,imidazole (protonated),35.0
+3,40,pyrrole,encoded,KAESVJOAVNADME,aromatic nitrogen | f-:C:0:1,1,2,0.0,,,
+3,40,pyrrole,encoded,KAESVJOAVNADME,aromatic nitrogen | f-:C:0:1,1,3,0.0,,,
+3,52,"1,3-Dichlorobenzene",encoded,ZPQOPVIELGIULI,f-:Cl:0:0,40,1,1.0,AAOVKJBEBIDNHE,Diazepam,197.0
+3,52,"1,3-Dichlorobenzene",encoded,ZPQOPVIELGIULI,f-:Cl:0:0,40,2,1.0,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+3,52,"1,3-Dichlorobenzene",encoded,ZPQOPVIELGIULI,f-:Cl:0:0,40,3,1.0,HFZWRUODUSTPEG,"2,4-dichlorophenol",414.0
+3,63,17β-Estradiol,encoded,VOXZDWNPVJITMN,f-:O:0:0 | phenol,14,1,1.0,BFPYWIDHMRZLRN,17a-ethinylestradiol,1.0
+3,63,17β-Estradiol,encoded,VOXZDWNPVJITMN,f-:O:0:0 | phenol,14,2,1.0,PROQIPRRNZUXQM,Estriol,209.0
+3,63,17β-Estradiol,encoded,VOXZDWNPVJITMN,f-:O:0:0 | phenol,14,3,0.5,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,64,17β-Estradiol (anion),encoded,VOXZDWNPVJITMN,f-:O:-1:0 | phenolate,15,1,1.0,BFPYWIDHMRZLRN,17a-ethinylestradiol (anion),2.0
+3,64,17β-Estradiol (anion),encoded,VOXZDWNPVJITMN,f-:O:-1:0 | phenolate,15,2,1.0,DNXHEGUUPJUMQT,Estrone (anion),212.0
+3,64,17β-Estradiol (anion),encoded,VOXZDWNPVJITMN,f-:O:-1:0 | phenolate,15,3,0.5,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,68,1H-7H-Aciclovir (protonated),encoded,MKUXAQIIEYXACX,amide | ammonium | aromatic nitrogen | f-:O:0:0,0,1,0.0,,,
+3,68,1H-7H-Aciclovir (protonated),encoded,MKUXAQIIEYXACX,amide | ammonium | aromatic nitrogen | f-:O:0:0,0,2,0.0,,,
+3,68,1H-7H-Aciclovir (protonated),encoded,MKUXAQIIEYXACX,amide | ammonium | aromatic nitrogen | f-:O:0:0,0,3,0.0,,,
+3,71,1H-Aciclovir,encoded,MKUXAQIIEYXACX,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,1,0.3142857142857143,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,66.0
+3,71,1H-Aciclovir,encoded,MKUXAQIIEYXACX,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,2,0.3055555555555556,NYHBQMYGNKIUIF,1H-Guanosine,73.0
+3,71,1H-Aciclovir,encoded,MKUXAQIIEYXACX,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,3,0.08333333333333333,OPTASPLRGRRNAP,3H-Cytosine,112.0
+3,87,"2,6-Dimethylphenol",encoded,NXXYKOUNUYWIHA,f-:O:0:0 | phenol,14,1,0.3333333333333333,KUFFULVDNCHOFZ,"2,4-Dimethylphenol",86.0
+3,87,"2,6-Dimethylphenol",encoded,NXXYKOUNUYWIHA,f-:O:0:0 | phenol,14,2,0.2692307692307692,NLZUEZXRPGMBCV,"2,6-di-tert-Butyl-4-methylphenol",88.0
+3,87,"2,6-Dimethylphenol",encoded,NXXYKOUNUYWIHA,f-:O:0:0 | phenol,14,3,0.26666666666666666,QWBBPBRQALCEIZ,"2,3-Dimethylphenol",78.0
+3,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,NTOPKICPEQUPPH,aromatic nitrogen | aryl ether | f-:N:0:1,0,1,0.0,,,
+3,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,NTOPKICPEQUPPH,aromatic nitrogen | aryl ether | f-:N:0:1,0,2,0.0,,,
+3,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,NTOPKICPEQUPPH,aromatic nitrogen | aryl ether | f-:N:0:1,0,3,0.0,,,
+3,98,2-Methoxyaniline,encoded,VMPITZXILSNTON,aryl ether | f-:N:0:0 | neutral amine,0,1,0.0,,,
+3,98,2-Methoxyaniline,encoded,VMPITZXILSNTON,aryl ether | f-:N:0:0 | neutral amine,0,2,0.0,,,
+3,98,2-Methoxyaniline,encoded,VMPITZXILSNTON,aryl ether | f-:N:0:0 | neutral amine,0,3,0.0,,,
+3,105,"3,4-Dimethylphenol",encoded,YCOXTKKNXUZSKD,f-:O:0:0 | phenol,14,1,0.6521739130434783,BFPYWIDHMRZLRN,17a-ethinylestradiol,1.0
+3,105,"3,4-Dimethylphenol",encoded,YCOXTKKNXUZSKD,f-:O:0:0 | phenol,14,2,0.6521739130434783,PROQIPRRNZUXQM,Estriol,209.0
+3,105,"3,4-Dimethylphenol",encoded,YCOXTKKNXUZSKD,f-:O:0:0 | phenol,14,3,0.5,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,108,3-Fluoroaniline,encoded,QZVQQUVWFIZUBQ,f-:N:0:0 | neutral amine,13,1,1.0,JJYPMNFTHPTTDI,3-Methylaniline,117.0
+3,108,3-Fluoroaniline,encoded,QZVQQUVWFIZUBQ,f-:N:0:0 | neutral amine,13,2,1.0,XJCVRTZCHMZPBD,3-Nitroaniline,119.0
+3,108,3-Fluoroaniline,encoded,QZVQQUVWFIZUBQ,f-:N:0:0 | neutral amine,13,3,0.5714285714285714,PAYRUJLWNCNPSJ,Aniline,163.0
+3,118,3-Methylphenol,encoded,RLSSMJSEOOYNOY,f-:O:0:0 | phenol,14,1,0.6521739130434783,GHMLBKRAJCXXBS,3-Hydroxyphenol,115.0
+3,118,3-Methylphenol,encoded,RLSSMJSEOOYNOY,f-:O:0:0 | phenol,14,2,0.5,ISWSIDIOOBJBQZ,Phenol,271.0
+3,118,3-Methylphenol,encoded,RLSSMJSEOOYNOY,f-:O:0:0 | phenol,14,3,0.46153846153846156,BFPYWIDHMRZLRN,17a-ethinylestradiol,1.0
+3,132,4-Nitroaniline,encoded,TYMLOMAKGOJONV,f-:N:0:0 | neutral amine,13,1,1.0,PAYRUJLWNCNPSJ,Aniline,163.0
+3,132,4-Nitroaniline,encoded,TYMLOMAKGOJONV,f-:N:0:0 | neutral amine,13,2,0.5714285714285714,JJYPMNFTHPTTDI,3-Methylaniline,117.0
+3,132,4-Nitroaniline,encoded,TYMLOMAKGOJONV,f-:N:0:0 | neutral amine,13,3,0.5714285714285714,XJCVRTZCHMZPBD,3-Nitroaniline,119.0
+3,136,4-n-Nonylphenol,encoded,IGFHQQFPSIBGKE,f-:O:0:0 | phenol,14,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,136,4-n-Nonylphenol,encoded,IGFHQQFPSIBGKE,f-:O:0:0 | phenol,14,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+3,136,4-n-Nonylphenol,encoded,IGFHQQFPSIBGKE,f-:O:0:0 | phenol,14,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+3,137,4-n-Nonylphenol (anion),encoded,IGFHQQFPSIBGKE,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,137,4-n-Nonylphenol (anion),encoded,IGFHQQFPSIBGKE,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+3,137,4-n-Nonylphenol (anion),encoded,IGFHQQFPSIBGKE,f-:O:-1:0 | phenolate,15,3,1.0,WXNZTHHGJRFXKQ,4-Chlorophenol (anion),122.0
+3,139,"5,6-Dimethylbenzotriazole",encoded,MVPKIPGHRNIOPT,aromatic nitrogen | f-:N:0:1,19,1,1.0,LRUDIIUSNGCQKF,5-Methylbenzotriazole,146.0
+3,139,"5,6-Dimethylbenzotriazole",encoded,MVPKIPGHRNIOPT,aromatic nitrogen | f-:N:0:1,19,2,0.6666666666666666,QRUDEWIWKLJBPS,Benzotriazole,175.0
+3,139,"5,6-Dimethylbenzotriazole",encoded,MVPKIPGHRNIOPT,aromatic nitrogen | f-:N:0:1,19,3,0.18518518518518517,QWENRTYMTSOGBR,"1,2,3-triazole",346.0
+3,140,"5,6-Dimethylbenzotriazole (anion)",encoded,MVPKIPGHRNIOPT,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,1,0.6666666666666666,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),147.0
+3,140,"5,6-Dimethylbenzotriazole (anion)",encoded,MVPKIPGHRNIOPT,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,2,0.6666666666666666,QRUDEWIWKLJBPS,benzotriazole (monoanion),366.0
+3,140,"5,6-Dimethylbenzotriazole (anion)",encoded,MVPKIPGHRNIOPT,anionic nitrogen | aromatic nitrogen | f-:N:0:1,3,3,0.08,GFFGJBXGBJISGV,Adenine (anion),156.0
+3,152,Aciclovir (anion),encoded,MKUXAQIIEYXACX,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,1,0.3055555555555556,NYHBQMYGNKIUIF,Guanosine (anion),224.0
+3,152,Aciclovir (anion),encoded,MKUXAQIIEYXACX,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,2,0.08333333333333333,OPTASPLRGRRNAP,3H-Cytosine (anion),113.0
+3,152,Aciclovir (anion),encoded,MKUXAQIIEYXACX,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0 | neutral amine,2,3,0.0,,,
+3,171,Benzaldehyde,encoded,HUMNYLRZRPPJDN,carbonyl | f-:O:0:0,23,1,0.4090909090909091,ZEDSAJWVTKUHHK,2-ethylnylbenzaldehyde,391.0
+3,171,Benzaldehyde,encoded,HUMNYLRZRPPJDN,carbonyl | f-:O:0:0,23,2,0.34782608695652173,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,361.0
+3,171,Benzaldehyde,encoded,HUMNYLRZRPPJDN,carbonyl | f-:O:0:0,23,3,0.24,MOQGCGNUWBPGTQ,β-cyclocitral,44.0
+3,173,Benzene sulfonate (anion),encoded,SRSXLGNVWSONIS,f-:S:0:0,8,1,0.3333333333333333,XJEVFFNOMKXBLU,4-(Methylsulfonyl)aniline,11.0
+3,173,Benzene sulfonate (anion),encoded,SRSXLGNVWSONIS,f-:S:0:0,8,2,0.19230769230769232,NLVXSWCKKBEXTG,Vinylsulfonate ion (anion),318.0
+3,173,Benzene sulfonate (anion),encoded,SRSXLGNVWSONIS,f-:S:0:0,8,3,0.18181818181818182,LTYMSROWYAPPGB,dipheynyl sulfide,368.0
+3,201,Diethyl-o-phthalate,encoded,FLKPEMZONWLCSK,f-:O:0:0,93,1,0.35,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+3,201,Diethyl-o-phthalate,encoded,FLKPEMZONWLCSK,f-:O:0:0,93,2,0.35,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+3,201,Diethyl-o-phthalate,encoded,FLKPEMZONWLCSK,f-:O:0:0,93,3,0.35,SPFYMRJSYKOXGV,Enrofloxacin,208.0
+3,215,Ethylbenzene,encoded,YNQLUTRBYVCPMQ,f-:C:0:1,10,1,1.0,HJWLCRVIBGQPNF,Allylbenzene,431.0
+3,215,Ethylbenzene,encoded,YNQLUTRBYVCPMQ,f-:C:0:1,10,2,0.42857142857142855,UHOVQNZJYSORNB,Benzene,172.0
+3,215,Ethylbenzene,encoded,YNQLUTRBYVCPMQ,f-:C:0:1,10,3,0.3,IVSZLXZYQVIEFR,m-Xylene,253.0
+3,216,Flumequine,encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0,1,1,0.23809523809523808,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),321.0
+3,216,Flumequine,encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0,1,2,0.0,,,
+3,216,Flumequine,encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0,1,3,0.0,,,
+3,217,Flumequine (anion),encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0,2,1,0.45454545454545453,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+3,217,Flumequine (anion),encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0,2,2,0.45454545454545453,SPFYMRJSYKOXGV,Enrofloxacin,208.0
+3,217,Flumequine (anion),encoded,DPSPPJIUMHPXMA,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0,2,3,0.0,,,
+3,220,Glutamine,encoded,ZDXPYRJPNDTMRX,amide | carboxylate | f-:O:-1:0 | neutral amine,3,1,0.32142857142857145,DCXYFEDJOCDNAF,Asparagine,166.0
+3,220,Glutamine,encoded,ZDXPYRJPNDTMRX,amide | carboxylate | f-:O:-1:0 | neutral amine,3,2,0.14705882352941177,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+3,220,Glutamine,encoded,ZDXPYRJPNDTMRX,amide | carboxylate | f-:O:-1:0 | neutral amine,3,3,0.13157894736842105,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+3,230,Indigotrisulfonate,encoded,NFYQSNJGHMJTRQ,aromatic nitrogen | carbonyl | f-:S:0:0 | phenol,0,1,0.0,,,
+3,230,Indigotrisulfonate,encoded,NFYQSNJGHMJTRQ,aromatic nitrogen | carbonyl | f-:S:0:0 | phenol,0,2,0.0,,,
+3,230,Indigotrisulfonate,encoded,NFYQSNJGHMJTRQ,aromatic nitrogen | carbonyl | f-:S:0:0 | phenol,0,3,0.0,,,
+3,232,Isopropylbenzene,encoded,RWGFKTVRMDUZSP,f-:C:0:1,10,1,1.0,HJWLCRVIBGQPNF,Allylbenzene,431.0
+3,232,Isopropylbenzene,encoded,RWGFKTVRMDUZSP,f-:C:0:1,10,2,0.42857142857142855,UHOVQNZJYSORNB,Benzene,172.0
+3,232,Isopropylbenzene,encoded,RWGFKTVRMDUZSP,f-:C:0:1,10,3,0.3,IVSZLXZYQVIEFR,m-Xylene,253.0
+3,236,Lincomycin,encoded,OJMMVQQUTAEWLP,amide | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,1,0.0,,,
+3,236,Lincomycin,encoded,OJMMVQQUTAEWLP,amide | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,2,0.0,,,
+3,236,Lincomycin,encoded,OJMMVQQUTAEWLP,amide | f-:S:0:0 | neutral amine | neutral divalent sulfur,0,3,0.0,,,
+3,239,Medroxyprogesterone,encoded,FRQMUZJSZHZSGN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,1,0.10256410256410256,VIKNJXKGJWUCNN,Norethindrone,262.0
+3,239,Medroxyprogesterone,encoded,FRQMUZJSZHZSGN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,2,0.10256410256410256,WWYNJERNGUHSAO,Levonorgestrel,235.0
+3,239,Medroxyprogesterone,encoded,FRQMUZJSZHZSGN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,3,0.05714285714285714,MOQGCGNUWBPGTQ,β-cyclocitral,44.0
+3,246,Metolachlor,encoded,WVQBLGZPHOPPFO,amide | f-:Cl:0:0,8,1,0.4418604651162791,MFOUDYKPLGXPGO,Propachlor,276.0
+3,246,Metolachlor,encoded,WVQBLGZPHOPPFO,amide | f-:Cl:0:0,8,2,0.4,XCSGPAVHZFQHGE,Alachlor,158.0
+3,246,Metolachlor,encoded,WVQBLGZPHOPPFO,amide | f-:Cl:0:0,8,3,0.05357142857142857,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),109.0
+3,259,n-Butylamine,encoded,HQABUPZFAYXKJW,f-:N:0:0 | neutral amine,17,1,0.17647058823529413,AVKNGPAMCBSNSO,Cyclohexanemethylamine,191.0
+3,259,n-Butylamine,encoded,HQABUPZFAYXKJW,f-:N:0:0 | neutral amine,17,2,0.17647058823529413,WGQKYBSKWIADBV,Benzylamine,176.0
+3,259,n-Butylamine,encoded,HQABUPZFAYXKJW,f-:N:0:0 | neutral amine,17,3,0.09523809523809523,UEEJHVSXFDXPFK,Dimethylethanolamine,206.0
+3,273,Phenylalanine,encoded,COLNVLDHVKWLRT,carboxylate | f-:O:-1:0 | neutral amine,10,1,0.5555555555555556,DCXYFEDJOCDNAF,Asparagine,166.0
+3,273,Phenylalanine,encoded,COLNVLDHVKWLRT,carboxylate | f-:O:-1:0 | neutral amine,10,2,0.5555555555555556,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+3,273,Phenylalanine,encoded,COLNVLDHVKWLRT,carboxylate | f-:O:-1:0 | neutral amine,10,3,0.5555555555555556,MTCFGRXMJLQNBG,Serine,284.0
+3,274,Progesterone,encoded,RJKFOVLPORLFTN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,1,0.1388888888888889,VIKNJXKGJWUCNN,Norethindrone,262.0
+3,274,Progesterone,encoded,RJKFOVLPORLFTN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,2,0.1388888888888889,WWYNJERNGUHSAO,Levonorgestrel,235.0
+3,274,Progesterone,encoded,RJKFOVLPORLFTN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,3,0.08823529411764706,MOQGCGNUWBPGTQ,β-cyclocitral,44.0
+3,278,p-Xylene,encoded,URLKBWYHVLBVBO,f-:C:0:1,10,1,0.5294117647058824,YXFVVABEGXRONW,Toluene,295.0
+3,278,p-Xylene,encoded,URLKBWYHVLBVBO,f-:C:0:1,10,2,0.2857142857142857,AUHZEENZYGFFBQ,"1,3,5-Trimethylbenzene",51.0
+3,278,p-Xylene,encoded,URLKBWYHVLBVBO,f-:C:0:1,10,3,0.28,CTQNGGLPUBDAKN,o-Xylene,267.0
+3,283,sec-Butylamine,encoded,BHRZNVHARXXAHW,f-:N:0:0 | neutral amine,17,1,0.12,GOEMGAFJFRBGGG,Acebutolol,151.0
+3,283,sec-Butylamine,encoded,BHRZNVHARXXAHW,f-:N:0:0 | neutral amine,17,2,0.12,IUBSYMUCCVWXPE,Metoprolol,247.0
+3,283,sec-Butylamine,encoded,BHRZNVHARXXAHW,f-:N:0:0 | neutral amine,17,3,0.12,METKIMKYRPQLGS,Atenolol,169.0
+3,289,Sulfamethoxazole,encoded,JLKIGFTWXXRPMT,aromatic nitrogen | aromatic oxygen | f-:N:0:1 | neutral amine,0,1,0.0,,,
+3,289,Sulfamethoxazole,encoded,JLKIGFTWXXRPMT,aromatic nitrogen | aromatic oxygen | f-:N:0:1 | neutral amine,0,2,0.0,,,
+3,289,Sulfamethoxazole,encoded,JLKIGFTWXXRPMT,aromatic nitrogen | aromatic oxygen | f-:N:0:1 | neutral amine,0,3,0.0,,,
+3,290,Sulfamethoxazole (anion),encoded,JLKIGFTWXXRPMT,anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0 | neutral amine,0,1,0.0,,,
+3,290,Sulfamethoxazole (anion),encoded,JLKIGFTWXXRPMT,anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0 | neutral amine,0,2,0.0,,,
+3,290,Sulfamethoxazole (anion),encoded,JLKIGFTWXXRPMT,anionic nitrogen | aromatic nitrogen | aromatic oxygen | f-:N:-1:0 | neutral amine,0,3,0.0,,,
+3,296,Tonalide,encoded,DNRJTBAOUJJKDY,carbonyl | f-:O:0:0,23,1,0.68,GOEMGAFJFRBGGG,Acebutolol (protonated),150.0
+3,296,Tonalide,encoded,DNRJTBAOUJJKDY,carbonyl | f-:O:0:0,23,2,0.3225806451612903,SGNXVBOIDPPRJJ,Anatoxin-a,162.0
+3,296,Tonalide,encoded,DNRJTBAOUJJKDY,carbonyl | f-:O:0:0,23,3,0.26666666666666666,DKYWVDODHFEZIM,ketoprofen,21.0
+3,298,"trans-1,2-Dithiane-4,5-diol",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,1,0.10344827586206896,JUIQOABNSLTJSW,2-methylthiazoline,359.0
+3,298,"trans-1,2-Dithiane-4,5-diol",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,2,0.03333333333333333,KYNFOMQIXZUKRK,bis(2-Hydroxyethyl)disulfide,178.0
+3,298,"trans-1,2-Dithiane-4,5-diol",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,3,0.0,,,
+3,300,Trichloroethene,encoded,XSTXAVWGXDQKEL,f-:Cl:0:0 | nonaromatic alkene,10,1,0.17647058823529413,KFUSEUYYWQURPO,"trans-1,2-dichloroethene",28.0
+3,300,Trichloroethene,encoded,XSTXAVWGXDQKEL,f-:Cl:0:0 | nonaromatic alkene,10,2,0.15789473684210525,CYTYCFOTNPOANT,tetrachloroethene,27.0
+3,300,Trichloroethene,encoded,XSTXAVWGXDQKEL,f-:Cl:0:0 | nonaromatic alkene,10,3,0.15,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+3,304,Trimethoprim (monoprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,1,0.0,,,
+3,304,Trimethoprim (monoprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,2,0.0,,,
+3,304,Trimethoprim (monoprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,3,0.0,,,
+3,305,Trimethoprim (diprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,1,0.0,,,
+3,305,Trimethoprim (diprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,2,0.0,,,
+3,305,Trimethoprim (diprotonated),encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:O:0:0 | neutral amine,0,3,0.0,,,
+3,306,Trimethoprim,encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:N:0:1 | neutral amine,0,1,0.0,,,
+3,306,Trimethoprim,encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:N:0:1 | neutral amine,0,2,0.0,,,
+3,306,Trimethoprim,encoded,IEDVJHCEMCRBQM,aromatic nitrogen | aryl ether | f-:N:0:1 | neutral amine,0,3,0.0,,,
+3,338,3-bromomethylparaben (anion),encoded,RKUNSPWAQIUGEZ,f-:Br:0:0 | phenolate,0,1,0.0,,,
+3,338,3-bromomethylparaben (anion),encoded,RKUNSPWAQIUGEZ,f-:Br:0:0 | phenolate,0,2,0.0,,,
+3,338,3-bromomethylparaben (anion),encoded,RKUNSPWAQIUGEZ,f-:Br:0:0 | phenolate,0,3,0.0,,,
+3,342,styrene,encoded,PPBRXRYQALVLMV,f-:C:0:1 | nonaromatic alkene,1,1,0.16666666666666666,HJWLCRVIBGQPNF,Allylbenzene,431.0
+3,342,styrene,encoded,PPBRXRYQALVLMV,f-:C:0:1 | nonaromatic alkene,1,2,0.0,,,
+3,342,styrene,encoded,PPBRXRYQALVLMV,f-:C:0:1 | nonaromatic alkene,1,3,0.0,,,
+3,349,"1,2-isoxazole",encoded,CTAPFRYPJLPFDF,aromatic nitrogen | aromatic oxygen | f-:N:0:1,4,1,0.23809523809523808,ZCQWOFVYLHDMMC,oxazole,376.0
+3,349,"1,2-isoxazole",encoded,CTAPFRYPJLPFDF,aromatic nitrogen | aromatic oxygen | f-:N:0:1,4,2,0.20833333333333334,ZCHCHJQEWYIJDQ,2-methyloxazole,354.0
+3,349,"1,2-isoxazole",encoded,CTAPFRYPJLPFDF,aromatic nitrogen | aromatic oxygen | f-:N:0:1,4,3,0.1111111111111111,BCMCBBGGLRIHSE,"1,3-benzoxazole",351.0
+3,357,2-methylthiazole,encoded,VZWOXDYRBDIHMA,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,1,0.2692307692307692,IOJUPLGTWVMSFF,"1,3-benzothiazole",350.0
+3,357,2-methylthiazole,encoded,VZWOXDYRBDIHMA,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,2,0.2608695652173913,FZWLAAWBMGSTSO,thiazole,383.0
+3,357,2-methylthiazole,encoded,VZWOXDYRBDIHMA,aromatic nitrogen | aromatic sulfur | f-:S:0:1,4,3,0.20833333333333334,ZLTPDFXIESTBQG,"1,2-isothiazole",348.0
+3,358,2-methylthiazole-4-carboxamide,encoded,JFBXSNFENTXBSX,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,1,0.0,,,
+3,358,2-methylthiazole-4-carboxamide,encoded,JFBXSNFENTXBSX,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,2,0.0,,,
+3,358,2-methylthiazole-4-carboxamide,encoded,JFBXSNFENTXBSX,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,3,0.0,,,
+3,369,furan,encoded,YLQBMQCUIZJEEH,aromatic oxygen | f-:O:0:1,1,1,0.2,IANQTJSKSUMEQM,1-benzofuran,352.0
+3,369,furan,encoded,YLQBMQCUIZJEEH,aromatic oxygen | f-:O:0:1,1,2,0.0,,,
+3,369,furan,encoded,YLQBMQCUIZJEEH,aromatic oxygen | f-:O:0:1,1,3,0.0,,,
+3,374,Methomyl,encoded,UHXUZOCRWCRNSJ,amide | f-:S:0:0 | neutral divalent sulfur,4,1,0.15384615384615385,QGLZXHRNAYXIBU,aldicarb,364.0
+3,374,Methomyl,encoded,UHXUZOCRWCRNSJ,amide | f-:S:0:0 | neutral divalent sulfur,4,2,0.075,GUVLYNGULCJVDO,"S-ethyl-N,N-dipropylthiocarbamate",285.0
+3,374,Methomyl,encoded,UHXUZOCRWCRNSJ,amide | f-:S:0:0 | neutral divalent sulfur,4,3,0.07142857142857142,DEDOPGXGGQYYMW,Molinate,39.0
+3,377,oxazole-4-carboxamide,encoded,VAELWSLNTRVXQS,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,1,0.2916666666666667,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,355.0
+3,377,oxazole-4-carboxamide,encoded,VAELWSLNTRVXQS,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,2,0.06896551724137931,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,254.0
+3,377,oxazole-4-carboxamide,encoded,VAELWSLNTRVXQS,amide | aromatic nitrogen | aromatic oxygen | f-:O:0:0,2,3,0.0,,,
+3,380,tert-butyl thiol,encoded,WMXCDAVJEZZYLT,f-:S:0:0 | neutral divalent sulfur,5,1,0.14285714285714285,QGLZXHRNAYXIBU,aldicarb,364.0
+3,380,tert-butyl thiol,encoded,WMXCDAVJEZZYLT,f-:S:0:0 | neutral divalent sulfur,5,2,0.13043478260869565,ZFKIFCIQBZYNIQ,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,345.0
+3,380,tert-butyl thiol,encoded,WMXCDAVJEZZYLT,f-:S:0:0 | neutral divalent sulfur,5,3,0.041666666666666664,JUIQOABNSLTJSW,2-methylthiazoline,359.0
+3,381,tetrahydrothiophene,encoded,RAOIDOHSFRTOEL,f-:S:0:0 | neutral divalent sulfur,1,1,0.19047619047619047,JUIQOABNSLTJSW,2-methylthiazoline,359.0
+3,381,tetrahydrothiophene,encoded,RAOIDOHSFRTOEL,f-:S:0:0 | neutral divalent sulfur,1,2,0.0,,,
+3,381,tetrahydrothiophene,encoded,RAOIDOHSFRTOEL,f-:S:0:0 | neutral divalent sulfur,1,3,0.0,,,
+3,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,1,0.10344827586206896,JUIQOABNSLTJSW,2-methylthiazoline,359.0
+3,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,2,0.03333333333333333,KYNFOMQIXZUKRK,bis(2-Hydroxyethyl)disulfide,178.0
+3,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,YPGMOWHXEQDBBV,f-:S:0:0 | neutral divalent sulfur,2,3,0.0,,,
+3,389,1-acetyl-1-cyclohexane,encoded,LTYLUDGDHUEBGX,carbonyl | f-:O:0:0 | nonaromatic alkene,16,1,0.32432432432432434,SGNXVBOIDPPRJJ,Anatoxin-a,162.0
+3,389,1-acetyl-1-cyclohexane,encoded,LTYLUDGDHUEBGX,carbonyl | f-:O:0:0 | nonaromatic alkene,16,2,0.15625,FUSUHKVFWTUUBE,methyl vinyl ketone,1066.0
+3,389,1-acetyl-1-cyclohexane,encoded,LTYLUDGDHUEBGX,carbonyl | f-:O:0:0 | nonaromatic alkene,16,3,0.13953488372093023,PSQYTAPXSHCGMF,β-ionone,30.0
+3,392,3-buten-1-ol,encoded,ZSPTYLOMNJNZNG,f-:O:0:0 | nonaromatic alkene,21,1,0.25,UFLHIIWVXFIJGU,cis-3-Hexen-1-ol,190.0
+3,392,3-buten-1-ol,encoded,ZSPTYLOMNJNZNG,f-:O:0:0 | nonaromatic alkene,21,2,0.17647058823529413,XXROGKLTLUQVRX,Allyl alcohol,430.0
+3,392,3-buten-1-ol,encoded,ZSPTYLOMNJNZNG,f-:O:0:0 | nonaromatic alkene,21,3,0.09523809523809523,ORTVZLZNOYNASJ,"cis-2-buten-1,4-diol",401.0
+3,410,trans-2-methyl-2-butenal,encoded,ACWQBUSCFPJUPN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,1,0.25925925925925924,STNJBCKSHOAVAJ,methacrolein,1057.0
+3,410,trans-2-methyl-2-butenal,encoded,ACWQBUSCFPJUPN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,2,0.15384615384615385,JGEMYUOFGVHXKV,"cis-2-buten-1,4-dial",400.0
+3,410,trans-2-methyl-2-butenal,encoded,ACWQBUSCFPJUPN,carbonyl | f-:O:0:0 | nonaromatic alkene,16,3,0.13333333333333333,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+3,412,Acetaminophen,encoded,RZVAJINKPMORJF,amide | f-:O:0:0 | phenol,0,1,0.0,,,
+3,412,Acetaminophen,encoded,RZVAJINKPMORJF,amide | f-:O:0:0 | phenol,0,2,0.0,,,
+3,412,Acetaminophen,encoded,RZVAJINKPMORJF,amide | f-:O:0:0 | phenol,0,3,0.0,,,
+3,413,Acetaminophen (anion),encoded,RZVAJINKPMORJF,amide | f-:O:-1:0 | phenolate,0,1,0.0,,,
+3,413,Acetaminophen (anion),encoded,RZVAJINKPMORJF,amide | f-:O:-1:0 | phenolate,0,2,0.0,,,
+3,413,Acetaminophen (anion),encoded,RZVAJINKPMORJF,amide | f-:O:-1:0 | phenolate,0,3,0.0,,,
+3,422,"2,3,4,6-tetrachlorophenol",encoded,VGVRPFIJEJYOFN,f-:Cl:0:0 | phenol,8,1,0.3684210526315789,SBQZVLLSNGZXLX,tetrachlorocatechol,421.0
+3,422,"2,3,4,6-tetrachlorophenol",encoded,VGVRPFIJEJYOFN,f-:Cl:0:0 | phenol,8,2,0.35294117647058826,LINPIYWFGCPVIE,"2,4,6-trichlorophenol",416.0
+3,422,"2,3,4,6-tetrachlorophenol",encoded,VGVRPFIJEJYOFN,f-:Cl:0:0 | phenol,8,3,0.3157894736842105,HFZWRUODUSTPEG,"2,4-dichlorophenol",414.0
+3,423,"2,3,4,6-tetrachlorophenol (anion)",encoded,VGVRPFIJEJYOFN,f-:O:-1:0 | phenolate,15,1,0.5833333333333334,IZUPBVBPLAPZRR,Pentachlorophenol (anion),270.0
+3,423,"2,3,4,6-tetrachlorophenol (anion)",encoded,VGVRPFIJEJYOFN,f-:O:-1:0 | phenolate,15,2,0.5416666666666666,LINPIYWFGCPVIE,"2,4,6-trichlorophenol (anion)",417.0
+3,423,"2,3,4,6-tetrachlorophenol (anion)",encoded,VGVRPFIJEJYOFN,f-:O:-1:0 | phenolate,15,3,0.5185185185185185,SBQZVLLSNGZXLX,tetrachlorocatechol (anion),420.0
+3,425,1-naphthol,encoded,KJCVRFUGPWSIIH,f-:O:0:0 | phenol,14,1,0.48148148148148145,YCIMNLLNPGFGHC,2-Hydroxyphenol,96.0
+3,425,1-naphthol,encoded,KJCVRFUGPWSIIH,f-:O:0:0 | phenol,14,2,0.4482758620689655,QWBBPBRQALCEIZ,"2,3-Dimethylphenol",78.0
+3,425,1-naphthol,encoded,KJCVRFUGPWSIIH,f-:O:0:0 | phenol,14,3,0.3333333333333333,KUFFULVDNCHOFZ,"2,4-Dimethylphenol",86.0
+3,426,1-naphthol (anion),encoded,KJCVRFUGPWSIIH,f-:O:-1:0 | phenolate,15,1,0.48148148148148145,ISPYQTSUDJAMAB,2-Chlorophenol (anion),91.0
+3,426,1-naphthol (anion),encoded,KJCVRFUGPWSIIH,f-:O:-1:0 | phenolate,15,2,0.4642857142857143,LHGVFZTZFXWLCP,2-methoxyphenol (anion),6.0
+3,426,1-naphthol (anion),encoded,KJCVRFUGPWSIIH,f-:O:-1:0 | phenolate,15,3,0.34375,XEFQLINVKFYRCS,Triclosan (anion),302.0
+3,427,1-propanol,encoded,BDERNNFJNOPAEC,f-:O:0:0,52,1,0.42857142857142855,LRHPLDYGYMQRHN,1-butanol,1437.0
+3,427,1-propanol,encoded,BDERNNFJNOPAEC,f-:O:0:0,52,2,0.42857142857142855,OTJZCIYGRUNXTP,3-butyn-1-ol,394.0
+3,427,1-propanol,encoded,BDERNNFJNOPAEC,f-:O:0:0,52,3,0.42857142857142855,UFLHIIWVXFIJGU,cis-3-Hexen-1-ol,190.0
+3,428,acetochlor,encoded,VTNQPKFIQCLBDU,amide | f-:Cl:0:0,8,1,0.7352941176470589,XCSGPAVHZFQHGE,Alachlor,158.0
+3,428,acetochlor,encoded,VTNQPKFIQCLBDU,amide | f-:Cl:0:0,8,2,0.28888888888888886,MFOUDYKPLGXPGO,Propachlor,276.0
+3,428,acetochlor,encoded,VTNQPKFIQCLBDU,amide | f-:Cl:0:0,8,3,0.057692307692307696,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),109.0
+3,1030,"2,5-dimethylfuran",encoded,GSNUFIFRDBKVIE,aromatic oxygen | f-:C:0:1,0,1,0.0,,,
+3,1030,"2,5-dimethylfuran",encoded,GSNUFIFRDBKVIE,aromatic oxygen | f-:C:0:1,0,2,0.0,,,
+3,1030,"2,5-dimethylfuran",encoded,GSNUFIFRDBKVIE,aromatic oxygen | f-:C:0:1,0,3,0.0,,,
+3,1049,isoprene,encoded,RRHGJUQNOFWUDK,f-:C:0:0 | nonaromatic alkene,3,1,0.08,QQONPFPTGQHPMA,Propene,277.0
+3,1049,isoprene,encoded,RRHGJUQNOFWUDK,f-:C:0:0 | nonaromatic alkene,3,2,0.05263157894736842,VGGSQFUCUMXWEO,Ethene,213.0
+3,1049,isoprene,encoded,RRHGJUQNOFWUDK,f-:C:0:0 | nonaromatic alkene,3,3,0.029411764705882353,NKANXQFJJICGDU,tamoxifen (+1),1103.0
+3,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,NDJKZBLOOIFFAS,f-:Cl:0:0 | nonaromatic alkene,10,1,0.2857142857142857,WVFBDVFCOCLEFM,"1,1,2,4,4-pentachloro-1,3-butadiene",1072.0
+3,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,NDJKZBLOOIFFAS,f-:Cl:0:0 | nonaromatic alkene,10,2,0.24,ZAIDIVBQUMFXEC,"1,1-Dichloropropene",48.0
+3,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,NDJKZBLOOIFFAS,f-:Cl:0:0 | nonaromatic alkene,10,3,0.14285714285714285,CYTYCFOTNPOANT,tetrachloroethene,27.0
+3,1104,toremifene (+1),encoded,XFCLJVABOIYOMF,ammonium | aryl ether | f-:Cl:0:0 | nonaromatic alkene,0,1,0.0,,,
+3,1104,toremifene (+1),encoded,XFCLJVABOIYOMF,ammonium | aryl ether | f-:Cl:0:0 | nonaromatic alkene,0,2,0.0,,,
+3,1104,toremifene (+1),encoded,XFCLJVABOIYOMF,ammonium | aryl ether | f-:Cl:0:0 | nonaromatic alkene,0,3,0.0,,,
+3,1119,levofloxacin (-1),encoded,GSDSWSVVBLHKDQ,aromatic nitrogen | aryl ether | carbonyl | carboxylate | f-:O:-1:0 | neutral amine,0,1,0.0,,,
+3,1119,levofloxacin (-1),encoded,GSDSWSVVBLHKDQ,aromatic nitrogen | aryl ether | carbonyl | carboxylate | f-:O:-1:0 | neutral amine,0,2,0.0,,,
+3,1119,levofloxacin (-1),encoded,GSDSWSVVBLHKDQ,aromatic nitrogen | aryl ether | carbonyl | carboxylate | f-:O:-1:0 | neutral amine,0,3,0.0,,,
+3,1121,levofloxacin (+1),encoded,GSDSWSVVBLHKDQ,ammonium | aromatic nitrogen | aryl ether | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,0,1,0.0,,,
+3,1121,levofloxacin (+1),encoded,GSDSWSVVBLHKDQ,ammonium | aromatic nitrogen | aryl ether | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,0,2,0.0,,,
+3,1121,levofloxacin (+1),encoded,GSDSWSVVBLHKDQ,ammonium | aromatic nitrogen | aryl ether | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,0,3,0.0,,,
+3,1122,norfloxacin (-1),encoded,OGJPXUAPXNRGGI,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,1,0.3939393939393939,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+3,1122,norfloxacin (-1),encoded,OGJPXUAPXNRGGI,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,2,0.19047619047619047,SPFYMRJSYKOXGV,Enrofloxacin,208.0
+3,1122,norfloxacin (-1),encoded,OGJPXUAPXNRGGI,aromatic nitrogen | carbonyl | carboxylate | f-:O:0:0 | neutral amine,2,3,0.0,,,
+3,1124,norfloxacin (+1),encoded,OGJPXUAPXNRGGI,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,1,1,0.23809523809523808,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),321.0
+3,1124,norfloxacin (+1),encoded,OGJPXUAPXNRGGI,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,1,2,0.0,,,
+3,1124,norfloxacin (+1),encoded,OGJPXUAPXNRGGI,ammonium | aromatic nitrogen | carbonyl | carboxylic acid | f-:O:0:0 | neutral amine,1,3,0.0,,,
+3,1448,ethanol ,encoded,LFQSCWFLJHTTHZ,f-:O:0:0,43,1,0.1875,LRHPLDYGYMQRHN,1-butanol,1437.0
+3,1448,ethanol ,encoded,LFQSCWFLJHTTHZ,f-:O:0:0,43,2,0.1875,MEIRRNXMZYDVDW,sorbic alcohol,404.0
+3,1448,ethanol ,encoded,LFQSCWFLJHTTHZ,f-:O:0:0,43,3,0.1875,ORTVZLZNOYNASJ,"cis-2-buten-1,4-diol",401.0
+3,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,1,0.043478260869565216,PXQPEWDEAKTCGB,Orotic acid,265.0
+3,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,2,0.0,,,
+3,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,3,0.0,,,
+3,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,1,0.21875,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+3,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,2,0.15151515151515152,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+3,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,3,3,0.10810810810810811,DCXYFEDJOCDNAF,Asparagine,166.0
+3,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+3,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+3,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+3,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,1,0.68,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+3,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,2,0.2777777777777778,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+3,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,3,3,0.07317073170731707,DCXYFEDJOCDNAF,Asparagine,166.0
+3,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,1,0.0,,,
+3,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,2,0.0,,,
+3,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,3,0.0,,,
+3,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,1,0.0,,,
+3,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,2,0.0,,,
+3,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,0,3,0.0,,,
+3,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+3,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+3,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+3,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,1,0.08333333333333333,NLHHRLWOUZZQLW,acrylonitrile,15.0
+3,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,2,0.0,,,
+3,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,3,0.0,,,
+3,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+3,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+3,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+3,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+3,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+3,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+3,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,15,1,0.13636363636363635,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid",7.0
+3,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,15,2,0.13043478260869565,KUFFULVDNCHOFZ,"2,4-Dimethylphenol",86.0
+3,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,15,3,0.125,QWBBPBRQALCEIZ,"2,3-Dimethylphenol",78.0
+3,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+3,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,3,1.0,WXNZTHHGJRFXKQ,4-Chlorophenol (anion),122.0
+3,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,14,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,14,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+3,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,14,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+3,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+3,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,3,1.0,WXNZTHHGJRFXKQ,4-Chlorophenol (anion),122.0
+3,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,14,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,14,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+3,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,14,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+3,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+3,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,3,1.0,WXNZTHHGJRFXKQ,4-Chlorophenol (anion),122.0
+3,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,14,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+3,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,14,2,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+3,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,14,3,1.0,IWDCLRJOBJJRNH,4-Methylphenol,131.0
+3,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+3,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,2,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+3,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,3,1.0,WXNZTHHGJRFXKQ,4-Chlorophenol (anion),122.0
+4,3,"2,4,6-trimethylphenol (anion)",encoded,BPRYUXCVCCNUFE,f-:O:-1:0 | phenolate,15,1,0.391304347826087,LINPIYWFGCPVIE,"2,4,6-trichlorophenol (anion)",417.0
+4,3,"2,4,6-trimethylphenol (anion)",encoded,BPRYUXCVCCNUFE,f-:O:-1:0 | phenolate,15,2,0.32142857142857145,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol (anion)",423.0
+4,3,"2,4,6-trimethylphenol (anion)",encoded,BPRYUXCVCCNUFE,f-:O:-1:0 | phenolate,15,3,0.2692307692307692,SVHOVVJFOWGYJO,Pentabromophenol (anion),269.0
+4,19,Dichloromaleic acid,encoded,PNNFEYPWPCDLOC,carboxylic acid | f-:Cl:0:0 | nonaromatic alkene,0,1,0.0,,,
+4,19,Dichloromaleic acid,encoded,PNNFEYPWPCDLOC,carboxylic acid | f-:Cl:0:0 | nonaromatic alkene,0,2,0.0,,,
+4,19,Dichloromaleic acid,encoded,PNNFEYPWPCDLOC,carboxylic acid | f-:Cl:0:0 | nonaromatic alkene,0,3,0.0,,,
+4,31,Cinnamic acid,encoded,WBYWAXJHAXSJNI,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,1,1.0,AFDXODALSZRGIH,4-Methoxycinnamic acid,128.0
+4,31,Cinnamic acid,encoded,WBYWAXJHAXSJNI,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,2,0.75,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+4,31,Cinnamic acid,encoded,WBYWAXJHAXSJNI,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,3,0.75,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid",7.0
+4,32,Cinnamic acid (anion),encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:0:0 | nonaromatic alkene,5,1,1.0,XMMRNCHTDONGRJ,4-Nitrocinnamic acid (anion),133.0
+4,32,Cinnamic acid (anion),encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:0:0 | nonaromatic alkene,5,2,0.75,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid (anion)",104.0
+4,32,Cinnamic acid (anion),encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:0:0 | nonaromatic alkene,5,3,0.4090909090909091,VZCYOOQTPOCHFL,Fumaric acid (dianion),34.0
+4,35,imidazole (protonated),encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:C:0:1,1,1,0.1,KAESVJOAVNADME,pyrrole,40.0
+4,35,imidazole (protonated),encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:C:0:1,1,2,0.0,,,
+4,35,imidazole (protonated),encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:C:0:1,1,3,0.0,,,
+4,45,diclofenac (anion),encoded,DCOPUUMXTXDBNB,carboxylate | f-:O:0:0 | neutral amine,4,1,0.12121212121212122,MYSWGUAQZAJSOK,Ciprofloxacin (anion),187.0
+4,45,diclofenac (anion),encoded,DCOPUUMXTXDBNB,carboxylate | f-:O:0:0 | neutral amine,4,2,0.12121212121212122,OGJPXUAPXNRGGI,norfloxacin (-1),1122.0
+4,45,diclofenac (anion),encoded,DCOPUUMXTXDBNB,carboxylate | f-:O:0:0 | neutral amine,4,3,0.12121212121212122,SPFYMRJSYKOXGV,Enrofloxacin,208.0
+4,50,"1,3,5-Trimethoxybenzene",encoded,LKUDPHPHKOZXCD,aryl ether | f-:O:0:0,11,1,0.34615384615384615,IAKOZHOLGAGEJT,Methoxychlor,243.0
+4,50,"1,3,5-Trimethoxybenzene",encoded,LKUDPHPHKOZXCD,aryl ether | f-:O:0:0,11,2,0.34615384615384615,OHBQPCCCRFSCAX,"1,4-Dimethoxybenzene",62.0
+4,50,"1,3,5-Trimethoxybenzene",encoded,LKUDPHPHKOZXCD,aryl ether | f-:O:0:0,11,3,0.2857142857142857,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),304.0
+4,53,"1,3-Dimethyluracil",encoded,JSDBKAHWADVXFU,amide | aromatic nitrogen | f-:O:0:0,10,1,0.3111111111111111,RYYVLZVUVIJVGH,Caffeine,326.0
+4,53,"1,3-Dimethyluracil",encoded,JSDBKAHWADVXFU,amide | aromatic nitrogen | f-:O:0:0,10,2,0.1346153846153846,IQFYYKKMVGJFEH,Thymidine,293.0
+4,53,"1,3-Dimethyluracil",encoded,JSDBKAHWADVXFU,amide | aromatic nitrogen | f-:O:0:0,10,3,0.125,PXQPEWDEAKTCGB,Orotic acid,265.0
+4,54,"1,3-H Uracil (anion)",encoded,ISAKRJDGNUQOIC,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,1,0.34615384615384615,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),111.0
+4,54,"1,3-H Uracil (anion)",encoded,ISAKRJDGNUQOIC,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,2,0.175,OPTASPLRGRRNAP,3H-Cytosine (anion),113.0
+4,54,"1,3-H Uracil (anion)",encoded,ISAKRJDGNUQOIC,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,3,0.17391304347826086,IQFYYKKMVGJFEH,Thymidine (anion),294.0
+4,56,"1,3H-Thymine",encoded,RWQNBRDOKXIBIV,amide | aromatic nitrogen | f-:O:0:0,10,1,0.2558139534883721,IQFYYKKMVGJFEH,Thymidine,293.0
+4,56,"1,3H-Thymine",encoded,RWQNBRDOKXIBIV,amide | aromatic nitrogen | f-:O:0:0,10,2,0.25,PXQPEWDEAKTCGB,Orotic acid,265.0
+4,56,"1,3H-Thymine",encoded,RWQNBRDOKXIBIV,amide | aromatic nitrogen | f-:O:0:0,10,3,0.25,SHVCSCWHWMSGTE,6-Methyluracil,149.0
+4,57,"1,3H-Thymine (anion)",encoded,RWQNBRDOKXIBIV,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,1,0.21951219512195122,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),111.0
+4,57,"1,3H-Thymine (anion)",encoded,RWQNBRDOKXIBIV,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,2,0.17391304347826086,IQFYYKKMVGJFEH,Thymidine (anion),294.0
+4,57,"1,3H-Thymine (anion)",encoded,RWQNBRDOKXIBIV,amide | anionic nitrogen | aromatic nitrogen | f-:O:0:0,5,3,0.11627906976744186,OPTASPLRGRRNAP,3H-Cytosine (anion),113.0
+4,58,"1,3H-Uracil",encoded,ISAKRJDGNUQOIC,amide | aromatic nitrogen | f-:O:0:0,10,1,0.37142857142857144,SHVCSCWHWMSGTE,6-Methyluracil,149.0
+4,58,"1,3H-Uracil",encoded,ISAKRJDGNUQOIC,amide | aromatic nitrogen | f-:O:0:0,10,2,0.3611111111111111,PXQPEWDEAKTCGB,Orotic acid,265.0
+4,58,"1,3H-Uracil",encoded,ISAKRJDGNUQOIC,amide | aromatic nitrogen | f-:O:0:0,10,3,0.175,OPTASPLRGRRNAP,3H-Cytosine,112.0
+4,65,1H-2'-Deoxyadenosine (protonated),encoded,OLXZPDWKRNYJJZ,ammonium | aromatic nitrogen | f-:O:0:0,2,1,0.5806451612903226,OIRDTQYFTABQOQ,1H-Adenosine (protonated),72.0
+4,65,1H-2'-Deoxyadenosine (protonated),encoded,OLXZPDWKRNYJJZ,ammonium | aromatic nitrogen | f-:O:0:0,2,2,0.16666666666666666,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),68.0
+4,65,1H-2'-Deoxyadenosine (protonated),encoded,OLXZPDWKRNYJJZ,ammonium | aromatic nitrogen | f-:O:0:0,2,3,0.0,,,
+4,66,1H-2'-Deoxyguanosine,encoded,YKBGVTZYEHREMT,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,1,0.5806451612903226,NYHBQMYGNKIUIF,1H-Guanosine,73.0
+4,66,1H-2'-Deoxyguanosine,encoded,YKBGVTZYEHREMT,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,2,0.3142857142857143,MKUXAQIIEYXACX,1H-Aciclovir,71.0
+4,66,1H-2'-Deoxyguanosine,encoded,YKBGVTZYEHREMT,amide | aromatic nitrogen | f-:O:0:0 | neutral amine,3,3,0.07894736842105263,OPTASPLRGRRNAP,3H-Cytosine,112.0
+4,79,"2,4,6-Tribromoanisole",encoded,YXTRCOAFNXQTKL,aryl ether | f-:Br:0:0,0,1,0.0,,,
+4,79,"2,4,6-Tribromoanisole",encoded,YXTRCOAFNXQTKL,aryl ether | f-:Br:0:0,0,2,0.0,,,
+4,79,"2,4,6-Tribromoanisole",encoded,YXTRCOAFNXQTKL,aryl ether | f-:Br:0:0,0,3,0.0,,,
+4,80,"2,4,6-Trichloroanisole",encoded,WCVOGSZTONGSQY,aryl ether | f-:Cl:0:0,7,1,0.24324324324324326,OVSKIKFHRZPJSS,"2,4-Dichlorophenoxyacetic acid",85.0
+4,80,"2,4,6-Trichloroanisole",encoded,WCVOGSZTONGSQY,aryl ether | f-:Cl:0:0,7,2,0.2222222222222222,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+4,80,"2,4,6-Trichloroanisole",encoded,WCVOGSZTONGSQY,aryl ether | f-:Cl:0:0,7,3,0.15,WHKUVVPPKQRRBV,2-Methyl-4-chlorophenoxyacetic acid,99.0
+4,82,"2,4-Diamino-5-methylpyrimidine",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,1,0.5555555555555556,IEDVJHCEMCRBQM,Trimethoprim,306.0
+4,82,"2,4-Diamino-5-methylpyrimidine",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,2,0.2962962962962963,OIRDTQYFTABQOQ,Adenosine,157.0
+4,82,"2,4-Diamino-5-methylpyrimidine",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,3,0.25,GFFGJBXGBJISGV,"(7,9H-)Adenine",46.0
+4,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,1,0.20689655172413793,OIRDTQYFTABQOQ,Adenosine,157.0
+4,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,2,0.16666666666666666,IEDVJHCEMCRBQM,Trimethoprim,306.0
+4,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:1 | neutral amine,7,3,0.13333333333333333,GFFGJBXGBJISGV,"(7,9H-)Adenine",46.0
+4,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:0 | neutral amine,1,1,0.037037037037037035,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,123.0
+4,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:0 | neutral amine,1,2,0.0,,,
+4,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,RXYIYUOOCZCTQP,aromatic nitrogen | f-:N:0:0 | neutral amine,1,3,0.0,,,
+4,88,"2,6-di-tert-Butyl-4-methylphenol",encoded,NLZUEZXRPGMBCV,f-:O:0:0 | phenol,17,1,0.2692307692307692,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+4,88,"2,6-di-tert-Butyl-4-methylphenol",encoded,NLZUEZXRPGMBCV,f-:O:0:0 | phenol,17,2,0.23333333333333334,KUFFULVDNCHOFZ,"2,4-Dimethylphenol",86.0
+4,88,"2,6-di-tert-Butyl-4-methylphenol",encoded,NLZUEZXRPGMBCV,f-:O:0:0 | phenol,17,3,0.2,YCOXTKKNXUZSKD,"3,4-Dimethylphenol",105.0
+4,90,2-Chlorophenol,encoded,ISPYQTSUDJAMAB,f-:Cl:0:0 | phenol,6,1,0.3684210526315789,UMPSXRYVXUPCOS,"2,3-Dichlorophenol",77.0
+4,90,2-Chlorophenol,encoded,ISPYQTSUDJAMAB,f-:Cl:0:0 | phenol,6,2,0.3157894736842105,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+4,90,2-Chlorophenol,encoded,ISPYQTSUDJAMAB,f-:Cl:0:0 | phenol,6,3,0.3157894736842105,HFZWRUODUSTPEG,"2,4-dichlorophenol",414.0
+4,91,2-Chlorophenol (anion),encoded,ISPYQTSUDJAMAB,f-:O:-1:0 | phenolate,15,1,0.6,HFZWRUODUSTPEG,"2,4-dichlorophenol (anion)",415.0
+4,91,2-Chlorophenol (anion),encoded,ISPYQTSUDJAMAB,f-:O:-1:0 | phenolate,15,2,0.48148148148148145,KJCVRFUGPWSIIH,1-naphthol (anion),426.0
+4,91,2-Chlorophenol (anion),encoded,ISPYQTSUDJAMAB,f-:O:-1:0 | phenolate,15,3,0.4642857142857143,LHGVFZTZFXWLCP,2-methoxyphenol (anion),6.0
+4,92,2'-Deoxyadenosine,encoded,OLXZPDWKRNYJJZ,aromatic nitrogen | f-:N:0:1 | neutral amine,7,1,0.5806451612903226,OIRDTQYFTABQOQ,Adenosine,157.0
+4,92,2'-Deoxyadenosine,encoded,OLXZPDWKRNYJJZ,aromatic nitrogen | f-:N:0:1 | neutral amine,7,2,0.20588235294117646,GFFGJBXGBJISGV,"(7,9H-)Adenine",46.0
+4,92,2'-Deoxyadenosine,encoded,OLXZPDWKRNYJJZ,aromatic nitrogen | f-:N:0:1 | neutral amine,7,3,0.1388888888888889,IEDVJHCEMCRBQM,Trimethoprim,306.0
+4,102,3-(Dimethylaminomethyl)indole,encoded,OCDGBSUVYYVKQZ,aromatic nitrogen | f-:N:0:0 | neutral amine,1,1,0.1388888888888889,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,123.0
+4,102,3-(Dimethylaminomethyl)indole,encoded,OCDGBSUVYYVKQZ,aromatic nitrogen | f-:N:0:0 | neutral amine,1,2,0.0,,,
+4,102,3-(Dimethylaminomethyl)indole,encoded,OCDGBSUVYYVKQZ,aromatic nitrogen | f-:N:0:0 | neutral amine,1,3,0.0,,,
+4,103,"3,4,5-Trimethoxytoluene",encoded,KCIZTNZGSBSSRM,aryl ether | f-:O:0:0,10,1,0.7586206896551724,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),304.0
+4,103,"3,4,5-Trimethoxytoluene",encoded,KCIZTNZGSBSSRM,aryl ether | f-:O:0:0,10,2,0.375,ABDKAPXRBAPSQN,"3,4-dimethoxybenzene",8.0
+4,103,"3,4,5-Trimethoxytoluene",encoded,KCIZTNZGSBSSRM,aryl ether | f-:O:0:0,10,3,0.2647058823529412,NPLRGULPDAYSHW,4-Methoxy-1-naphthalenesulfonic acid,127.0
+4,106,"3,5-Dimethylisoxazole",encoded,FICAQKBMCKEFDI,aromatic nitrogen | aromatic oxygen | f-:N:0:1,5,1,0.4583333333333333,JLKIGFTWXXRPMT,Sulfamethoxazole,289.0
+4,106,"3,5-Dimethylisoxazole",encoded,FICAQKBMCKEFDI,aromatic nitrogen | aromatic oxygen | f-:N:0:1,5,2,0.17857142857142858,ZCHCHJQEWYIJDQ,2-methyloxazole,354.0
+4,106,"3,5-Dimethylisoxazole",encoded,FICAQKBMCKEFDI,aromatic nitrogen | aromatic oxygen | f-:N:0:1,5,3,0.13333333333333333,BCMCBBGGLRIHSE,"1,3-benzoxazole",351.0
+4,107,3-Chloroaniline,encoded,PNPCRKVUWYDDST,f-:Cl:0:0 | neutral amine,1,1,0.08,MXWJVTOOROXGIU,atrazine,332.0
+4,107,3-Chloroaniline,encoded,PNPCRKVUWYDDST,f-:Cl:0:0 | neutral amine,1,2,0.0,,,
+4,107,3-Chloroaniline,encoded,PNPCRKVUWYDDST,f-:Cl:0:0 | neutral amine,1,3,0.0,,,
+4,117,3-Methylaniline,encoded,JJYPMNFTHPTTDI,f-:N:0:0 | neutral amine,13,1,1.0,QZVQQUVWFIZUBQ,3-Fluoroaniline,108.0
+4,117,3-Methylaniline,encoded,JJYPMNFTHPTTDI,f-:N:0:0 | neutral amine,13,2,1.0,XJCVRTZCHMZPBD,3-Nitroaniline,119.0
+4,117,3-Methylaniline,encoded,JJYPMNFTHPTTDI,f-:N:0:0 | neutral amine,13,3,0.5714285714285714,PAYRUJLWNCNPSJ,Aniline,163.0
+4,120,4-Chloroaniline,encoded,QSNSCYSYFYORTR,f-:Cl:0:0 | neutral amine,1,1,0.041666666666666664,MXWJVTOOROXGIU,atrazine,332.0
+4,120,4-Chloroaniline,encoded,QSNSCYSYFYORTR,f-:Cl:0:0 | neutral amine,1,2,0.0,,,
+4,120,4-Chloroaniline,encoded,QSNSCYSYFYORTR,f-:Cl:0:0 | neutral amine,1,3,0.0,,,
+4,121,4-Chlorophenol,encoded,WXNZTHHGJRFXKQ,f-:Cl:0:0 | phenol,6,1,0.3076923076923077,HFZWRUODUSTPEG,"2,4-dichlorophenol",414.0
+4,121,4-Chlorophenol,encoded,WXNZTHHGJRFXKQ,f-:Cl:0:0 | phenol,6,2,0.2962962962962963,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+4,121,4-Chlorophenol,encoded,WXNZTHHGJRFXKQ,f-:Cl:0:0 | phenol,6,3,0.2,LINPIYWFGCPVIE,"2,4,6-trichlorophenol",416.0
+4,122,4-Chlorophenol (anion),encoded,WXNZTHHGJRFXKQ,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+4,122,4-Chlorophenol (anion),encoded,WXNZTHHGJRFXKQ,f-:O:-1:0 | phenolate,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+4,122,4-Chlorophenol (anion),encoded,WXNZTHHGJRFXKQ,f-:O:-1:0 | phenolate,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+4,125,4-Hydroxyphenol,encoded,QIGBRXMKCJKVMJ,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+4,125,4-Hydroxyphenol,encoded,QIGBRXMKCJKVMJ,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+4,125,4-Hydroxyphenol,encoded,QIGBRXMKCJKVMJ,f-:O:0:0 | phenol,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+4,138,4-n-Octylphenol,encoded,NTDQQZYCCIDJRK,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+4,138,4-n-Octylphenol,encoded,NTDQQZYCCIDJRK,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+4,138,4-n-Octylphenol,encoded,NTDQQZYCCIDJRK,f-:O:0:0 | phenol,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+4,148,5'-Thymidylic acid,encoded,GYOZYWVXFNDGLU,amide | aromatic nitrogen | f-:P:0:0,2,1,0.10416666666666667,NCMVOABPESMRCP,5'-Deoxycytidylic acid,145.0
+4,148,5'-Thymidylic acid,encoded,GYOZYWVXFNDGLU,amide | aromatic nitrogen | f-:P:0:0,2,2,0.07547169811320754,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,67.0
+4,148,5'-Thymidylic acid,encoded,GYOZYWVXFNDGLU,amide | aromatic nitrogen | f-:P:0:0,2,3,0.0,,,
+4,150,Acebutolol (protonated),encoded,GOEMGAFJFRBGGG,amide | ammonium | aryl ether | carbonyl | f-:O:0:0,0,1,0.0,,,
+4,150,Acebutolol (protonated),encoded,GOEMGAFJFRBGGG,amide | ammonium | aryl ether | carbonyl | f-:O:0:0,0,2,0.0,,,
+4,150,Acebutolol (protonated),encoded,GOEMGAFJFRBGGG,amide | ammonium | aryl ether | carbonyl | f-:O:0:0,0,3,0.0,,,
+4,151,Acebutolol,encoded,GOEMGAFJFRBGGG,amide | aryl ether | carbonyl | f-:N:0:0 | neutral amine,0,1,0.0,,,
+4,151,Acebutolol,encoded,GOEMGAFJFRBGGG,amide | aryl ether | carbonyl | f-:N:0:0 | neutral amine,0,2,0.0,,,
+4,151,Acebutolol,encoded,GOEMGAFJFRBGGG,amide | aryl ether | carbonyl | f-:N:0:0 | neutral amine,0,3,0.0,,,
+4,164,Anisole,encoded,RDOXTESZEPMUJZ,aryl ether | f-:O:0:0,10,1,0.6190476190476191,IAKOZHOLGAGEJT,Methoxychlor,243.0
+4,164,Anisole,encoded,RDOXTESZEPMUJZ,aryl ether | f-:O:0:0,10,2,0.6190476190476191,OHBQPCCCRFSCAX,"1,4-Dimethoxybenzene",62.0
+4,164,Anisole,encoded,RDOXTESZEPMUJZ,aryl ether | f-:O:0:0,10,3,0.36666666666666664,ABDKAPXRBAPSQN,"3,4-dimethoxybenzene",8.0
+4,174,Benzoate (anion),encoded,WPYMKLBDIGXBTP,carboxylate | f-:O:-1:0,16,1,0.4444444444444444,YGSDEFSMJLZEOE,Salicylic acid (anion),282.0
+4,174,Benzoate (anion),encoded,WPYMKLBDIGXBTP,carboxylate | f-:O:-1:0,16,2,0.3333333333333333,GSDSWSVVBLHKDQ,levofloxacin (-1),1119.0
+4,174,Benzoate (anion),encoded,WPYMKLBDIGXBTP,carboxylate | f-:O:-1:0,16,3,0.1875,CMWTZPSULFXXJA,Naproxen (anion),258.0
+4,176,Benzylamine,encoded,WGQKYBSKWIADBV,f-:N:0:0 | neutral amine,18,1,0.17647058823529413,HQABUPZFAYXKJW,n-Butylamine,259.0
+4,176,Benzylamine,encoded,WGQKYBSKWIADBV,f-:N:0:0 | neutral amine,18,2,0.15,FTZQXOJYPFINKJ,2-Fluoroaniline,95.0
+4,176,Benzylamine,encoded,WGQKYBSKWIADBV,f-:N:0:0 | neutral amine,18,3,0.15,VMPITZXILSNTON,2-Methoxyaniline,98.0
+4,186,Chlorotoluron,encoded,JXCGFZXSOMJFOA,amide | f-:Cl:0:0,8,1,0.42105263157894735,XKJMBINCVNINCA,Linuron,237.0
+4,186,Chlorotoluron,encoded,JXCGFZXSOMJFOA,amide | f-:Cl:0:0,8,2,0.42105263157894735,XMTQQYYKAHVGBJ,Diuron,207.0
+4,186,Chlorotoluron,encoded,JXCGFZXSOMJFOA,amide | f-:Cl:0:0,8,3,0.0975609756097561,IIBYAHWJQTYFKB,Bezafibrate,177.0
+4,191,Cyclohexanemethylamine,encoded,AVKNGPAMCBSNSO,f-:N:0:0 | neutral amine,20,1,0.17647058823529413,HQABUPZFAYXKJW,n-Butylamine,259.0
+4,191,Cyclohexanemethylamine,encoded,AVKNGPAMCBSNSO,f-:N:0:0 | neutral amine,20,2,0.14285714285714285,TVYLLZQTGLZFBW,Tramadol,297.0
+4,191,Cyclohexanemethylamine,encoded,AVKNGPAMCBSNSO,f-:N:0:0 | neutral amine,20,3,0.1111111111111111,PAFZNILMFXTMIY,Cyclohexylamine,192.0
+4,197,Diazepam,encoded,AAOVKJBEBIDNHE,amide | f-:Cl:0:0,8,1,0.1276595744680851,IIBYAHWJQTYFKB,Bezafibrate,177.0
+4,197,Diazepam,encoded,AAOVKJBEBIDNHE,amide | f-:Cl:0:0,8,2,0.125,XMTQQYYKAHVGBJ,Diuron,207.0
+4,197,Diazepam,encoded,AAOVKJBEBIDNHE,amide | f-:Cl:0:0,8,3,0.125,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),109.0
+4,231,Isoleucine,encoded,AGPKZVBTJJNPAG,carboxylate | f-:O:-1:0 | neutral amine,7,1,0.5789473684210527,AYFVYJQAPQTCCC,Threonine,292.0
+4,231,Isoleucine,encoded,AGPKZVBTJJNPAG,carboxylate | f-:O:-1:0 | neutral amine,7,2,0.38095238095238093,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+4,231,Isoleucine,encoded,AGPKZVBTJJNPAG,carboxylate | f-:O:-1:0 | neutral amine,7,3,0.38095238095238093,ZDXPYRJPNDTMRX,Glutamine,220.0
+4,233,Isoproturon,encoded,PUIYMUZLKQOUOZ,amide | f-:N:0:0,3,1,0.0625,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,123.0
+4,233,Isoproturon,encoded,PUIYMUZLKQOUOZ,amide | f-:N:0:0,3,2,0.047619047619047616,OPTASPLRGRRNAP,3H-Cytosine (protonated),114.0
+4,233,Isoproturon,encoded,PUIYMUZLKQOUOZ,amide | f-:N:0:0,3,3,0.034482758620689655,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+4,234,Leucine,encoded,ROHFNLRQFUQHCH,carboxylate | f-:O:-1:0 | neutral amine,7,1,0.5555555555555556,COLNVLDHVKWLRT,Phenylalanine,273.0
+4,234,Leucine,encoded,ROHFNLRQFUQHCH,carboxylate | f-:O:-1:0 | neutral amine,7,2,0.5555555555555556,DCXYFEDJOCDNAF,Asparagine,166.0
+4,234,Leucine,encoded,ROHFNLRQFUQHCH,carboxylate | f-:O:-1:0 | neutral amine,7,3,0.5555555555555556,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+4,240,Methacrylic acid,encoded,CERQOIWHTDAKMF,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,1,0.2,NIXOWILDQLNWCW,Acrylic acid,154.0
+4,240,Methacrylic acid,encoded,CERQOIWHTDAKMF,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,2,0.15625,VZCYOOQTPOCHFL,Fumaric acid,33.0
+4,240,Methacrylic acid,encoded,CERQOIWHTDAKMF,carboxylic acid | f-:O:0:0 | nonaromatic alkene,7,3,0.15151515151515152,AFDXODALSZRGIH,4-Methoxycinnamic acid,128.0
+4,241,Methacrylic acid (anion),encoded,CERQOIWHTDAKMF,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,1,0.2,NIXOWILDQLNWCW,acrylic acid (anion),14.0
+4,241,Methacrylic acid (anion),encoded,CERQOIWHTDAKMF,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,2,0.15625,VZCYOOQTPOCHFL,maleic acid (dianion),37.0
+4,241,Methacrylic acid (anion),encoded,CERQOIWHTDAKMF,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,3,0.15151515151515152,AFDXODALSZRGIH,4-Methoxycinnamic acid (anion),129.0
+4,261,Nitrobenzene,encoded,LQNUZADURLCDLV,f-:O:-1:0,32,1,0.19047619047619047,GSDSWSVVBLHKDQ,levofloxacin (-1),1119.0
+4,261,Nitrobenzene,encoded,LQNUZADURLCDLV,f-:O:-1:0,32,2,0.19047619047619047,YGSDEFSMJLZEOE,Salicylic acid (anion),282.0
+4,261,Nitrobenzene,encoded,LQNUZADURLCDLV,f-:O:-1:0,32,3,0.15,LINPIYWFGCPVIE,"2,4,6-trichlorophenol (anion)",417.0
+4,267,o-Xylene,encoded,CTQNGGLPUBDAKN,f-:C:0:1,14,1,0.5384615384615384,FYGHSUNMUKGBRK,"1,2,3-Trimethylbenzene",49.0
+4,267,o-Xylene,encoded,CTQNGGLPUBDAKN,f-:C:0:1,14,2,0.3333333333333333,YXFVVABEGXRONW,Toluene,295.0
+4,267,o-Xylene,encoded,CTQNGGLPUBDAKN,f-:C:0:1,14,3,0.28,URLKBWYHVLBVBO,p-Xylene,278.0
+4,270,Pentachlorophenol (anion),encoded,IZUPBVBPLAPZRR,f-:O:-1:0 | phenolate,15,1,0.7619047619047619,SBQZVLLSNGZXLX,tetrachlorocatechol (anion),420.0
+4,270,Pentachlorophenol (anion),encoded,IZUPBVBPLAPZRR,f-:O:-1:0 | phenolate,15,2,0.5833333333333334,VGVRPFIJEJYOFN,"2,3,4,6-tetrachlorophenol (anion)",423.0
+4,270,Pentachlorophenol (anion),encoded,IZUPBVBPLAPZRR,f-:O:-1:0 | phenolate,15,3,0.375,LINPIYWFGCPVIE,"2,4,6-trichlorophenol (anion)",417.0
+4,275,Proline,encoded,ONIBWKKTOPOVIA,carboxylate | f-:O:-1:0 | neutral amine,7,1,0.12,DHMQDGOQFOQNFH,Glycine,223.0
+4,275,Proline,encoded,ONIBWKKTOPOVIA,carboxylate | f-:O:-1:0 | neutral amine,7,2,0.10714285714285714,COLNVLDHVKWLRT,Phenylalanine,273.0
+4,275,Proline,encoded,ONIBWKKTOPOVIA,carboxylate | f-:O:-1:0 | neutral amine,7,3,0.10714285714285714,DCXYFEDJOCDNAF,Asparagine,166.0
+4,284,Serine,encoded,MTCFGRXMJLQNBG,carboxylate | f-:O:-1:0 | neutral amine,7,1,0.5555555555555556,COLNVLDHVKWLRT,Phenylalanine,273.0
+4,284,Serine,encoded,MTCFGRXMJLQNBG,carboxylate | f-:O:-1:0 | neutral amine,7,2,0.5555555555555556,DCXYFEDJOCDNAF,Asparagine,166.0
+4,284,Serine,encoded,MTCFGRXMJLQNBG,carboxylate | f-:O:-1:0 | neutral amine,7,3,0.5555555555555556,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+4,286,Simazine,encoded,ODCWYMIRDDJXKW,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,1,0.7058823529411765,MXWJVTOOROXGIU,atrazine,332.0
+4,286,Simazine,encoded,ODCWYMIRDDJXKW,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,2,0.0,,,
+4,286,Simazine,encoded,ODCWYMIRDDJXKW,aromatic nitrogen | f-:Cl:0:0 | neutral amine,1,3,0.0,,,
+4,301,Triclosan,encoded,XEFQLINVKFYRCS,aryl ether | f-:Cl:0:0 | phenol,1,1,0.34210526315789475,FVZQMMMRFNURSH,4-chloroguaiacol,418.0
+4,301,Triclosan,encoded,XEFQLINVKFYRCS,aryl ether | f-:Cl:0:0 | phenol,1,2,0.0,,,
+4,301,Triclosan,encoded,XEFQLINVKFYRCS,aryl ether | f-:Cl:0:0 | phenol,1,3,0.0,,,
+4,302,Triclosan (anion),encoded,XEFQLINVKFYRCS,aryl ether | f-:O:-1:0 | phenolate,1,1,0.32432432432432434,LHGVFZTZFXWLCP,2-methoxyphenol (anion),6.0
+4,302,Triclosan (anion),encoded,XEFQLINVKFYRCS,aryl ether | f-:O:-1:0 | phenolate,1,2,0.0,,,
+4,302,Triclosan (anion),encoded,XEFQLINVKFYRCS,aryl ether | f-:O:-1:0 | phenolate,1,3,0.0,,,
+4,311,Valine,encoded,KZSNJWFQEVHDMF,carboxylate | f-:O:-1:0 | neutral amine,7,1,0.6111111111111112,AYFVYJQAPQTCCC,Threonine,292.0
+4,311,Valine,encoded,KZSNJWFQEVHDMF,carboxylate | f-:O:-1:0 | neutral amine,7,2,0.3333333333333333,COLNVLDHVKWLRT,Phenylalanine,273.0
+4,311,Valine,encoded,KZSNJWFQEVHDMF,carboxylate | f-:O:-1:0 | neutral amine,7,3,0.3333333333333333,DCXYFEDJOCDNAF,Asparagine,166.0
+4,320,Creatinine,encoded,DDRJAANPRJIHGJ,amide | f-:O:0:0,21,1,0.15,OPTASPLRGRRNAP,3H-Cytosine,112.0
+4,320,Creatinine,encoded,DDRJAANPRJIHGJ,amide | f-:O:0:0,21,2,0.13953488372093023,MKUXAQIIEYXACX,1H-Aciclovir,71.0
+4,320,Creatinine,encoded,DDRJAANPRJIHGJ,amide | f-:O:0:0,21,3,0.13953488372093023,NYHBQMYGNKIUIF,1H-Guanosine,73.0
+4,323,N-nitrosodiethylamine,encoded,WBNQDOYYEUMPFS,f-:N:0:0,7,1,0.5294117647058824,YLKFDHTUAUWZPQ,N-nitrosodi-n-propylamine,324.0
+4,323,N-nitrosodiethylamine,encoded,WBNQDOYYEUMPFS,f-:N:0:0,7,2,0.08695652173913043,BHRZNVHARXXAHW,sec-Butylamine,283.0
+4,323,N-nitrosodiethylamine,encoded,WBNQDOYYEUMPFS,f-:N:0:0,7,3,0.07692307692307693,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+4,327,Lovastatin,encoded,IDGAYATWJVZTRV,f-:O:0:0 | nonaromatic alkene,19,1,0.17391304347826086,SGNXVBOIDPPRJJ,Anatoxin-a,162.0
+4,327,Lovastatin,encoded,IDGAYATWJVZTRV,f-:O:0:0 | nonaromatic alkene,19,2,0.13043478260869565,PSQYTAPXSHCGMF,β-ionone,30.0
+4,327,Lovastatin,encoded,IDGAYATWJVZTRV,f-:O:0:0 | nonaromatic alkene,19,3,0.125,LTYLUDGDHUEBGX,1-acetyl-1-cyclohexane,389.0
+4,328,Simvastatin,encoded,OAAYTJPJHBKBSJ,f-:O:0:0 | nonaromatic alkene,19,1,0.17391304347826086,SGNXVBOIDPPRJJ,Anatoxin-a,162.0
+4,328,Simvastatin,encoded,OAAYTJPJHBKBSJ,f-:O:0:0 | nonaromatic alkene,19,2,0.13043478260869565,PSQYTAPXSHCGMF,β-ionone,30.0
+4,328,Simvastatin,encoded,OAAYTJPJHBKBSJ,f-:O:0:0 | nonaromatic alkene,19,3,0.125,LTYLUDGDHUEBGX,1-acetyl-1-cyclohexane,389.0
+4,334,unsymmetrical dimethylhydrazine (protonated),encoded,RHUYHJGZWVXEHW,ammonium | f-:N:0:0,0,1,0.0,,,
+4,334,unsymmetrical dimethylhydrazine (protonated),encoded,RHUYHJGZWVXEHW,ammonium | f-:N:0:0,0,2,0.0,,,
+4,334,unsymmetrical dimethylhydrazine (protonated),encoded,RHUYHJGZWVXEHW,ammonium | f-:N:0:0,0,3,0.0,,,
+4,335,unsymmetrical dimethylhydrazine,encoded,RHUYHJGZWVXEHW,f-:N:0:0,12,1,0.21428571428571427,GETQZCLCWQTVFV,Trimethylamine,307.0
+4,335,unsymmetrical dimethylhydrazine,encoded,RHUYHJGZWVXEHW,f-:N:0:0,12,2,0.15,JLTDJTHDQAWBAV,Dimethylaniline,204.0
+4,335,unsymmetrical dimethylhydrazine,encoded,RHUYHJGZWVXEHW,f-:N:0:0,12,3,0.15,SVYKKECYCPFKGB,"N,N-Dimethylcyclohexylamine",256.0
+4,336,daminozide,encoded,NOQGZXFMHARMLW,amide | carboxylic acid | f-:N:0:0,1,1,0.03571428571428571,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+4,336,daminozide,encoded,NOQGZXFMHARMLW,amide | carboxylic acid | f-:N:0:0,1,2,0.0,,,
+4,336,daminozide,encoded,NOQGZXFMHARMLW,amide | carboxylic acid | f-:N:0:0,1,3,0.0,,,
+4,350,"1,3-benzothiazole",encoded,IOJUPLGTWVMSFF,aromatic nitrogen | aromatic sulfur | f-:S:0:1,5,1,0.2692307692307692,VZWOXDYRBDIHMA,2-methylthiazole,357.0
+4,350,"1,3-benzothiazole",encoded,IOJUPLGTWVMSFF,aromatic nitrogen | aromatic sulfur | f-:S:0:1,5,2,0.24,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,384.0
+4,350,"1,3-benzothiazole",encoded,IOJUPLGTWVMSFF,aromatic nitrogen | aromatic sulfur | f-:S:0:1,5,3,0.2,FZWLAAWBMGSTSO,thiazole,383.0
+4,356,2-methyloxazoline,encoded,GUXJXWKCUUWCLX,f-:N:0:0,22,1,0.13043478260869565,YNAVUWVOSKDBBP,Morpholine,252.0
+4,356,2-methyloxazoline,encoded,GUXJXWKCUUWCLX,f-:N:0:0,22,2,0.08333333333333333,IMNIMPAHZVJRPE,"1,4-Diazabicyclo[2.2.2]octane",60.0
+4,356,2-methyloxazoline,encoded,GUXJXWKCUUWCLX,f-:N:0:0,22,3,0.08333333333333333,LNOQURRKNJKKBU,Ethyl N-piperazine carboxylate,214.0
+4,360,"3,3'-dithiodipropionic acid (dianion)",encoded,YCLSOMLVSHPPFV,carboxylate | f-:O:0:0 | neutral divalent sulfur,0,1,0.0,,,
+4,360,"3,3'-dithiodipropionic acid (dianion)",encoded,YCLSOMLVSHPPFV,carboxylate | f-:O:0:0 | neutral divalent sulfur,0,2,0.0,,,
+4,360,"3,3'-dithiodipropionic acid (dianion)",encoded,YCLSOMLVSHPPFV,carboxylate | f-:O:0:0 | neutral divalent sulfur,0,3,0.0,,,
+4,367,dimethyl sulfide,encoded,QMMFVYPAHWMCMS,f-:S:0:0 | neutral divalent sulfur,9,1,0.17647058823529413,HDHLIWCXDDZUFH,irgarol,373.0
+4,367,dimethyl sulfide,encoded,QMMFVYPAHWMCMS,f-:S:0:0 | neutral divalent sulfur,9,2,0.15789473684210525,QGLZXHRNAYXIBU,aldicarb,364.0
+4,367,dimethyl sulfide,encoded,QMMFVYPAHWMCMS,f-:S:0:0 | neutral divalent sulfur,9,3,0.15789473684210525,UHXUZOCRWCRNSJ,Methomyl,374.0
+4,370,furfuryl-methyl-sulfide,encoded,SKSFHXVDHVKIBN,aromatic oxygen | f-:S:0:0 | neutral divalent sulfur,0,1,0.0,,,
+4,370,furfuryl-methyl-sulfide,encoded,SKSFHXVDHVKIBN,aromatic oxygen | f-:S:0:0 | neutral divalent sulfur,0,2,0.0,,,
+4,370,furfuryl-methyl-sulfide,encoded,SKSFHXVDHVKIBN,aromatic oxygen | f-:S:0:0 | neutral divalent sulfur,0,3,0.0,,,
+4,371,imidazole,encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:N:0:1,22,1,0.23809523809523808,WTKZEGDFNFYCGP,pyrazole,378.0
+4,371,imidazole,encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:N:0:1,22,2,0.22727272727272727,XLSZMDLNRCVEIJ,4-Methylimidazole,130.0
+4,371,imidazole,encoded,RAXXELZNTBOGNW,aromatic nitrogen | f-:N:0:1,22,3,0.2,HYZJCKYKOHLVJF,benzimidazole,365.0
+4,372,indole,encoded,SIKJAQJRHWYJAI,aromatic nitrogen | f-:N:0:1,22,1,0.2916666666666667,SMWDFEZZVXVKRB,Quinoline,280.0
+4,372,indole,encoded,SIKJAQJRHWYJAI,aromatic nitrogen | f-:N:0:1,22,2,0.23076923076923078,BCMCBBGGLRIHSE,"1,3-benzoxazole",351.0
+4,372,indole,encoded,SIKJAQJRHWYJAI,aromatic nitrogen | f-:N:0:1,22,3,0.23076923076923078,HYZJCKYKOHLVJF,benzimidazole,365.0
+4,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,MDRSCZVLVWVUTC,amide | f-:S:0:0 | neutral divalent sulfur,5,1,0.13157894736842105,GUVLYNGULCJVDO,"S-ethyl-N,N-dipropylthiocarbamate",285.0
+4,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,MDRSCZVLVWVUTC,amide | f-:S:0:0 | neutral divalent sulfur,5,2,0.0967741935483871,DEDOPGXGGQYYMW,Molinate,39.0
+4,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,MDRSCZVLVWVUTC,amide | f-:S:0:0 | neutral divalent sulfur,5,3,0.03225806451612903,QGLZXHRNAYXIBU,aldicarb,364.0
+4,395,3-butynoic acid,encoded,KKAHGSQLSTUDAV,alkyne | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+4,395,3-butynoic acid,encoded,KKAHGSQLSTUDAV,alkyne | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+4,395,3-butynoic acid,encoded,KKAHGSQLSTUDAV,alkyne | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+4,396,3-butynoic acid (monoanion),encoded,KKAHGSQLSTUDAV,alkyne | carboxylate | f-:O:-1:0,0,1,0.0,,,
+4,396,3-butynoic acid (monoanion),encoded,KKAHGSQLSTUDAV,alkyne | carboxylate | f-:O:-1:0,0,2,0.0,,,
+4,396,3-butynoic acid (monoanion),encoded,KKAHGSQLSTUDAV,alkyne | carboxylate | f-:O:-1:0,0,3,0.0,,,
+4,398,Cinnamate,encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,1,1.0,AFDXODALSZRGIH,4-Methoxycinnamic acid (anion),129.0
+4,398,Cinnamate,encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,2,0.75,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid (anion),9.0
+4,398,Cinnamate,encoded,WBYWAXJHAXSJNI,carboxylate | f-:O:-1:0 | nonaromatic alkene,6,3,0.4090909090909091,VZCYOOQTPOCHFL,maleic acid (dianion),37.0
+4,400,"cis-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,1,0.47058823529411764,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+4,400,"cis-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,2,0.3684210526315789,DTCCTIQRPGSLPT,trans-2-pentanal,411.0
+4,400,"cis-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,3,0.35,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+4,401,"cis-2-buten-1,4-diol",encoded,ORTVZLZNOYNASJ,f-:O:0:0 | nonaromatic alkene,23,1,0.35,MEIRRNXMZYDVDW,sorbic alcohol,404.0
+4,401,"cis-2-buten-1,4-diol",encoded,ORTVZLZNOYNASJ,f-:O:0:0 | nonaromatic alkene,23,2,0.29411764705882354,XXROGKLTLUQVRX,Allyl alcohol,430.0
+4,401,"cis-2-buten-1,4-diol",encoded,ORTVZLZNOYNASJ,f-:O:0:0 | nonaromatic alkene,23,3,0.13636363636363635,UFLHIIWVXFIJGU,cis-3-Hexen-1-ol,190.0
+4,409,"trans-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,1,0.47058823529411764,BATOPAZDIZEVQF,sorbic aldehyde,405.0
+4,409,"trans-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,2,0.3684210526315789,DTCCTIQRPGSLPT,trans-2-pentanal,411.0
+4,409,"trans-2-buten-1,4-dial",encoded,JGEMYUOFGVHXKV,carbonyl | f-:O:0:0 | nonaromatic alkene,18,3,0.35,HZYHMHHBBBSGHB,"trans-cis-2,6-Nonadienal",299.0
+4,429,acetone oxime,encoded,PXAJQJMDEXJWFB,f-:N:0:0,10,1,0.08,ZYZCGGRZINLQBL,Microcystin-LR,249.0
+4,429,acetone oxime,encoded,PXAJQJMDEXJWFB,f-:N:0:0,10,2,0.05,HPNMFZURTQLUMO,Diethylamine,200.0
+4,429,acetone oxime,encoded,PXAJQJMDEXJWFB,f-:N:0:0,10,3,0.05,YBRBMKDOPFTVDT,tert-Butylamine,291.0
+4,1037,"furan-3,4-diyldimethanol",encoded,RNKXUVJWMOMTHV,aromatic oxygen | f-:O:0:0,6,1,0.1,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,361.0
+4,1037,"furan-3,4-diyldimethanol",encoded,RNKXUVJWMOMTHV,aromatic oxygen | f-:O:0:0,6,2,0.09090909090909091,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,355.0
+4,1037,"furan-3,4-diyldimethanol",encoded,RNKXUVJWMOMTHV,aromatic oxygen | f-:O:0:0,6,3,0.09090909090909091,VAELWSLNTRVXQS,oxazole-4-carboxamide,377.0
+4,1401,"3,4-dimethoxytoluene",encoded,GYPMBQZAVBFUIZ,aryl ether | f-:O:0:0,10,1,0.5806451612903226,ABDKAPXRBAPSQN,"3,4-dimethoxybenzene",8.0
+4,1401,"3,4-dimethoxytoluene",encoded,GYPMBQZAVBFUIZ,aryl ether | f-:O:0:0,10,2,0.45714285714285713,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),304.0
+4,1401,"3,4-dimethoxytoluene",encoded,GYPMBQZAVBFUIZ,aryl ether | f-:O:0:0,10,3,0.4117647058823529,NPLRGULPDAYSHW,4-Methoxy-1-naphthalenesulfonic acid,127.0
+4,1451,geosmin,encoded,JLPUXFOGCDVKGO,f-:O:0:0,60,1,0.28,LFYXNXGVLGKVCJ,2-methylisoborneol,1459.0
+4,1451,geosmin,encoded,JLPUXFOGCDVKGO,f-:O:0:0,60,2,0.2727272727272727,QYLFHLNFIHBCPR,1-ethinyl-1-cyclohexanol,1112.0
+4,1451,geosmin,encoded,JLPUXFOGCDVKGO,f-:O:0:0,60,3,0.2,WBPYTXDJUQJLPQ,Tylosin (protonated),309.0
+4,1476,tetrahydrofuran,encoded,WYURNTSHIVDZCO,f-:O:0:0,12,1,0.13636363636363635,ONKNPOPIGWHAQC,Galaxolide,219.0
+4,1476,tetrahydrofuran,encoded,WYURNTSHIVDZCO,f-:O:0:0,12,2,0.07692307692307693,DUEPRVBVGDRKAG,Carbofuran,183.0
+4,1476,tetrahydrofuran,encoded,WYURNTSHIVDZCO,f-:O:0:0,12,3,0.047619047619047616,BZKFMUIJRXWWQK,2-cyclopenten-1-one,390.0
+4,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,1,0.043478260869565216,PXQPEWDEAKTCGB,Orotic acid,265.0
+4,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,2,0.0,,,
+4,-1,N-acetylglycine,neutral,OKJIRPAQVSHGFK,amide | carboxylic acid | f-:O:0:0,1,3,0.0,,,
+4,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,1,0.21875,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+4,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,2,0.15151515151515152,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+4,-2,N-acetylglycine,anion,OKJIRPAQVSHGFK,amide | carboxylate | f-:O:-1:0,4,3,0.1111111111111111,ZDXPYRJPNDTMRX,Glutamine,220.0
+4,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,1,0.0,,,
+4,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,2,0.0,,,
+4,-3,N-acetyl-L-serine,neutral,JJIHLJJYMXLCOY,amide | carboxylic acid | f-:O:0:0,0,3,0.0,,,
+4,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,1,0.68,VEYYWZRYIYDQJM,N-α-Acetyllysine,263.0
+4,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,2,0.2777777777777778,DTERQYGMUDWYAZ,N-ϵ-Acetyllysine,264.0
+4,-4,N-acetyl-L-serine,anion,JJIHLJJYMXLCOY,amide | carboxylate | f-:O:-1:0,4,3,0.10256410256410256,ZDXPYRJPNDTMRX,Glutamine,220.0
+4,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.047619047619047616,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+4,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+4,-5,MIT,neutral,BEGLCMHJXHIJLR,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+4,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,1,0.044444444444444446,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,358.0
+4,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,2,0.0,,,
+4,-6,OIT,neutral,JPMIIZHYYWMHDT,amide | aromatic nitrogen | aromatic sulfur | f-:S:0:1,1,3,0.0,,,
+4,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,1,0.0,,,
+4,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,2,0.0,,,
+4,-7,octinoxate,neutral,YBGZDTIWKVFICR,aryl ether | f-:O:0:0 | nonaromatic alkene,0,3,0.0,,,
+4,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,1,0.08333333333333333,NLHHRLWOUZZQLW,acrylonitrile,15.0
+4,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,2,0.0,,,
+4,-8,octocrylene,neutral,FMJSMJQBSVNSBF,f-:N:0:0 | nitrile | nonaromatic alkene,1,3,0.0,,,
+4,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,1,0.0,,,
+4,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,2,0.0,,,
+4,-9,oxybenzone,neutral,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:0:0 | phenol,0,3,0.0,,,
+4,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,1,0.0,,,
+4,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,2,0.0,,,
+4,-10,oxybenzone,anion,DXGLGDHPHMLXJC,aryl ether | carbonyl | f-:O:-1:0 | phenolate,0,3,0.0,,,
+4,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,1,0.14285714285714285,NXXYKOUNUYWIHA,"2,6-Dimethylphenol",87.0
+4,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,2,0.13636363636363635,KSEBMYQBYZTDHS,3-methoxy-4-hydroxycinnamic acid,10.0
+4,-11,methylparaben,neutral,LXCFILQKKLGQFO,f-:O:0:0 | phenol,20,3,0.13636363636363635,QAIPRVGONGVQAS,"3,4-Dihydroxycinnamic acid",7.0
+4,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+4,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+4,-12,methylparaben,anion,LXCFILQKKLGQFO,f-:O:-1:0 | phenolate,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+4,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+4,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+4,-13,ethylparaben,neutral,NUVBSKCKDOMJSU,f-:O:0:0 | phenol,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+4,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+4,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+4,-14,ethylparaben,anion,NUVBSKCKDOMJSU,f-:O:-1:0 | phenolate,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+4,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+4,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+4,-15,propylparaben,neutral,QELSKZZBTMNZEB,f-:O:0:0 | phenol,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+4,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+4,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+4,-16,propylparaben,anion,QELSKZZBTMNZEB,f-:O:-1:0 | phenolate,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0
+4,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol,134.0
+4,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol,136.0
+4,-17,butylparaben,neutral,QFOHBWFCKVYLES,f-:O:0:0 | phenol,17,3,1.0,IISBACLAFKSPIT,Bisphenol-A,179.0
+4,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,1,1.0,BTJIUGUIPKRLHP,4-Nitrophenol (anion),135.0
+4,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,2,1.0,IGFHQQFPSIBGKE,4-n-Nonylphenol (anion),137.0
+4,-18,butylparaben,anion,QFOHBWFCKVYLES,f-:O:-1:0 | phenolate,15,3,1.0,IISBACLAFKSPIT,Bisphenol-A (monoanion),180.0

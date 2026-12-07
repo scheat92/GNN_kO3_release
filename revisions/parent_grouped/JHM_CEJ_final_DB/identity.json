@@ -1,0 +1,134 @@
+{
+  "30": {
+    "name": "2,5-dimethylfuran",
+    "CID": 12266,
+    "SMILES": "CC1=CC=C(O1)C",
+    "InChIKey": "GSNUFIFRDBKVIE-UHFFFAOYSA-N"
+  },
+  "72": {
+    "name": "1,1,2,4,4-pentachloro-1,3-butadiene",
+    "CID": 41650,
+    "SMILES": "C(=C(Cl)Cl)C(=C(Cl)Cl)Cl",
+    "InChIKey": "WVFBDVFCOCLEFM-UHFFFAOYSA-N"
+  },
+  "82": {
+    "name": "alpha-terpineol",
+    "CID": 17100,
+    "SMILES": "CC1=CCC(CC1)C(C)(C)O",
+    "InChIKey": "WUOACPNHFRMFPN-UHFFFAOYSA-N"
+  },
+  "83": {
+    "name": "1,1,2,3-tetrachloro-1,3-butadiene",
+    "CID": 13531,
+    "SMILES": "C=C(C(=C(Cl)Cl)Cl)Cl",
+    "InChIKey": "RCBKHVTUYAGMLB-UHFFFAOYSA-N"
+  },
+  "84": {
+    "name": "1,1,4,4-tetrachlorobuta-1,3-diene",
+    "CID": 37345,
+    "SMILES": "C(=C(Cl)Cl)C=C(Cl)Cl",
+    "InChIKey": "NDJKZBLOOIFFAS-UHFFFAOYSA-N"
+  },
+  "103": {
+    "name": "tamoxifen",
+    "CID": 2733526,
+    "SMILES": "CC/C(=C(\\C1=CC=CC=C1)/C2=CC=C(C=C2)OCCN(C)C)/C3=CC=CC=C3",
+    "InChIKey": "NKANXQFJJICGDU-QPLCGJKRSA-N"
+  },
+  "104": {
+    "name": "toremifene",
+    "CID": 3005573,
+    "SMILES": "CN(C)CCOC1=CC=C(C=C1)/C(=C(/CCCl)\\C2=CC=CC=C2)/C3=CC=CC=C3",
+    "InChIKey": "XFCLJVABOIYOMF-QPLCGJKRSA-N"
+  },
+  "142": {
+    "name": "L-glutamic acid",
+    "CID": 33032,
+    "SMILES": "C(CC(=O)O)[C@@H](C(=O)O)N",
+    "InChIKey": "WHUUTDBJXJRKMK-VKHMYHEASA-N"
+  },
+  "149": {
+    "name": "L-methionine sulfone",
+    "CID": 445282,
+    "SMILES": "CS(=O)(=O)CC[C@@H](C(=O)O)N",
+    "InChIKey": "UCUNFLYVYCGDHP-BYPYZUCNSA-N"
+  },
+  "150": {
+    "name": "L-methionine sulfoxide",
+    "CID": 158980,
+    "SMILES": "CS(=O)CC[C@@H](C(=O)O)N",
+    "InChIKey": "QEFRNWWLZKMPFJ-YGVKFDHGSA-N"
+  },
+  "208": {
+    "name": "cyclophosphamide",
+    "CID": 2907,
+    "SMILES": "C1CNP(=O)(OC1)N(CCCl)CCCl",
+    "InChIKey": "CMSMOCZEIVJLDB-UHFFFAOYSA-N"
+  },
+  "210": {
+    "name": "N-methylacetamide",
+    "CID": 6582,
+    "SMILES": "CC(=O)NC",
+    "InChIKey": "OHLUUHNLEMFGTQ-UHFFFAOYSA-N"
+  },
+  "448": {
+    "name": "ethanol",
+    "CID": 702,
+    "SMILES": "CCO",
+    "InChIKey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N"
+  },
+  "475": {
+    "name": "sucrose",
+    "CID": 5988,
+    "SMILES": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O",
+    "InChIKey": "CZMRCDWAGMRECN-UGDNZRGBSA-N"
+  },
+  "477": {
+    "name": "tetranitromethane",
+    "CID": 10509,
+    "SMILES": "C([N+](=O)[O-])([N+](=O)[O-])([N+](=O)[O-])[N+](=O)[O-]",
+    "InChIKey": "NYTOUQBROMCLBJ-UHFFFAOYSA-N"
+  },
+  "141": {
+    "name": "ethylamine",
+    "CID": 6341,
+    "SMILES": "CCN",
+    "InChIKey": "QUSNBJAOOMFDIB-UHFFFAOYSA-N"
+  },
+  "112": {
+    "name": "1-ethynyl-1-cyclohexanol",
+    "CID": 6525,
+    "SMILES": "C#CC1(CCCCC1)O",
+    "InChIKey": "QYLFHLNFIHBCPR-UHFFFAOYSA-N"
+  },
+  "381": {
+    "name": "1-methylnaphthalene",
+    "CID": 7002,
+    "SMILES": "CC1=CC=CC2=CC=CC=C12",
+    "InChIKey": "QPUYECUOLPXSFR-UHFFFAOYSA-N"
+  },
+  "401": {
+    "name": "3,4-dimethoxytoluene",
+    "CID": 68126,
+    "SMILES": "CC1=CC(=C(C=C1)OC)OC",
+    "InChIKey": "GYPMBQZAVBFUIZ-UHFFFAOYSA-N"
+  },
+  "450": {
+    "name": "formic acid",
+    "CID": 284,
+    "SMILES": "C(=O)O",
+    "InChIKey": "BDAGIHXWWSANSR-UHFFFAOYSA-N"
+  },
+  "267": {
+    "name": "isoorotic acid",
+    "CID": 90301,
+    "SMILES": "C1=C(C(=O)NC(=O)N1)C(=O)O",
+    "InChIKey": "ZXYAAVBXHKCJJB-UHFFFAOYSA-N"
+  },
+  "18": {
+    "name": "cyclohexene",
+    "CID": 8079,
+    "SMILES": "C1CCC=CC1",
+    "InChIKey": "HGCIXCUEYOPUTN-UHFFFAOYSA-N"
+  }
+}

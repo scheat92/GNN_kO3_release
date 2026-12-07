@@ -1,0 +1,27 @@
+{
+  "imidacloprid": {
+    "CID": 86287518,
+    "SMILES": "C1CN(/C(=N/[N+](=O)[O-])/N1)CC2=CN=C(C=C2)Cl",
+    "InChIKey": "YWTYJOPNNQFBPC-UHFFFAOYSA-N"
+  },
+  "clothianidin": {
+    "CID": 86287519,
+    "SMILES": "CN/C(=N\\[N+](=O)[O-])/NCC1=CN=C(S1)Cl",
+    "InChIKey": "PGOOBECODWQEAB-UHFFFAOYSA-N"
+  },
+  "thiamethoxam": {
+    "CID": 5821911,
+    "SMILES": "CN\\1COCN(/C1=N/[N+](=O)[O-])CC2=CN=C(S2)Cl",
+    "InChIKey": "NWWZPOKUUAIXIW-DHZHZOJOSA-N"
+  },
+  "acetamiprid": {
+    "CID": 213021,
+    "SMILES": "CC(=NC#N)N(C)CC1=CN=C(C=C1)Cl",
+    "InChIKey": "WCXDHFDTOYPNIE-UHFFFAOYSA-N"
+  },
+  "thiacloprid": {
+    "CID": 115224,
+    "SMILES": "C1CSC(=NC#N)N1CC2=CN=C(C=C2)Cl",
+    "InChIKey": "HOKKPVIRMVDYPB-UHFFFAOYSA-N"
+  }
+}

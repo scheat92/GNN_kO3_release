@@ -1,0 +1,39 @@
+{
+  "release_zip_sha256": "efc90b67ac86634bf86ddd7cb9df991769e3aaeb31c87a9c30c63df35a601f22",
+  "database_sha256": "3ab947fbb974324e238bbae520ce57bdb049086ee6557d41006a47b5e7bf2f7e",
+  "results_sha256": {
+    "split_manifest.csv": "6476f99f79328608748d0a23608703a0222e908b3707c0dfdd09e10c1213a012",
+    "oof_predictions.csv": "91a50d3fef3cb4cf82b783b624f42243687f6d3fb37ba7d75dff6e6dfc0e1d68",
+    "ad_species_fold.csv": "a5f6ff34c0a5e1e20b48ba3294734cc76b8fb7787aed43d66eef2d8564e031a7",
+    "ad_train_reference.csv": "5c90652d3a5fe3df28fa900da901543d6b3b8df81e64b3ecc0003bfa8d216b75",
+    "frozen_external_conditions.csv": "fdfe5cb5289c991affefbb6eacf3263f18a318a6ceef329c21db7a450c5147b4",
+    "frozen_external_species.csv": "0ef046b522e86ae02e148e35c5582c5604bd1854ad18330d6485d5722792cb32"
+  },
+  "verified_csvs": [
+    "atom_candidates.csv",
+    "combined_site_neighbors.csv",
+    "discrimination.csv",
+    "equal_alert_budget.csv",
+    "external_25.csv",
+    "external_conditions.csv",
+    "external_conditions_folds.csv",
+    "external_species_summary.csv",
+    "flag_performance.csv",
+    "heldout_errors.csv",
+    "input_index.csv",
+    "paired_auc_differences.csv",
+    "site_index.csv",
+    "site_neighbors.csv",
+    "support_scores.csv",
+    "training_parent_reference.csv",
+    "training_thresholds.csv"
+  ],
+  "site_cache_reproduced": true,
+  "replay": "Full replay from the submission ZIP in a clean temporary directory.",
+  "frozen_model": "GINE_full, five frozen parent folds, two seeds",
+  "n_records": 413,
+  "n_parents": 335,
+  "n_external_conditions": 25,
+  "n_external_species": 18,
+  "n_external_parents": 11
+}

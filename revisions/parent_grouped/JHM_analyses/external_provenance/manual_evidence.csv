@@ -1,0 +1,34 @@
+﻿name,rate,grade,doi,locator,detail
+oxazole,7500,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 1",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methyloxazole,47000,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 2",Measured point; Table 1 distinguishes pH and method in footnotes.
+oxazole-4-carboxamide,2100,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 3",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methyloxazole-4-carboxamide,6900,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 4",Measured point; Table 1 distinguishes pH and method in footnotes.
+4-oxazolecarboxaldehyde,900,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 5",Measured point; Table 1 distinguishes pH and method in footnotes.
+thiazole,150,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 6",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methylthiazole,2000,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 7",Measured point; Table 1 distinguishes pH and method in footnotes.
+thiazole-4-carboxamide,12,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 8",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methylthiazole-4-carboxamide,150,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 9",Measured point; Table 1 distinguishes pH and method in footnotes.
+thiazole-4-carboxaldehyde,11,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 10",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methyloxazoline,0.5,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 11",Measured point; Table 1 distinguishes pH and method in footnotes.
+2-methylthiazoline,19000,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 12",Measured point; Table 1 distinguishes pH and method in footnotes.
+thioacetate,1500000,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 13",Measured point; Table 1 distinguishes pH and method in footnotes.
+S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,13,A,10.1021/acs.est.5c01323,"Rougé et al. Table 1, entry 14",Measured point; Table 1 distinguishes pH and method in footnotes.
+dimethyl sulfide,1400000.0,A,10.1016/j.watres.2025.124649,"Table 1, entry 1; pH 3.6–7",This-study measurement column.
+dipheynyl sulfide,850000.0,A,10.1016/j.watres.2025.124649,"Table 1, entry 2; pH 7; source name diphenyl sulfide",This-study measurement column.
+tetrahydrothiophene,1900000.0,A,10.1016/j.watres.2025.124649,"Table 1, entry 3; pH 7",This-study measurement column.
+irgarol,2300,A,10.1016/j.watres.2025.124649,"sulfides conjugated to electron-withdrawing moieties, entry 2; pH 7",This-study measurement column.
+Methomyl,69,A,10.1016/j.watres.2025.124649,"same table, entry 5; pH 7",This-study measurement column.
+1-benzofuran,720000.0,A,10.1016/j.watres.2025.125271,"Abstract, benzo-substituted series",Published point value for named compound.
+1-benzothiophene,180000.0,A,10.1016/j.watres.2025.125271,"Abstract, benzo-substituted series",Published point value for named compound.
+indole,1800000.0,A,10.1016/j.watres.2025.125271,"Abstract, benzo-substituted series",Published point value for named compound.
+Cinnamate,890000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S23, pH 7, 20 °C; author ledger pH 8 conflicts",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+3-buten-2-ol,99000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, pp.S26–S27, pH 2.3, 20 °C",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+"trans,trans-muconic acid",8300,A,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S28, pH 2.3, 20 °C",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+trans-2-pentanal,10000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S27, trans-2-pentenal, pH 2.3, 20 °C; DB name omits double bond; SMILES lacks E/Z",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+sorbic aldehyde,180000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S29, pH 2.3, 20 °C",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+"cis-1,4-dichloro-2-butene",19000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, pp.S24–S25, pH 2.3, 20 °C",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+"trans,trans-muconic acid (dianion)",170000,A,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S28, pH 7, 20 °C",Same magnitude as measured apparent rate. Assignment to an intrinsic species requires a separate speciation assessment.
+"cis-2-buten-1,4-diol",12000,X,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S24",Source reports 2.7–3.9 × 10^5 over 10–25 °C; 3.4 × 10^5 at 20 °C and pH 2.3. Frozen label 1.2 × 10^4 unsupported by this source.
+tetrazole,0.1,X,10.1016/j.watres.2025.125271,"Abstract, tetrazole",Study reports no measurable reaction. A positive point target requires verification of censoring or detection limit.
+"cis-2-buten-1,4-dial",7000,X,10.1021/acs.est.4c07119,Wang SI Table S4 pp.S23–S24 and SI Table S1,"Table S4 reports aqueous dialdehyde, pH 2.3, 7.1 × 10^3 at 20 °C. Hydrate/isomer-specific attribution of frozen label needs verification."
+"trans-2-buten-1,4-dial",3000,X,10.1021/acs.est.4c07119,Wang SI Table S1 and Table S4,No separate matching trans-species rate established by these tables. Hydration and stereochemical attribution unresolved.

@@ -1,0 +1,327 @@
+row_id,compound,smiles,parent_id,logk,outer_fold,record_id,inner_role
+1,17a-ethinylestradiol,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=C3C=CC(=C4)O,BFPYWIDHMRZLRN,5.26245108973043,1,release-1,validation
+2,17a-ethinylestradiol (anion),C#C[C@]1(O)CC[C@H]2[C@@H]3CCc4cc([O-])ccc4[C@H]3CC[C@@]21C,BFPYWIDHMRZLRN,9.562292864456476,1,release-2,validation
+3,"2,4,6-trimethylphenol (anion)",Cc1cc(C)c([O-])c(C)c1,BPRYUXCVCCNUFE,9.602059991327964,4,release-3,train
+6,2-methoxyphenol (anion),COc1ccccc1[O-],LHGVFZTZFXWLCP,9.079181246047623,2,release-6,train
+7,"3,4-Dihydroxycinnamic acid",C1=CC(=C(C=C1/C=C/C(=O)O)O)O,QAIPRVGONGVQAS,6.301029995663981,0,release-7,train
+8,"3,4-dimethoxybenzene",COC1=CC=CC=C1OC,ABDKAPXRBAPSQN,4.949390006644912,2,release-8,train
+11,4-(Methylsulfonyl)aniline,CS(=O)(=O)C1=CC=C(C=C1)N,XJEVFFNOMKXBLU,4.672097857935717,0,release-11,train
+14,acrylic acid (anion),C=CC(=O)[O-],NIXOWILDQLNWCW,5.204119982655925,1,release-14,validation
+15,acrylonitrile,C=CC#N,NLHHRLWOUZZQLW,2.826074802700826,2,release-15,validation
+17,cis-cis-muconic acid,C(=C\C(=O)O)\C=C/C(=O)O,TXXHDPDFNKHHGW,4.423245873936808,1,release-17,train
+18,clofibric acid,CC(C)(C(=O)O)OC1=CC=C(C=C1)Cl,TXCGAZHTZHNUAI,2.211047,1,release-18,train
+19,Dichloromaleic acid,C(=C(/C(=O)O)\Cl)(\C(=O)O)/Cl,PNNFEYPWPCDLOC,1.0,4,release-19,train
+21,ketoprofen,CC(C1=CC(=CC=C1)C(=O)C2=CC=CC=C2)C(=O)O,DKYWVDODHFEZIM,-1.1363448,2,release-21,train
+23,"N,N-dimethylacetamide",CC(=O)N(C)C,FXHOOIRPVKKKFG,0.0,0,release-23,train
+25,N-nitrosodimethylamine,CN(C)N=O,UMFJAHHVKNCGLG,-1.283996656365201,0,release-25,train
+27,tetrachloroethene,C(=C(Cl)Cl)(Cl)Cl,CYTYCFOTNPOANT,-1.301029995663981,1,release-27,validation
+28,"trans-1,2-dichloroethene",C(=C/Cl)\Cl,KFUSEUYYWQURPO,3.812913356642856,2,release-28,validation
+30,β-ionone,CC1=C(C(CCC1)(C)C)/C=C/C(=O)C,PSQYTAPXSHCGMF,5.204119982655925,1,release-30,train
+31,Cinnamic acid,C1=CC=C(C=C1)/C=C/C(=O)O,WBYWAXJHAXSJNI,4.78701563386386,4,release-31,train
+33,Fumaric acid,C(=C/C(=O)O)\C(=O)O,VZCYOOQTPOCHFL,3.809807502871404,0,release-33,train
+34,Fumaric acid (dianion),O=C([O-])/C=C/C(=O)[O-],VZCYOOQTPOCHFL,4.975618902983231,0,release-34,train
+35,imidazole (protonated),c1c[nH+]c[nH]1,RAXXELZNTBOGNW,2.280244411537269,4,release-35,train
+36,Maleic acid,C(=C\C(=O)O)\C(=O)O,VZCYOOQTPOCHFL,2.66110964736696,0,release-36,train
+37,maleic acid (dianion),O=C([O-])/C=C\C(=O)[O-],VZCYOOQTPOCHFL,3.784686954807523,0,release-37,train
+39,Molinate,CCSC(=O)N1CCCCCC1,DEDOPGXGGQYYMW,2.602059991327963,0,release-39,train
+41,Sorbic acid,C/C=C/C=C/C(=O)O,WSWCOQWTEOXDQX,5.574301327403047,1,release-41,train
+42,sorbic acid (anion),C/C=C/C=C/C(=O)[O-],WSWCOQWTEOXDQX,6.141650614351775,1,release-42,train
+44,β-cyclocitral,CC1=C(C(CCC1)(C)C)C=O,MOQGCGNUWBPGTQ,3.711786759866368,2,release-44,train
+45,diclofenac (anion),O=C([O-])Cc1ccccc1Nc1c(Cl)cccc1Cl,DCOPUUMXTXDBNB,5.888339275137491,4,release-45,train
+46,"(7,9H-)Adenine",C1=NC2=NC=NC(=C2N1)N,GFFGJBXGBJISGV,1.079181246047625,2,release-46,train
+47,"1,1-Dichloroethene",C=C(Cl)Cl,LGXVIGDEPROXKC,2.041392685158225,2,release-47,validation
+48,"1,1-Dichloropropene",CC=C(Cl)Cl,ZAIDIVBQUMFXEC,3.414973347970818,2,release-48,train
+49,"1,2,3-Trimethylbenzene",CC1=C(C(=CC=C1)C)C,FYGHSUNMUKGBRK,2.602059991327963,1,release-49,train
+50,"1,3,5-Trimethoxybenzene",COC1=CC(=CC(=C1)OC)OC,LKUDPHPHKOZXCD,5.973127853599698,4,release-50,validation
+51,"1,3,5-Trimethylbenzene",CC1=CC(=CC(=C1)C)C,AUHZEENZYGFFBQ,2.845098040014257,2,release-51,train
+53,"1,3-Dimethyluracil",CN1C=CC(=O)N(C1=O)C,JSDBKAHWADVXFU,5.447158031342219,4,release-53,train
+54,"1,3-H Uracil (anion)",O=c1cc[nH]c(=O)[n-]1,ISAKRJDGNUQOIC,5.963787827345556,4,release-54,train
+56,"1,3H-Thymine",CC1=CNC(=O)NC1=O,RWQNBRDOKXIBIV,4.623249290397901,4,release-56,train
+57,"1,3H-Thymine (anion)",Cc1c[n-]c(=O)[nH]c1=O,RWQNBRDOKXIBIV,6.477121254719663,4,release-57,train
+58,"1,3H-Uracil",C1=CNC(=O)NC1=O,ISAKRJDGNUQOIC,2.812913356642856,4,release-58,train
+59,"1,4-Benzoquinone",C1=CC(=O)C=CC1=O,AZQWKYJCGOJGHM,3.397940008672037,0,release-59,train
+60,"1,4-Diazabicyclo[2.2.2]octane",C1CN2CCN1CC2,IMNIMPAHZVJRPE,6.505149978319906,0,release-60,train
+61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",C1C[NH+]2CCN1CC2,IMNIMPAHZVJRPE,3.544068044350276,0,release-61,train
+62,"1,4-Dimethoxybenzene",COC1=CC=C(C=C1)OC,OHBQPCCCRFSCAX,5.113943352306837,0,release-62,train
+65,1H-2'-Deoxyadenosine (protonated),[NH3+]c1ncnc2c1ncn2[C@H]1C[C@H](O)[C@@H](CO)O1,OLXZPDWKRNYJJZ,0.6989700043360189,4,release-65,train
+66,1H-2'-Deoxyguanosine,C1[C@@H]([C@H](O[C@H]1N2C=NC3=C2N=C(NC3=O)N)CO)O,YKBGVTZYEHREMT,4.278753600952829,4,release-66,train
+67,1H-5'-Deoxyguanylic acid,C1[C@@H]([C@H](O[C@H]1N2C=NC3=C2N=C(NC3=O)N)COP(=O)(O)O)O,LTFMZDNNPPEQNG,4.698970004336019,2,release-67,train
+69,1H-7H-Guanosine (protonated),Nc1nc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)[nH2+]1,NYHBQMYGNKIUIF,2.477121254719663,0,release-69,train
+70,1H-9H-Adenine (protonated),Nc1ncnc2nc[nH2+]c12,GFFGJBXGBJISGV,0.6989700043360189,2,release-70,train
+72,1H-Adenosine (protonated),[NH3+]c1ncnc2c1ncn2[C@@H]1O[C@H](CO)[C@@H](O)[C@H]1O,OIRDTQYFTABQOQ,0.6989700043360189,0,release-72,train
+73,1H-Guanosine,C1=NC2=C(N1[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N=C(NC2=O)N,NYHBQMYGNKIUIF,4.204119982655925,0,release-73,train
+74,1-Methylpyrrolidine,CN1CCCC1,AVFZOVWCLRSYKC,6.301029995663981,1,release-74,train
+75,1-Penten-3-one,CCC(=O)C=C,JLIDVCMBCGBIEY,4.770852011642144,1,release-75,validation
+76,1-Phenoxy-2-propanol,CC(COC1=CC=CC=C1)O,IBLKWZIFZMJLFL,2.505149978319906,2,release-76,validation
+77,"2,3-Dichlorophenol",C1=CC(=C(C(=C1)Cl)Cl)O,UMPSXRYVXUPCOS,3.301029995663981,0,release-77,train
+78,"2,3-Dimethylphenol",CC1=C(C(=CC=C1)O)C,QWBBPBRQALCEIZ,4.392696953259666,1,release-78,train
+79,"2,4,6-Tribromoanisole",COC1=C(C=C(C=C1Br)Br)Br,YXTRCOAFNXQTKL,-1.698970004336019,4,release-79,train
+80,"2,4,6-Trichloroanisole",COC1=C(C=C(C=C1Cl)Cl)Cl,WCVOGSZTONGSQY,-1.301029995663981,4,release-80,train
+81,"2,4,6-Triiodophenol (anion)",[O-]c1c(I)cc(I)cc1I,VAPDZNUFNKUROY,6.832508912706237,1,release-81,validation
+82,"2,4-Diamino-5-methylpyrimidine",CC1=CN=C(N=C1N)N,RXYIYUOOCZCTQP,6.113943352306837,4,release-82,train
+83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",Cc1c[nH+]c(N)nc1N,RXYIYUOOCZCTQP,3.462397997898956,4,release-83,train
+84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",Cc1c[nH+]c(N)[nH+]c1N,RXYIYUOOCZCTQP,2.698970004336019,4,release-84,train
+85,"2,4-Dichlorophenoxyacetic acid",C1=CC(=C(C=C1Cl)Cl)OCC(=O)O,OVSKIKFHRZPJSS,0.724275869600789,0,release-85,train
+86,"2,4-Dimethylphenol",CC1=CC(=C(C=C1)O)C,KUFFULVDNCHOFZ,4.994756944587628,1,release-86,validation
+88,"2,6-di-tert-Butyl-4-methylphenol",CC1=CC(=C(C(=C1)C(C)(C)C)O)C(C)(C)C,NLZUEZXRPGMBCV,4.869231719730976,4,release-88,train
+90,2-Chlorophenol,C1=CC=C(C(=C1)O)Cl,ISPYQTSUDJAMAB,3.041392685158225,4,release-90,train
+91,2-Chlorophenol (anion),[O-]c1ccccc1Cl,ISPYQTSUDJAMAB,8.301029995663981,4,release-91,train
+92,2'-Deoxyadenosine,C1[C@@H]([C@H](O[C@H]1N2C=NC3=C(N=CN=C32)N)CO)O,OLXZPDWKRNYJJZ,1.146128035678238,4,release-92,train
+93,2'-Deoxycytidine,C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)CO)O,CKTSBUTUHBMZGZ,3.544068044350276,2,release-93,train
+95,2-Fluoroaniline,C1=CC=C(C(=C1)N)F,FTZQXOJYPFINKJ,6.862131379313038,2,release-95,train
+96,2-Hydroxyphenol,C1=CC=C(C(=C1)O)O,YCIMNLLNPGFGHC,5.491361693834273,0,release-96,train
+99,2-Methyl-4-chlorophenoxyacetic acid,CC1=C(C=CC(=C1)Cl)OCC(=O)O,WHKUVVPPKQRRBV,1.068185861746162,2,release-99,train
+100,2-Methyl-4-chlorophenoxypropionic acid,CC1=C(C=CC(=C1)Cl)OC(C)C(=O)O,WNTGYJSOUMFZEP,1.086359830674748,1,release-100,train
+101,2-Methylnaphthalene,CC1=CC2=CC=CC=C2C=C1,QIMMUPPBPVKWKM,3.0,2,release-101,validation
+102,3-(Dimethylaminomethyl)indole,CN(C)CC1=CNC2=CC=CC=C21,OCDGBSUVYYVKQZ,6.380211241711606,4,release-102,train
+103,"3,4,5-Trimethoxytoluene",CC1=CC(=C(C(=C1)OC)OC)OC,KCIZTNZGSBSSRM,5.447158031342219,4,release-103,train
+104,"3,4-Dihydroxycinnamic acid (anion)",O=C([O-])/C=C/c1ccc(O)c(O)c1,QAIPRVGONGVQAS,7.079181246047625,0,release-104,train
+106,"3,5-Dimethylisoxazole",CC1=CC(=NO1)C,FICAQKBMCKEFDI,1.732393759822969,4,release-106,train
+107,3-Chloroaniline,C1=CC(=CC(=C1)Cl)N,PNPCRKVUWYDDST,6.894316062684439,4,release-107,train
+109,3H-5-Chlorouracil (anion),O=c1[nH]cc(Cl)c(=O)[n-]1,ZFTBZKVVGZNMJR,6.113943352306837,2,release-109,train
+111,3H-6-Methyluracil (anion),Cc1cc(=O)[n-]c(=O)[nH]1,SHVCSCWHWMSGTE,5.778151250383644,1,release-111,train
+112,3H-Cytosine,C1=C(NC(=O)N=C1)N,OPTASPLRGRRNAP,3.146128035678238,2,release-112,train
+113,3H-Cytosine (anion),Nc1ccnc(=O)[n-]1,OPTASPLRGRRNAP,6.176091259055681,2,release-113,train
+114,3H-Cytosine (protonated),Nc1ccnc(=O)[nH2+]1,OPTASPLRGRRNAP,1.255272505103306,2,release-114,train
+115,3-Hydroxyphenol,C1=CC(=CC(=C1)O)O,GHMLBKRAJCXXBS,4.959041392321094,1,release-115,train
+116,3-Iodoaniline,C1=CC(=CC(=C1)I)N,FFCSRWGYGMRBGD,6.870403905279027,2,release-116,train
+117,3-Methylaniline,CC1=CC(=CC=C1)N,JJYPMNFTHPTTDI,7.27415784926368,4,release-117,train
+119,3-Nitroaniline,C1=CC(=CC(=C1)[N+](=O)[O-])N,XJCVRTZCHMZPBD,6.376576957056512,2,release-119,validation
+120,4-Chloroaniline,C1=CC(=CC=C1N)Cl,QSNSCYSYFYORTR,7.017033339298781,4,release-120,train
+121,4-Chlorophenol,C1=CC(=CC=C1O)Cl,WXNZTHHGJRFXKQ,2.778151250383643,4,release-121,train
+122,4-Chlorophenol (anion),[O-]c1ccc(Cl)cc1,WXNZTHHGJRFXKQ,8.778151250383644,4,release-122,train
+123,4-Dimethylaminoantipyrine,CC1=C(C(=O)N(N1C)C2=CC=CC=C2)N(C)C,RMMXTBMQSGEXHJ,5.230448921378274,0,release-123,train
+124,4-Fluoroaniline,C1=CC(=CC=C1N)F,KRZCOLNOCZKSDF,7.089905111439398,2,release-124,train
+125,4-Hydroxyphenol,C1=CC(=CC=C1O)O,QIGBRXMKCJKVMJ,6.255272505103306,4,release-125,train
+126,4-Iodoaniline,C1=CC(=CC=C1N)I,VLVCDUSVTXIWGW,6.965671971220107,0,release-126,validation
+127,4-Methoxy-1-naphthalenesulfonic acid,COc1ccc(S(=O)(=O)O)c2ccccc12,NPLRGULPDAYSHW,3.556302500767287,1,release-127,train
+128,4-Methoxycinnamic acid,COC1=CC=C(C=C1)/C=C/C(=O)O,AFDXODALSZRGIH,5.113943352306837,1,release-128,train
+129,4-Methoxycinnamic acid (anion),COc1ccc(/C=C/C(=O)[O-])cc1,AFDXODALSZRGIH,5.832508912706237,1,release-129,train
+130,4-Methylimidazole,CC1=CN=CN1,XLSZMDLNRCVEIJ,6.491361693834273,2,release-130,train
+131,4-Methylphenol,CC1=CC=C(C=C1)O,IWDCLRJOBJJRNH,4.477121254719663,2,release-131,train
+133,4-Nitrocinnamic acid (anion),O=C([O-])/C=C/c1ccc([N+](=O)[O-])cc1,XMMRNCHTDONGRJ,5.079181246047625,0,release-133,train
+134,4-Nitrophenol,C1=CC(=CC=C1[N+](=O)[O-])O,BTJIUGUIPKRLHP,1.698970004336019,2,release-134,train
+135,4-Nitrophenol (anion),O=[N+]([O-])c1ccc([O-])cc1,BTJIUGUIPKRLHP,7.204119982655925,2,release-135,train
+138,4-n-Octylphenol,CCCCCCCCC1=CC=C(C=C1)O,NTDQQZYCCIDJRK,4.633468455579586,4,release-138,validation
+141,5'-Adenylic acid,C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)COP(=O)(O)O)O)O)N,UDMBCSSLTHHNCD,2.301029995663981,0,release-141,train
+142,5-Chlorobenzotriazole,C1=CC2=NNN=C2C=C1Cl,PZBQVZFITSVHAW,1.113943352306837,0,release-142,train
+143,5-Chlorobenzotriazole (anion),Clc1ccc2n[n-]nc2c1,PZBQVZFITSVHAW,2.799340549453582,0,release-143,train
+144,5-Chlorouracil,C1=C(C(=O)NC(=O)N1)Cl,ZFTBZKVVGZNMJR,3.633468455579587,2,release-144,train
+145,5'-Deoxycytidylic acid,C1[C@@H]([C@H](O[C@H]1N2C=CC(=NC2=O)N)COP(=O)(O)O)O,NCMVOABPESMRCP,3.146128035678238,1,release-145,train
+146,5-Methylbenzotriazole,CC1=CC2=NNN=C2C=C1,LRUDIIUSNGCQKF,2.214843848047698,2,release-146,train
+147,5-Methylbenzotriazole (anion),Cc1ccc2n[n-]nc2c1,LRUDIIUSNGCQKF,4.0,2,release-147,train
+148,5'-Thymidylic acid,CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)COP(=O)(O)O)O,GYOZYWVXFNDGLU,4.204119982655925,4,release-148,train
+149,6-Methyluracil,CC1=CC(=O)NC(=O)N1,SHVCSCWHWMSGTE,2.146128035678238,1,release-149,train
+150,Acebutolol (protonated),CCCC(=O)Nc1ccc(OCC(O)C[NH2+]C(C)C)c(C(C)=O)c1,GOEMGAFJFRBGGG,1.778151250383644,4,release-150,train
+151,Acebutolol,CCCC(=O)NC1=CC(=C(C=C1)OCC(CNC(C)C)O)C(=O)C,GOEMGAFJFRBGGG,5.462397997898957,4,release-151,train
+153,Acrylamide,C=CC(=O)N,HRPVXLWXLXDGHG,5.0,1,release-153,train
+154,Acrylic acid,C=CC(=O)O,NIXOWILDQLNWCW,4.447158031342219,1,release-154,validation
+156,Adenine (anion),Nc1ncnc2nc[n-]c12,GFFGJBXGBJISGV,5.113943352306837,2,release-156,train
+157,Adenosine,C1=NC(=C2C(=N1)N(C=N2)[C@H]3[C@@H]([C@@H]([C@H](O3)CO)O)O)N,OIRDTQYFTABQOQ,1.204119982655925,0,release-157,train
+158,Alachlor,CCC1=C(C(=CC=C1)CC)N(COC)C(=O)CCl,XCSGPAVHZFQHGE,0.5314789170422551,2,release-158,train
+160,Amidotrizoic acid,CC(=O)NC1=C(C(=C(C(=C1I)C(=O)O)I)NC(=O)C)I,YVPYQUNUQOZFHG,-1.301029995663981,1,release-160,train
+162,Anatoxin-a,CC(=O)C1=CCC[C@@H]2CC[C@H]1N2,SGNXVBOIDPPRJJ,5.939519252618618,1,release-162,validation
+163,Aniline,C1=CC=C(C=C1)N,PAYRUJLWNCNPSJ,7.146128035678238,0,release-163,train
+164,Anisole,COC1=CC=CC=C1,RDOXTESZEPMUJZ,2.462397997898956,4,release-164,train
+166,Asparagine,C([C@@H](C(=O)[O-])N)C(=O)N,DCXYFEDJOCDNAF,4.623249290397901,1,release-166,train
+168,Atenolol (protonated),CC(C)[NH2+]CC(O)COc1ccc(CC(N)=O)cc1,METKIMKYRPQLGS,2.041392685158225,1,release-168,train
+169,Atenolol,CC(C)NCC(COC1=CC=C(C=C1)CC(=O)N)O,METKIMKYRPQLGS,5.799340549453582,1,release-169,train
+170,Azithromycin,CC[C@@H]1[C@@]([C@@H]([C@H](N(C[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)C)O)(C)O,MQTOSJVFKKJCRP,6.778151250383644,2,release-170,train
+172,Benzene,C1=CC=CC=C1,UHOVQNZJYSORNB,0.3010299956639812,0,release-172,train
+174,Benzoate (anion),O=C([O-])c1ccccc1,WPYMKLBDIGXBTP,0.0791812460476248,4,release-174,train
+175,Benzotriazole,C1=CC2=NNN=C2C=C1,QRUDEWIWKLJBPS,1.544068044350276,0,release-175,train
+176,Benzylamine,C1=CC=C(C=C1)CN,WGQKYBSKWIADBV,4.799340549453582,4,release-176,train
+177,Bezafibrate,CC(C)(C(=O)O)OC1=CC=C(C=C1)CCNC(=O)C2=CC=C(C=C2)Cl,IIBYAHWJQTYFKB,2.770852011642144,1,release-177,validation
+178,bis(2-Hydroxyethyl)disulfide,C(CSSCCO)O,KYNFOMQIXZUKRK,5.230448921378274,1,release-178,validation
+179,Bisphenol-A,CC(C)(C1=CC=C(C=C1)O)C2=CC=C(C=C2)O,IISBACLAFKSPIT,4.225309281725863,0,release-179,train
+180,Bisphenol-A (monoanion),CC(C)(c1ccc([O-])cc1)c1ccc(O)cc1,IISBACLAFKSPIT,9.02530586526477,0,release-180,train
+181,But-1-en-2-ol,CCC(=C)O,IKZZIQXKLWDPCD,4.897627091290442,0,release-181,train
+182,Carbamazepine,C1=CC=C2C(=C1)C=CC3=CC=CC=C3N2C(=O)N,FFGPTBGBLSHEPO,5.477121254719663,1,release-182,train
+183,Carbofuran,CC1(CC2=C(O1)C(=CC=C2)OC(=O)NC)C,DUEPRVBVGDRKAG,2.792391689498254,1,release-183,train
+184,Cephalexin (anion),CC1=C(N2[C@@H]([C@@H](C2=O)NC(=O)[C@@H](C3=CC=CC=C3)N)SC1)C(=O)[O-],ZAIPMKNFIOOWCQ,4.968482948553935,0,release-184,validation
+185,Chlorobenzene,C1=CC=C(C=C1)Cl,MVPPADPHJFYWMZ,-0.1249387366082999,0,release-185,train
+186,Chlorotoluron,CC1=C(C=C(C=C1)NC(=O)N(C)C)Cl,JXCGFZXSOMJFOA,1.698970004336019,4,release-186,train
+187,Ciprofloxacin (anion),O=C([O-])c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,MYSWGUAQZAJSOK,5.954242509439325,1,release-187,train
+188,"cis-1,2-Dibromoethene",C(=C\Br)\Br,UWTUEMKLYAGTNQ,3.176091259055681,1,release-188,validation
+189,"cis-1,2-Dichloroethene",C(=C\Cl)\Cl,KFUSEUYYWQURPO,2.732393759822969,2,release-189,validation
+190,cis-3-Hexen-1-ol,CC/C=C\CCO,UFLHIIWVXFIJGU,5.732393759822968,0,release-190,train
+191,Cyclohexanemethylamine,C1CCC(CC1)CN,AVKNGPAMCBSNSO,4.851258348719075,4,release-191,train
+192,Cyclohexylamine,C1CCC(CC1)N,PAFZNILMFXTMIY,4.690196080028514,1,release-192,train
+195,Cytidine,C1=CN(C(=O)N=C1N)[C@H]2[C@@H]([C@@H]([C@H](O2)CO)O)O,UHDGCWIWMRVCDJ,3.544068044350276,1,release-195,train
+196,Cytidine (protonated),Nc1ccn([C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)[nH+]1,UHDGCWIWMRVCDJ,1.602059991327962,1,release-196,train
+197,Diazepam,CN1C(=O)CN=C(C2=C1C=CC(=C2)Cl)C3=CC=CC=C3,AAOVKJBEBIDNHE,-0.1249387366082999,4,release-197,train
+199,Diethyl vinylphosphonate,CCOP(=O)(C=C)OCC,DREPONDJUKIQLX,3.518513939877888,2,release-199,train
+200,Diethylamine,CCNCC,HPNMFZURTQLUMO,5.959041392321094,0,release-200,train
+202,Dimethyl sulfoxide,CS(=O)C,IAZDPXIOMUYVGZ,0.9030899869919436,2,release-202,validation
+203,Dimethylamine,CNC,ROSDSFDQCJNGOL,7.278753600952829,1,release-203,train
+204,Dimethylaniline,CN(C)C1=CC=CC=C1,JLTDJTHDQAWBAV,7.301029995663981,0,release-204,train
+205,Dimethylchloramine,CN(C)Cl,MAGVJLLHDZWQFM,3.278753600952829,2,release-205,validation
+206,Dimethylethanolamine,CN(C)CCO,UEEJHVSXFDXPFK,7.041392685158225,1,release-206,train
+207,Diuron,CN(C)C(=O)NC1=CC(=C(C=C1)Cl)Cl,XMTQQYYKAHVGBJ,1.167317334748176,0,release-207,train
+208,Enrofloxacin,CCN1CCN(c2c(F)cc3c(c2)n(C2CC2)cc(C(=O)[O-])c3=O)CC1,SPFYMRJSYKOXGV,5.892094602690481,2,release-208,train
+209,Estriol,C[C@]12CC[C@H]3[C@H]([C@@H]1C[C@H]([C@@H]2O)O)CCC4=C3C=CC(=C4)O,PROQIPRRNZUXQM,5.004321373782642,0,release-209,train
+210,Estriol (anion),C[C@]12CC[C@@H]3c4ccc(O)cc4CC[C@H]3[C@@H]1C[C@@H]([O-])[C@@H]2O,PROQIPRRNZUXQM,9.589949601325708,0,release-210,train
+211,Estrone,C[C@]12CC[C@H]3[C@H]([C@@H]1CCC2=O)CCC4=C3C=CC(=C4)O,DNXHEGUUPJUMQT,5.184691430817598,2,release-211,train
+212,Estrone (anion),C[C@]12CC[C@@H]3c4ccc([O-])cc4CC[C@H]3[C@@H]1CCC2=O,DNXHEGUUPJUMQT,9.627365856592732,2,release-212,train
+213,Ethene,C=C,VGGSQFUCUMXWEO,5.255272505103306,2,release-213,train
+214,Ethyl N-piperazine carboxylate,CCOC(=O)N1CCNCC1,LNOQURRKNJKKBU,6.041392685158225,1,release-214,validation
+219,Galaxolide,CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C,ONKNPOPIGWHAQC,2.146128035678238,0,release-219,validation
+223,Glycine,C(C(=O)[O-])N,DHMQDGOQFOQNFH,5.318063334962762,1,release-223,train
+224,Guanosine (anion),Nc1nc2c(ncn2[C@@H]2O[C@H](CO)[C@@H](O)[C@H]2O)c(=O)[n-]1,NYHBQMYGNKIUIF,6.602059991327963,0,release-224,train
+226,Hexachlorocyclopentadiene,C1(=C(C(C(=C1Cl)Cl)(Cl)Cl)Cl)Cl,VUNCWTMEJYMOOR,1.954242509439325,0,release-226,train
+228,Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,HEFNNWSXXWATRW,0.9822712330395684,0,release-228,train
+231,Isoleucine,CC[C@H](C)[C@@H](C(=O)[O-])N,AGPKZVBTJJNPAG,4.748188027006201,4,release-231,train
+233,Isoproturon,CC(C)C1=CC=C(C=C1)NC(=O)N(C)C,PUIYMUZLKQOUOZ,2.14921911265538,4,release-233,train
+234,Leucine,CC(C)C[C@@H](C(=O)[O-])N,ROHFNLRQFUQHCH,4.724275869600789,4,release-234,train
+235,Levonorgestrel,CC[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC(=O)CC[C@H]34,WWYNJERNGUHSAO,3.155336037465062,2,release-235,train
+237,Linuron,CN(C(=O)NC1=CC(=C(C=C1)Cl)Cl)OC,XKJMBINCVNINCA,0.4771212547196624,0,release-237,train
+240,Methacrylic acid,CC(=C)C(=O)O,CERQOIWHTDAKMF,5.176091259055681,4,release-240,validation
+241,Methacrylic acid (anion),C=C(C)C(=O)[O-],CERQOIWHTDAKMF,6.568201724066995,4,release-241,validation
+242,Methanesulfinate,CS(=O)[O-],XNEFVTBPCXGIRX,6.301029995663981,1,release-242,train
+243,Methoxychlor,COC1=CC=C(C=C1)C(C2=CC=C(C=C2)OC)C(Cl)(Cl)Cl,IAKOZHOLGAGEJT,2.431363764158987,0,release-243,validation
+245,Methylchloramine,CNCl,QXJIABOUHLYVHP,2.90848501887865,2,release-245,train
+247,Metoprolol,CC(C)NCC(COC1=CC=C(C=C1)CCOC)O,IUBSYMUCCVWXPE,7.934498451243567,0,release-247,validation
+248,Metoprolol (protonated),COCCc1ccc(OCC(O)C[NH2+]C(C)C)cc1,IUBSYMUCCVWXPE,2.518513939877888,0,release-248,validation
+249,Microcystin-LR,C[C@H]1[C@@H](NC(=O)[C@@H](NC(=O)[C@H]([C@@H](NC(=O)[C@@H](NC(=O)[C@H](NC(=O)C(=C)N(C(=O)CC[C@@H](NC1=O)C(=O)O)C)C)CC(C)C)C(=O)O)C)CCCN=C(N)N)/C=C/C(=C/[C@H](C)[C@H](CC2=CC=CC=C2)OC)/C,ZYZCGGRZINLQBL,5.612783856719735,1,release-249,train
+252,Morpholine,C1COCCN1,YNAVUWVOSKDBBP,5.255272505103306,1,release-252,validation
+253,m-Xylene,CC1=CC(=CC=C1)C,IVSZLXZYQVIEFR,1.973127853599699,0,release-253,train
+254,N-(4)-Acetylsulfamethoxazole,CC1=CC(=NO1)NS(=O)(=O)C2=CC=C(C=C2)NC(=O)C,GXPIUNZCALHVBA,1.301029995663981,2,release-254,train
+255,N-(4)-Acetylsulfamethoxazole (anion),CC(=O)Nc1ccc(S(=O)(=O)[N-]c2cc(C)on2)cc1,GXPIUNZCALHVBA,2.414973347970818,2,release-255,train
+256,"N,N-Dimethylcyclohexylamine",CN(C)C1CCCCC1,SVYKKECYCPFKGB,6.568201724066995,1,release-256,train
+257,Naphthalene,C1=CC=C2C=CC=CC2=C1,UFWIBTONFRDIAS,3.477121254719663,2,release-257,train
+258,Naproxen (anion),COc1ccc2cc([C@H](C)C(=O)[O-])ccc2c1,CMWTZPSULFXXJA,5.301029995663981,0,release-258,train
+261,Nitrobenzene,C1=CC=C(C=C1)[N+](=O)[O-],LQNUZADURLCDLV,-1.045757490560675,4,release-261,train
+262,Norethindrone,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@]2(C#C)O)CCC4=CC(=O)CC[C@H]34,VIKNJXKGJWUCNN,3.346352974450639,2,release-262,validation
+263,N-α-Acetyllysine,CC(=O)N[C@@H](CCCCN)C(=O)[O-],VEYYWZRYIYDQJM,5.012837224705172,0,release-263,validation
+264,N-ϵ-Acetyllysine,CC(=O)NCCCC[C@@H](C(=O)[O-])N,DTERQYGMUDWYAZ,4.380211241711606,1,release-264,validation
+265,Orotic acid,C1=C(NC(=O)NC1=O)C(=O)O,PXQPEWDEAKTCGB,3.770852011642144,1,release-265,train
+267,o-Xylene,CC1=CC=CC=C1C,CTQNGGLPUBDAKN,1.954242509439325,4,release-267,train
+269,Pentabromophenol (anion),[O-]c1c(Br)c(Br)c(Br)c(Br)c1Br,SVHOVVJFOWGYJO,6.230448921378274,0,release-269,train
+270,Pentachlorophenol (anion),[O-]c1c(Cl)c(Cl)c(Cl)c(Cl)c1Cl,IZUPBVBPLAPZRR,6.079181246047625,4,release-270,validation
+271,Phenol,C1=CC=C(C=C1)O,ISWSIDIOOBJBQZ,3.113943352306837,1,release-271,validation
+272,Phenol (anion),[O-]c1ccccc1,ISWSIDIOOBJBQZ,9.146128035678238,1,release-272,validation
+275,Proline,C1C[C@@H](C(=O)[O-])NC1,ONIBWKKTOPOVIA,6.633468455579586,4,release-275,train
+276,Propachlor,CC(C)N(C1=CC=CC=C1)C(=O)CCl,MFOUDYKPLGXPGO,-0.0268721464003013,2,release-276,train
+277,Propene,CC=C,QQONPFPTGQHPMA,5.903089986991944,0,release-277,train
+279,Pyridine (protonated),c1cc[nH+]cc1,JUJWROOIHBZHMG,-2.0,0,release-279,train
+280,Quinoline,C1=CC=C2C(=C1)C=CC=N2,SMWDFEZZVXVKRB,1.707570176097936,1,release-280,validation
+281,Roxithromycin,CC[C@@H]1[C@@]([C@@H]([C@H](/C(=N/OCOCCOC)/[C@@H](C[C@@]([C@@H]([C@H]([C@@H]([C@H](C(=O)O1)C)O[C@H]2C[C@@]([C@H]([C@@H](O2)C)O)(C)OC)C)O[C@H]3[C@@H]([C@H](C[C@H](O3)C)N(C)C)O)(C)O)C)C)O)(C)O,RXZBMPWDPOLZGW,7.0,0,release-281,train
+282,Salicylic acid (anion),O=C([O-])c1ccccc1O,YGSDEFSMJLZEOE,4.477121254719663,2,release-282,train
+284,Serine,C([C@@H](C(=O)[O-])N)O,MTCFGRXMJLQNBG,5.110589710299249,4,release-284,validation
+285,"S-ethyl-N,N-dipropylthiocarbamate",CCCN(CCC)C(=O)SCC,GUVLYNGULCJVDO,2.698970004336019,2,release-285,train
+286,Simazine,CCNC1=NC(=NC(=N1)Cl)NCC,ODCWYMIRDDJXKW,0.6812412373755872,4,release-286,train
+287,Spectinomycin,C[C@@H]1CC(=O)[C@]2([C@@H](O1)O[C@@H]3[C@H]([C@@H]([C@@H]([C@@H]([C@H]3O2)NC)O)NC)O)O,UNFWWIHTNXNPBV,6.103803720955957,2,release-287,train
+288,Spectinomycin (protonated),CN[C@H]1[C@@H](O)[C@@H]([NH2+]C)[C@H](O)[C@H]2O[C@@H]3O[C@H](C)CC(=O)[C@]3(O)O[C@H]12,UNFWWIHTNXNPBV,5.518513939877887,2,release-288,train
+291,tert-Butylamine,CC(C)(C)N,YBRBMKDOPFTVDT,4.653212513775344,0,release-291,train
+292,Threonine,C[C@H]([C@@H](C(=O)[O-])N)O,AYFVYJQAPQTCCC,4.653212513775344,1,release-292,train
+293,Thymidine,CC1=CN(C(=O)NC1=O)[C@H]2C[C@@H]([C@H](O2)CO)O,IQFYYKKMVGJFEH,4.477121254719663,2,release-293,validation
+294,Thymidine (anion),Cc1cn([C@H]2C[C@H](O)[C@@H](CO)O2)c(=O)[n-]c1=O,IQFYYKKMVGJFEH,6.079181246047625,2,release-294,validation
+295,Toluene,CC1=CC=CC=C1,YXFVVABEGXRONW,1.146128035678238,2,release-295,train
+297,Tramadol,CN(C)C[C@H]1CCCC[C@@]1(C2=CC(=CC=C2)OC)O,TVYLLZQTGLZFBW,6.0,0,release-297,train
+299,"trans-cis-2,6-Nonadienal",CCC=CCCC=CC=O,HZYHMHHBBBSGHB,5.939519252618618,2,release-299,train
+301,Triclosan,C1=CC(=C(C=C1Cl)O)OC2=C(C=C(C=C2)Cl)Cl,XEFQLINVKFYRCS,3.113943352306837,4,release-301,train
+302,Triclosan (anion),[O-]c1cc(Cl)ccc1Oc1ccc(Cl)cc1Cl,XEFQLINVKFYRCS,8.707570176097937,4,release-302,train
+303,Triethylamine,CCN(CC)CC,ZMANZCXQSJIPKH,6.612783856719735,2,release-303,train
+307,Trimethylamine,CN(C)C,GETQZCLCWQTVFV,5.707570176097937,1,release-307,train
+309,Tylosin (protonated),CC[C@H]1OC(=O)C[C@@H](O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)[C@@H](O[C@H]3C[C@@](C)(O)[C@@H](O)[C@H](C)O3)[C@H]([NH+](C)C)[C@H]2O)[C@@H](CC=O)C[C@@H](C)C(=O)/C=C/C(C)=C/[C@@H]1CO[C@@H]1O[C@H](C)[C@@H](O)[C@@H](OC)[C@H]1OC,WBPYTXDJUQJLPQ,4.886490725172482,1,release-309,validation
+310,Tylosine,CC[C@@H]1[C@H](/C=C(/C=C/C(=O)[C@@H](C[C@@H]([C@@H]([C@H]([C@@H](CC(=O)O1)O)C)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)C)O[C@H]3C[C@@]([C@H]([C@@H](O3)C)O)(C)O)N(C)C)O)CC=O)C)\C)CO[C@H]4[C@@H]([C@@H]([C@@H]([C@H](O4)C)O)OC)OC,WBPYTXDJUQJLPQ,6.431363764158987,1,release-310,validation
+311,Valine,CC(C)[C@@H](C(=O)[O-])N,KZSNJWFQEVHDMF,4.832508912706237,4,release-311,train
+312,Vinyl acetate,CC(=O)OC=C,XTXRWKRVRITETP,5.204119982655925,0,release-312,train
+313,Vinyl bromide,C=CBr,INLLPKCGLOXCIV,4.0,0,release-313,validation
+314,Vinyl chloride,C=CCl,BZHJMEDXRYGGRV,4.146128035678238,2,release-314,train
+315,Vinyl phosphonic acid,C=CP(=O)(O)O,ZTWTYVWXUKTLCP,4.0,2,release-315,validation
+316,Vinyl phosphonic acid (monoanion),C=CP(=O)([O-])O,ZTWTYVWXUKTLCP,4.431363764158987,2,release-316,validation
+317,Vinyl phosphonic acid (dianion),C=CP(=O)([O-])[O-],ZTWTYVWXUKTLCP,5.0,2,release-317,validation
+318,Vinylsulfonate ion (anion),C=CS(=O)(=O)[O-],NLVXSWCKKBEXTG,3.919078092376074,1,release-318,train
+320,Creatinine,CN1CC(=O)N=C1N,DDRJAANPRJIHGJ,0.3010299956639812,4,release-320,train
+321,Ciprofloxacin (protonated),O=C(O)c1cn(C2CC2)c2cc(N3CC[NH2+]CC3)c(F)cc2c1=O,MYSWGUAQZAJSOK,2.602059991327963,1,release-321,train
+323,N-nitrosodiethylamine,CCN(N=O)CC,WBNQDOYYEUMPFS,1.431363764158987,4,release-323,train
+324,N-nitrosodi-n-propylamine,CCCN(N=O)CCC,YLKFDHTUAUWZPQ,-1.397940008672037,2,release-324,train
+325,N-nitrosopyrrolidine,O=NN1CCCC1,WNYADZVDBIBLJJ,-0.3979400086720376,1,release-325,train
+326,Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,RYYVLZVUVIJVGH,2.812913356642856,2,release-326,train
+327,Lovastatin,CCC(C)C(=O)O[C@H]1CC[C@H]2[C@@H]3CC=C4[C@@H](CC[C@@]4(C)[C@H]3CC[C@@]12C)C(=O)OCC,IDGAYATWJVZTRV,5.977723605288848,4,release-327,train
+328,Simvastatin,CCC(C)(C)C(=O)O[C@H]1CC[C@H]2[C@@H]3CC=C4[C@@H](CC[C@@]4(C)[C@H]3CC[C@@]12C)C(=O)OCC,OAAYTJPJHBKBSJ,5.785329835010767,4,release-328,train
+329,sulfamethazine,CC1=CC(=NC(=N1)NS(=O)(=O)C2=CC=C(C=C2)N)C,ASWVTGNCAZCNNR,6.255272505103306,1,release-329,train
+330,metformin,CN(C)C(=N)NC(=N)N,XZWYZXLIPXDOLR,0.0791812460476248,0,release-330,validation
+331,"N,N'-Diethyltoluamide",CCN(CC)C(=O)c1cccc(C)c1,MMOXZBCLCQITDF,-0.9208187539523752,2,release-331,train
+332,atrazine,CCNC1=NC(=NC(=N1)Cl)NC(C)C,MXWJVTOOROXGIU,0.7993405494535817,0,release-332,train
+334,unsymmetrical dimethylhydrazine (protonated),C[NH+](C)N,RHUYHJGZWVXEHW,3.707570176097936,4,release-334,validation
+335,unsymmetrical dimethylhydrazine,CN(C)N,RHUYHJGZWVXEHW,6.32221929473392,4,release-335,validation
+336,daminozide,CN(C)NC(=O)CCC(=O)O,NOQGZXFMHARMLW,5.690196080028514,4,release-336,train
+337,3-chloromethylparaben (anion),COC(=O)c1ccc([O-])c(Cl)c1,ZSBIMTDWIGWJPW,8.079181246047625,1,release-337,train
+340,3-chloro-5-bromomethylparaben,COC(=O)c1cc(Cl)c(O)c(Br)c1,VWBVKTLKVPLPTE,7.929418925714293,2,release-340,validation
+341,"3,5-dibromomethylparaben",COC(=O)C1=CC(=C(C(=C1)Br)O)Br,NVGJGYZKXBLIKY,7.924279286061882,2,release-341,validation
+343,primidone,CCC1(c2ccccc2)C(=O)NCNC1=O,DQMZLTXERSFNPB,0.0,0,release-343,train
+345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,CC(C)(C)S[S@](=O)C(C)(C)C,ZFKIFCIQBZYNIQ,0.7160033436347992,2,release-345,train
+346,"1,2,3-triazole",C1=NNN=C1,QWENRTYMTSOGBR,-0.4436974992327127,1,release-346,train
+347,"1,2,3-triazole (monoanion)",c1cn[n-]n1,QWENRTYMTSOGBR,3.531478917042255,1,release-347,train
+348,"1,2-isothiazole",C1=CSN=C1,ZLTPDFXIESTBQG,-0.3010299956639812,1,release-348,train
+350,"1,3-benzothiazole",C1=CC=C2C(=C1)N=CS2,IOJUPLGTWVMSFF,0.3617278360175928,4,release-350,train
+351,"1,3-benzoxazole",C1=CC=C2C(=C1)N=CO2,BCMCBBGGLRIHSE,1.954242509439325,1,release-351,train
+352,1-benzofuran,C1=CC=C2C(=C1)C=CO2,IANQTJSKSUMEQM,5.857332496431268,0,release-352,train
+353,1-benzothiophene,C1=CC=C2C(=C1)C=CS2,FCEHBMOGCRZNNI,5.255272505103306,1,release-353,train
+354,2-methyloxazole,CC1=NC=CO1,ZCHCHJQEWYIJDQ,4.672097857935717,1,release-354,train
+355,2-methyloxazole-4-carboxamide,CC1=NC(=CO1)C(=O)N,OBFUZQPNGSXDLY,3.838849090737255,0,release-355,train
+356,2-methyloxazoline,CC1=NCCO1,GUXJXWKCUUWCLX,-0.3010299956639812,4,release-356,train
+359,2-methylthiazoline,CC1=NCCS1,JUIQOABNSLTJSW,4.278753600952829,2,release-359,train
+360,"3,3'-dithiodipropionic acid (dianion)",O=C([O-])CCSSCCC(=O)[O-],YCLSOMLVSHPPFV,5.462397997898957,4,release-360,train
+361,4-oxazolecarboxaldehyde,C1=C(N=CO1)C=O,JBWIIXBEPINWPB,2.954242509439325,1,release-361,train
+364,aldicarb,CC(C)(/C=N/OC(=O)NC)SC,QGLZXHRNAYXIBU,5.816734227789794,2,release-364,validation
+365,benzimidazole,C1=CC=C2C(=C1)NC=N2,HYZJCKYKOHLVJF,0.380211241711606,2,release-365,train
+366,benzotriazole (monoanion),c1ccc2n[n-]nc2c1,QRUDEWIWKLJBPS,3.322219294733919,0,release-366,train
+367,dimethyl sulfide,CSC,QMMFVYPAHWMCMS,6.146128035678238,4,release-367,train
+368,dipheynyl sulfide,C1=CC=C(C=C1)SC2=CC=CC=C2,LTYMSROWYAPPGB,5.929418925714293,1,release-368,train
+370,furfuryl-methyl-sulfide,CSCC1=CC=CO1,SKSFHXVDHVKIBN,6.414973347970818,4,release-370,train
+371,imidazole,C1=CN=CN1,RAXXELZNTBOGNW,5.446178724451887,4,release-371,train
+372,indole,C1=CC=C2C(=C1)C=CN2,SIKJAQJRHWYJAI,6.255272505103306,4,release-372,train
+373,irgarol,CC(C)(C)NC1=NC(=NC(=N1)NC2CC2)SC,HDHLIWCXDDZUFH,3.361727836017593,1,release-373,train
+376,oxazole,C1=COC=N1,ZCQWOFVYLHDMMC,3.8750612633917,1,release-376,train
+378,pyrazole,C1=CNN=C1,WTKZEGDFNFYCGP,1.7481880270062,2,release-378,train
+379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,CC(=O)NCCSS(=O)CCNC(C)=O,MDRSCZVLVWVUTC,1.113943352306837,4,release-379,train
+383,thiazole,C1=CSC=N1,FZWLAAWBMGSTSO,2.176091259055681,1,release-383,validation
+384,thiazole-4-carboxaldehyde,C1=C(N=CS1)C=O,WRFKSVINLIQRKF,1.041392685158225,0,release-384,train
+386,thioacetate,CC(=O)[S-],DUYAAUVXQSMXQP,6.176091259055681,0,release-386,train
+387,thiophene,C1=CSC=C1,YTPLMLYBLZKORZ,4.531478917042255,0,release-387,train
+390,2-cyclopenten-1-one,C1CC(=O)C=C1,BZKFMUIJRXWWQK,3.6232492903979,0,release-390,train
+391,2-ethylnylbenzaldehyde,C#CC1=CC=CC=C1C=O,ZEDSAJWVTKUHHK,2.204119982655925,2,release-391,validation
+393,3-buten-2-ol,CC(C=C)O,MKUWVMRNQOOSAT,4.99563519459755,2,release-393,train
+394,3-butyn-1-ol,C#CCCO,OTJZCIYGRUNXTP,2.690196080028514,1,release-394,validation
+395,3-butynoic acid,C#CCC(=O)O,KKAHGSQLSTUDAV,2.255272505103306,4,release-395,train
+396,3-butynoic acid (monoanion),C#CCC(=O)[O-],KKAHGSQLSTUDAV,2.792391689498254,4,release-396,train
+397,"4-cyclopentene-1,3-dione",C1C(=O)C=CC1=O,MCFZBCCYOPSZLG,2.361727836017593,0,release-397,train
+398,Cinnamate,C1=CC=C(C=C1)/C=C/C(=O)[O-],WBYWAXJHAXSJNI,5.949390006644912,4,release-398,train
+399,"cis-1,4-dichloro-2-butene",C(/C=C\CCl)Cl,FQDIANVAWVHZIR,4.278753600952829,2,release-399,train
+402,fumaric acid (monoanion),O=C([O-])/C=C/C(=O)O,VZCYOOQTPOCHFL,4.32221929473392,0,release-402,train
+403,maleic acid (monoanion),O=C([O-])/C=C\C(=O)O,VZCYOOQTPOCHFL,3.380211241711606,0,release-403,train
+404,sorbic alcohol,C/C=C/C=C/CO,MEIRRNXMZYDVDW,5.892094602690481,0,release-404,train
+405,sorbic aldehyde,C/C=C/C=C/C=O,BATOPAZDIZEVQF,5.255272505103306,1,release-405,train
+406,"trans,trans-muconic acid",C(=C/C(=O)O)\C=C\C(=O)O,TXXHDPDFNKHHGW,3.919078092376074,1,release-406,train
+407,"trans,trans-muconic acid (monoanion)",O=C([O-])/C=C/C=C/C(=O)O,TXXHDPDFNKHHGW,4.079181246047625,1,release-407,train
+408,"trans,trans-muconic acid (dianion)",O=C([O-])/C=C/C=C/C(=O)[O-],TXXHDPDFNKHHGW,5.230448921378274,1,release-408,train
+411,trans-2-pentanal,CCC=CC=O,DTCCTIQRPGSLPT,4.0,0,release-411,train
+414,"2,4-dichlorophenol",Oc1ccc(Cl)cc1Cl,HFZWRUODUSTPEG,3.195622943586937,2,release-414,train
+415,"2,4-dichlorophenol (anion)",[O-]c1ccc(Cl)cc1Cl,HFZWRUODUSTPEG,8.785329835010767,2,release-415,train
+416,"2,4,6-trichlorophenol",Oc1c(Cl)cc(Cl)cc1Cl,LINPIYWFGCPVIE,3.774735882551753,2,release-416,validation
+417,"2,4,6-trichlorophenol (anion)",[O-]c1c(Cl)cc(Cl)cc1Cl,LINPIYWFGCPVIE,7.748188027006201,2,release-417,validation
+418,4-chloroguaiacol,COc1cc(Cl)ccc1O,FVZQMMMRFNURSH,4.575822651937362,0,release-418,train
+420,tetrachlorocatechol (anion),[O-]c1c(Cl)c(O)c(Cl)c(Cl)c1Cl,SBQZVLLSNGZXLX,7.826074802700826,1,release-420,train
+421,tetrachlorocatechol,Oc1c(Cl)c(O)c(Cl)c(Cl)c1Cl,SBQZVLLSNGZXLX,4.194680812649945,1,release-421,train
+424,2-propanol,CC(O)C,KFZMGEQAYNKOFK,0.2787536009528289,0,release-424,train
+429,acetone oxime,CC(=NO)C,PXAJQJMDEXJWFB,2.409425868671443,4,release-429,train
+430,Allyl alcohol,C=CCO,XXROGKLTLUQVRX,2.322219294733919,0,release-430,validation
+431,Allylbenzene,C=CCC1=CC=CC=C1,HJWLCRVIBGQPNF,5.079181246,2,release-431,train
+1037,"furan-3,4-diyldimethanol",C1=C(C(=CO1)CO)CO,RNKXUVJWMOMTHV,6.230448921378274,4,W26-037,validation
+1040,furfuryl alcohol,C1=COC(=C1)CO,XPFVYQJUAUNWIW,6.230448921378274,0,W26-040,train
+1057,methacrolein,CC(=C)C=O,STNJBCKSHOAVAJ,4.380211241711606,0,W26-057,train
+1066,methyl vinyl ketone,CC(=O)C=C,FUSUHKVFWTUUBE,4.643452676486188,2,W26-066,train
+1072,"1,1,2,4,4-pentachloro-1,3-butadiene",C(=C(Cl)Cl)C(=C(Cl)Cl)Cl,WVFBDVFCOCLEFM,1.0,0,W26-072,train
+1083,"1,1,2,3-tetrachloro-1,3-butadiene",C=C(C(=C(Cl)Cl)Cl)Cl,RCBKHVTUYAGMLB,2.4771212547196626,1,W26-083,train
+1103,tamoxifen (+1),CC/C(=C(\C1=CC=CC=C1)/C2=CC=C(C=C2)OCC[NH+](C)C)/C3=CC=CC=C3,NKANXQFJJICGDU,4.195899652409234,1,W26-103,validation
+1112,1-ethinyl-1-cyclohexanol,C#CC1(CCCCC1)O,QYLFHLNFIHBCPR,2.3010299956639813,1,W26-112,validation
+1210,N-methylacetamide (0),CC(=O)NC,OHLUUHNLEMFGTQ,-0.2218487496163564,2,W26-210,validation
+1401,"3,4-dimethoxytoluene",CC1=CC(=C(C=C1)OC)OC,GYPMBQZAVBFUIZ,4.95,4,W26-401,train
+1437,1-butanol,CCCCO,LRHPLDYGYMQRHN,-0.2218487496163564,0,W26-437,train
+1451,geosmin,C[C@H]1CCC[C@@]2([C@@]1(CCCC2)O)C,JLPUXFOGCDVKGO,-1.0,4,W26-451,validation
+1459,2-methylisoborneol,C[C@@]12CC[C@@H](C1(C)C)C[C@@]2(C)O,LFYXNXGVLGKVCJ,-0.4559319556497244,2,W26-459,train
+1476,tetrahydrofuran,C1CCOC1,WYURNTSHIVDZCO,0.785329835010767,4,W26-476,train
+1477,tetranitromethane,C([N+](=O)[O-])([N+](=O)[O-])([N+](=O)[O-])[N+](=O)[O-],NYTOUQBROMCLBJ,1.0,1,W26-477,train

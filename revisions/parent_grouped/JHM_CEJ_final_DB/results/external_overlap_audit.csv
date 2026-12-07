@@ -1,0 +1,12 @@
+study,doi,compound,parent,in_raw432,in_training,in_Wang,source_in_mapped_ledger,training_records_mapped_to_source
+Pryor,10.1021/ja00335a038,N-acetylglycine,OKJIRPAQVSHGFK,False,False,False,True,23
+Pryor,10.1021/ja00335a038,N-acetyl-L-serine,JJIHLJJYMXLCOY,False,False,False,True,23
+Rath,10.1016/j.watres.2025.124649,MIT,BEGLCMHJXHIJLR,False,False,False,True,11
+Rath,10.1016/j.watres.2025.124649,OIT,JPMIIZHYYWMHDT,False,False,False,True,11
+Hopkins,10.1016/j.jhazmat.2017.05.016,octinoxate,YBGZDTIWKVFICR,False,False,False,False,0
+Hopkins,10.1016/j.jhazmat.2017.05.016,octocrylene,FMJSMJQBSVNSBF,False,False,False,False,0
+Hopkins,10.1016/j.jhazmat.2017.05.016,oxybenzone,DXGLGDHPHMLXJC,False,False,False,False,0
+Tay,10.1016/j.chemosphere.2010.09.004,methylparaben,LXCFILQKKLGQFO,False,False,False,False,0
+Tay,10.1016/j.chemosphere.2010.09.004,ethylparaben,NUVBSKCKDOMJSU,False,False,False,False,0
+Tay,10.1016/j.chemosphere.2010.09.004,propylparaben,QELSKZZBTMNZEB,False,False,False,False,0
+Tay,10.1016/j.chemosphere.2010.09.004,butylparaben,QFOHBWFCKVYLES,False,False,False,False,0

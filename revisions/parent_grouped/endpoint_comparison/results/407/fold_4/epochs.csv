@@ -1,0 +1,3 @@
+epochs,inner_RMSE,selected
+80,2.378608917330268,False
+160,1.37305314980846,True

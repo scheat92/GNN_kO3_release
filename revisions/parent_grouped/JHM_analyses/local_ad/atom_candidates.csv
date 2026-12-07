@@ -1,0 +1,1400 @@
+i,row_id,compound,state,site_class,atom_indices_0based,maximum_fminus,formal_charge
+0,1,17a-ethinylestradiol,encoded,f-:O:0:0,21,0.06986043,0
+0,1,17a-ethinylestradiol,encoded,alkyne,"10,11",0.06986043,0
+0,1,17a-ethinylestradiol,encoded,phenol,"19,21",0.06986043,0
+1,2,17a-ethinylestradiol (anion),encoded,f-:O:-1:0,13,0.22312969,-1
+1,2,17a-ethinylestradiol (anion),encoded,alkyne,"0,1",0.22312969,-1
+1,2,17a-ethinylestradiol (anion),encoded,phenolate,"12,13",0.22312969,-1
+2,3,"2,4,6-trimethylphenol (anion)",encoded,f-:O:-1:0,6,0.21322627,-1
+2,3,"2,4,6-trimethylphenol (anion)",encoded,phenolate,"5,6",0.21322627,-1
+3,5,2-hexenoic acid (anion),encoded,f-:O:-1:0,7,0.26446176,-1
+3,5,2-hexenoic acid (anion),encoded,carboxylate,"5,6,7",0.26446176,-1
+3,5,2-hexenoic acid (anion),encoded,nonaromatic alkene,"3,4",0.26446176,-1
+4,6,2-methoxyphenol (anion),encoded,f-:O:-1:0,8,0.22224385,-1
+4,6,2-methoxyphenol (anion),encoded,aryl ether,"1,2",0.22224385,-1
+4,6,2-methoxyphenol (anion),encoded,phenolate,"7,8",0.22224385,-1
+5,7,"3,4-Dihydroxycinnamic acid",encoded,f-:O:0:0,9,0.12005612,0
+5,7,"3,4-Dihydroxycinnamic acid",encoded,carboxylic acid,"8,9,10",0.12005612,0
+5,7,"3,4-Dihydroxycinnamic acid",encoded,nonaromatic alkene,"6,7",0.12005612,0
+5,7,"3,4-Dihydroxycinnamic acid",encoded,phenol,"2,12",0.12005612,0
+5,7,"3,4-Dihydroxycinnamic acid",encoded,phenol,"3,11",0.12005612,0
+6,8,"3,4-dimethoxybenzene",encoded,f-:O:0:0,8,0.13087606,0
+6,8,"3,4-dimethoxybenzene",encoded,aryl ether,"1,2",0.13087606,0
+6,8,"3,4-dimethoxybenzene",encoded,aryl ether,"7,8",0.13087606,0
+7,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,f-:O:-1:0,9,0.22232407,-1
+7,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,aryl ether,"1,2",0.22232407,-1
+7,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,carboxylate,"7,8,9",0.22232407,-1
+7,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,nonaromatic alkene,"5,6",0.22232407,-1
+7,9,3-methoxy-4-hydroxycinnamic acid (anion),encoded,phenol,"12,13",0.22232407,-1
+8,10,3-methoxy-4-hydroxycinnamic acid,encoded,f-:O:0:0,11,0.11126364,0
+8,10,3-methoxy-4-hydroxycinnamic acid,encoded,aryl ether,"1,2",0.11126364,0
+8,10,3-methoxy-4-hydroxycinnamic acid,encoded,carboxylic acid,"10,11,12",0.11126364,0
+8,10,3-methoxy-4-hydroxycinnamic acid,encoded,nonaromatic alkene,"8,9",0.11126364,0
+8,10,3-methoxy-4-hydroxycinnamic acid,encoded,phenol,"3,13",0.11126364,0
+9,11,4-(Methylsulfonyl)aniline,encoded,f-:S:0:0,1,0.13819683,0
+9,11,4-(Methylsulfonyl)aniline,encoded,neutral amine,10,0.13819683,0
+10,14,acrylic acid (anion),encoded,f-:O:-1:0,4,0.27952996,-1
+10,14,acrylic acid (anion),encoded,carboxylate,"2,3,4",0.27952996,-1
+10,14,acrylic acid (anion),encoded,nonaromatic alkene,"0,1",0.27952996,-1
+11,15,acrylonitrile,encoded,f-:N:0:0,3,0.32956383,0
+11,15,acrylonitrile,encoded,nitrile,"2,3",0.32956383,0
+11,15,acrylonitrile,encoded,nonaromatic alkene,"0,1",0.32956383,0
+12,17,cis-cis-muconic acid,encoded,f-:O:0:0,8,0.14956693,0
+12,17,cis-cis-muconic acid,encoded,carboxylic acid,"2,3,4",0.14956693,0
+12,17,cis-cis-muconic acid,encoded,carboxylic acid,"7,8,9",0.14956693,0
+12,17,cis-cis-muconic acid,encoded,nonaromatic alkene,"0,1",0.14956693,0
+12,17,cis-cis-muconic acid,encoded,nonaromatic alkene,"5,6",0.14956693,0
+13,18,clofibric acid,encoded,f-:Cl:0:0,13,0.23717892,0
+13,18,clofibric acid,encoded,aryl ether,"6,7",0.23717892,0
+13,18,clofibric acid,encoded,carboxylic acid,"3,4,5",0.23717892,0
+14,19,Dichloromaleic acid,encoded,f-:Cl:0:0,5,0.18388483,0
+14,19,Dichloromaleic acid,encoded,f-:Cl:0:0,9,0.18388483,0
+14,19,Dichloromaleic acid,encoded,carboxylic acid,"2,3,4",0.18388483,0
+14,19,Dichloromaleic acid,encoded,carboxylic acid,"6,7,8",0.18388483,0
+14,19,Dichloromaleic acid,encoded,nonaromatic alkene,"0,1",0.18388483,0
+15,20,Gemfibrozil,encoded,f-:O:0:0,8,0.07792067,0
+15,20,Gemfibrozil,encoded,aryl ether,"3,8",0.07792067,0
+15,20,Gemfibrozil,encoded,carboxylic acid,"15,16,17",0.07792067,0
+16,21,ketoprofen,encoded,f-:O:0:0,9,0.13079353,0
+16,21,ketoprofen,encoded,carbonyl,"8,9",0.13079353,0
+16,21,ketoprofen,encoded,carboxylic acid,"16,17,18",0.13079353,0
+17,22,Methyl benzoate,encoded,f-:O:0:0,3,0.15549219,0
+18,23,"N,N-dimethylacetamide",encoded,f-:O:0:0,2,0.2114069,0
+18,23,"N,N-dimethylacetamide",encoded,amide,"1,2,3",0.2114069,0
+19,24,"N,N-dimethylformamide",encoded,f-:O:0:0,4,0.20965008,0
+19,24,"N,N-dimethylformamide",encoded,amide,"1,3,4",0.20965008,0
+20,25,N-nitrosodimethylamine,encoded,f-:O:0:0,4,0.2751028,0
+21,26,phenyl vinylsulfonate,encoded,f-:S:0:0,2,0.11633368,0
+21,26,phenyl vinylsulfonate,encoded,nonaromatic alkene,"0,1",0.11633368,0
+22,27,tetrachloroethene,encoded,f-:Cl:0:0,5,0.238652,0
+22,27,tetrachloroethene,encoded,nonaromatic alkene,"0,1",0.238652,0
+23,28,"trans-1,2-dichloroethene",encoded,f-:Cl:0:0,2,0.36478567,0
+23,28,"trans-1,2-dichloroethene",encoded,nonaromatic alkene,"0,1",0.36478567,0
+24,29,vinylene carbonate,encoded,f-:O:0:0,4,0.2515451,0
+24,29,vinylene carbonate,encoded,aromatic oxygen,2,0.2515451,0
+24,29,vinylene carbonate,encoded,aromatic oxygen,5,0.2515451,0
+25,30,β-ionone,encoded,f-:O:0:0,12,0.11129666,0
+25,30,β-ionone,encoded,carbonyl,"11,12",0.11129666,0
+25,30,β-ionone,encoded,nonaromatic alkene,"1,2",0.11129666,0
+25,30,β-ionone,encoded,nonaromatic alkene,"9,10",0.11129666,0
+26,31,Cinnamic acid,encoded,f-:O:0:0,9,0.14860204,0
+26,31,Cinnamic acid,encoded,carboxylic acid,"8,9,10",0.14860204,0
+26,31,Cinnamic acid,encoded,nonaromatic alkene,"6,7",0.14860204,0
+27,32,Cinnamic acid (anion),encoded,f-:O:0:0,0,0.24685653,-1
+27,32,Cinnamic acid (anion),encoded,carboxylate,"0,1,2",0.24685653,-1
+27,32,Cinnamic acid (anion),encoded,nonaromatic alkene,"3,4",0.24685653,-1
+28,33,Fumaric acid,encoded,f-:O:0:0,6,0.22493719,0
+28,33,Fumaric acid,encoded,carboxylic acid,"2,3,4",0.22493719,0
+28,33,Fumaric acid,encoded,carboxylic acid,"5,6,7",0.22493719,0
+28,33,Fumaric acid,encoded,nonaromatic alkene,"0,1",0.22493719,0
+29,34,Fumaric acid (dianion),encoded,f-:O:0:0,0,0.18400404,-2
+29,34,Fumaric acid (dianion),encoded,carboxylate,"0,1,2",0.18400404,-2
+29,34,Fumaric acid (dianion),encoded,carboxylate,"5,6,7",0.18400404,-2
+29,34,Fumaric acid (dianion),encoded,nonaromatic alkene,"3,4",0.18400404,-2
+30,35,imidazole (protonated),encoded,f-:C:0:1,0,0.10995446,1
+30,35,imidazole (protonated),encoded,f-:C:0:1,1,0.10995446,1
+30,35,imidazole (protonated),encoded,aromatic nitrogen,2,0.10995446,1
+30,35,imidazole (protonated),encoded,aromatic nitrogen,4,0.10995446,1
+31,36,Maleic acid,encoded,f-:O:0:0,6,0.23011719,0
+31,36,Maleic acid,encoded,carboxylic acid,"2,3,4",0.23011719,0
+31,36,Maleic acid,encoded,carboxylic acid,"5,6,7",0.23011719,0
+31,36,Maleic acid,encoded,nonaromatic alkene,"0,1",0.23011719,0
+32,37,maleic acid (dianion),encoded,f-:O:-1:0,2,0.1683356,-2
+32,37,maleic acid (dianion),encoded,f-:O:0:0,6,0.1683356,-2
+32,37,maleic acid (dianion),encoded,carboxylate,"0,1,2",0.1683356,-2
+32,37,maleic acid (dianion),encoded,carboxylate,"5,6,7",0.1683356,-2
+32,37,maleic acid (dianion),encoded,nonaromatic alkene,"3,4",0.1683356,-2
+33,39,Molinate,encoded,f-:S:0:0,2,0.29462403,0
+33,39,Molinate,encoded,amide,"3,4,5",0.29462403,0
+33,39,Molinate,encoded,neutral divalent sulfur,2,0.29462403,0
+34,40,pyrrole,encoded,f-:C:0:1,3,0.10896657,0
+34,40,pyrrole,encoded,aromatic nitrogen,2,0.10896657,0
+35,41,Sorbic acid,encoded,f-:O:0:0,6,0.15915172,0
+35,41,Sorbic acid,encoded,carboxylic acid,"5,6,7",0.15915172,0
+35,41,Sorbic acid,encoded,nonaromatic alkene,"1,2",0.15915172,0
+35,41,Sorbic acid,encoded,nonaromatic alkene,"3,4",0.15915172,0
+36,42,sorbic acid (anion),encoded,f-:O:-1:0,7,0.25529015,-1
+36,42,sorbic acid (anion),encoded,carboxylate,"5,6,7",0.25529015,-1
+36,42,sorbic acid (anion),encoded,nonaromatic alkene,"1,2",0.25529015,-1
+36,42,sorbic acid (anion),encoded,nonaromatic alkene,"3,4",0.25529015,-1
+37,44,β-cyclocitral,encoded,f-:O:0:0,10,0.16436356,0
+37,44,β-cyclocitral,encoded,carbonyl,"9,10",0.16436356,0
+37,44,β-cyclocitral,encoded,nonaromatic alkene,"1,2",0.16436356,0
+38,45,diclofenac (anion),encoded,f-:O:0:0,0,0.18763247,-1
+38,45,diclofenac (anion),encoded,carboxylate,"0,1,2",0.18763247,-1
+38,45,diclofenac (anion),encoded,neutral amine,10,0.18763247,-1
+39,46,"(7,9H-)Adenine",encoded,f-:N:0:1,3,0.18967481,0
+39,46,"(7,9H-)Adenine",encoded,aromatic nitrogen,1,0.18967481,0
+39,46,"(7,9H-)Adenine",encoded,aromatic nitrogen,3,0.18967481,0
+39,46,"(7,9H-)Adenine",encoded,aromatic nitrogen,5,0.18967481,0
+39,46,"(7,9H-)Adenine",encoded,aromatic nitrogen,8,0.18967481,0
+39,46,"(7,9H-)Adenine",encoded,neutral amine,9,0.18967481,0
+40,47,"1,1-Dichloroethene",encoded,f-:Cl:0:0,2,0.33238244,0
+40,47,"1,1-Dichloroethene",encoded,f-:Cl:0:0,3,0.33238244,0
+40,47,"1,1-Dichloroethene",encoded,nonaromatic alkene,"0,1",0.33238244,0
+41,48,"1,1-Dichloropropene",encoded,f-:Cl:0:0,4,0.28518182,0
+41,48,"1,1-Dichloropropene",encoded,nonaromatic alkene,"1,2",0.28518182,0
+42,49,"1,2,3-Trimethylbenzene",encoded,f-:C:0:1,3,0.05199915,0
+43,50,"1,3,5-Trimethoxybenzene",encoded,f-:O:0:0,10,0.09231619,0
+43,50,"1,3,5-Trimethoxybenzene",encoded,aryl ether,"1,2",0.09231619,0
+43,50,"1,3,5-Trimethoxybenzene",encoded,aryl ether,"4,10",0.09231619,0
+43,50,"1,3,5-Trimethoxybenzene",encoded,aryl ether,"6,8",0.09231619,0
+44,51,"1,3,5-Trimethylbenzene",encoded,f-:C:0:1,3,0.0519184,0
+45,52,"1,3-Dichlorobenzene",encoded,f-:Cl:0:0,6,0.26677543,0
+45,52,"1,3-Dichlorobenzene",encoded,f-:Cl:0:0,7,0.26677543,0
+46,53,"1,3-Dimethyluracil",encoded,f-:O:0:0,5,0.17068613,0
+46,53,"1,3-Dimethyluracil",encoded,amide,"1,7,8",0.17068613,0
+46,53,"1,3-Dimethyluracil",encoded,amide,"4,5,6",0.17068613,0
+46,53,"1,3-Dimethyluracil",encoded,amide,"6,7,8",0.17068613,0
+46,53,"1,3-Dimethyluracil",encoded,aromatic nitrogen,1,0.17068613,0
+46,53,"1,3-Dimethyluracil",encoded,aromatic nitrogen,6,0.17068613,0
+47,54,"1,3-H Uracil (anion)",encoded,f-:O:0:0,0,0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,amide,"0,1,7",0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,amide,"4,5,6",0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,amide,"5,6,7",0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,anionic nitrogen,7,0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,aromatic nitrogen,4,0.2184913,-1
+47,54,"1,3-H Uracil (anion)",encoded,aromatic nitrogen,7,0.2184913,-1
+48,56,"1,3H-Thymine",encoded,f-:O:0:0,5,0.15232489,0
+48,56,"1,3H-Thymine",encoded,amide,"3,4,5",0.15232489,0
+48,56,"1,3H-Thymine",encoded,amide,"4,5,6",0.15232489,0
+48,56,"1,3H-Thymine",encoded,amide,"6,7,8",0.15232489,0
+48,56,"1,3H-Thymine",encoded,aromatic nitrogen,3,0.15232489,0
+48,56,"1,3H-Thymine",encoded,aromatic nitrogen,6,0.15232489,0
+49,57,"1,3H-Thymine (anion)",encoded,f-:O:0:0,5,0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,amide,"3,4,5",0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,amide,"4,5,6",0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,amide,"6,7,8",0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,anionic nitrogen,3,0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,aromatic nitrogen,3,0.17877673,-1
+49,57,"1,3H-Thymine (anion)",encoded,aromatic nitrogen,6,0.17877673,-1
+50,58,"1,3H-Uracil",encoded,f-:O:0:0,7,0.22874388,0
+50,58,"1,3H-Uracil",encoded,amide,"2,3,4",0.22874388,0
+50,58,"1,3H-Uracil",encoded,amide,"3,4,5",0.22874388,0
+50,58,"1,3H-Uracil",encoded,amide,"5,6,7",0.22874388,0
+50,58,"1,3H-Uracil",encoded,aromatic nitrogen,2,0.22874388,0
+50,58,"1,3H-Uracil",encoded,aromatic nitrogen,5,0.22874388,0
+51,59,"1,4-Benzoquinone",encoded,f-:O:0:0,3,0.18489794,0
+51,59,"1,4-Benzoquinone",encoded,f-:O:0:0,7,0.18489794,0
+51,59,"1,4-Benzoquinone",encoded,carbonyl,"2,3",0.18489794,0
+51,59,"1,4-Benzoquinone",encoded,carbonyl,"6,7",0.18489794,0
+51,59,"1,4-Benzoquinone",encoded,nonaromatic alkene,"0,1",0.18489794,0
+51,59,"1,4-Benzoquinone",encoded,nonaromatic alkene,"4,5",0.18489794,0
+52,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,f-:N:0:0,5,0.15769719,0
+52,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,neutral amine,2,0.15769719,0
+52,60,"1,4-Diazabicyclo[2.2.2]octane",encoded,neutral amine,5,0.15769719,0
+53,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,f-:N:0:0,5,0.23602884,1
+53,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,ammonium,2,0.23602884,1
+53,61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",encoded,neutral amine,5,0.23602884,1
+54,62,"1,4-Dimethoxybenzene",encoded,f-:O:0:0,1,0.12377275,0
+54,62,"1,4-Dimethoxybenzene",encoded,aryl ether,"1,2",0.12377275,0
+54,62,"1,4-Dimethoxybenzene",encoded,aryl ether,"5,8",0.12377275,0
+55,63,17β-Estradiol,encoded,f-:O:0:0,19,0.07491769,0
+55,63,17β-Estradiol,encoded,phenol,"17,19",0.07491769,0
+56,64,17β-Estradiol (anion),encoded,f-:O:-1:0,9,0.22575839,-1
+56,64,17β-Estradiol (anion),encoded,phenolate,"8,9",0.22575839,-1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,f-:O:0:0,16,0.10678168,1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,ammonium,0,0.10678168,1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,aromatic nitrogen,2,0.10678168,1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,aromatic nitrogen,4,0.10678168,1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,aromatic nitrogen,7,0.10678168,1
+57,65,1H-2'-Deoxyadenosine (protonated),encoded,aromatic nitrogen,9,0.10678168,1
+58,66,1H-2'-Deoxyguanosine,encoded,f-:O:0:0,14,0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,amide,"12,13,14",0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,aromatic nitrogen,5,0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,aromatic nitrogen,7,0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,aromatic nitrogen,10,0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,aromatic nitrogen,12,0.11210322,0
+58,66,1H-2'-Deoxyguanosine,encoded,neutral amine,15,0.11210322,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,f-:P:0:0,18,0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,amide,"12,13,14",0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,aromatic nitrogen,5,0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,aromatic nitrogen,7,0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,aromatic nitrogen,10,0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,aromatic nitrogen,12,0.12061468,0
+59,67,1H-5'-Deoxyguanylic acid,encoded,neutral amine,15,0.12061468,0
+60,68,1H-7H-Aciclovir (protonated),encoded,f-:O:0:0,12,0.12350494,1
+60,68,1H-7H-Aciclovir (protonated),encoded,amide,"13,14,15",0.12350494,1
+60,68,1H-7H-Aciclovir (protonated),encoded,ammonium,15,0.12350494,1
+60,68,1H-7H-Aciclovir (protonated),encoded,aromatic nitrogen,5,0.12350494,1
+60,68,1H-7H-Aciclovir (protonated),encoded,aromatic nitrogen,7,0.12350494,1
+61,69,1H-7H-Guanosine (protonated),encoded,f-:N:0:1,5,0.11306045,1
+61,69,1H-7H-Guanosine (protonated),encoded,amide,"17,18,19",0.11306045,1
+61,69,1H-7H-Guanosine (protonated),encoded,ammonium,19,0.11306045,1
+61,69,1H-7H-Guanosine (protonated),encoded,aromatic nitrogen,5,0.11306045,1
+61,69,1H-7H-Guanosine (protonated),encoded,aromatic nitrogen,7,0.11306045,1
+62,70,1H-9H-Adenine (protonated),encoded,f-:N:0:1,4,0.19565088,1
+62,70,1H-9H-Adenine (protonated),encoded,ammonium,8,0.19565088,1
+62,70,1H-9H-Adenine (protonated),encoded,aromatic nitrogen,2,0.19565088,1
+62,70,1H-9H-Adenine (protonated),encoded,aromatic nitrogen,4,0.19565088,1
+62,70,1H-9H-Adenine (protonated),encoded,neutral amine,0,0.19565088,1
+63,71,1H-Aciclovir,encoded,f-:O:0:0,14,0.11821143,0
+63,71,1H-Aciclovir,encoded,amide,"12,13,14",0.11821143,0
+63,71,1H-Aciclovir,encoded,aromatic nitrogen,1,0.11821143,0
+63,71,1H-Aciclovir,encoded,aromatic nitrogen,4,0.11821143,0
+63,71,1H-Aciclovir,encoded,aromatic nitrogen,10,0.11821143,0
+63,71,1H-Aciclovir,encoded,aromatic nitrogen,12,0.11821143,0
+63,71,1H-Aciclovir,encoded,neutral amine,15,0.11821143,0
+64,72,1H-Adenosine (protonated),encoded,f-:O:0:0,14,0.09767906,1
+64,72,1H-Adenosine (protonated),encoded,ammonium,0,0.09767906,1
+64,72,1H-Adenosine (protonated),encoded,aromatic nitrogen,2,0.09767906,1
+64,72,1H-Adenosine (protonated),encoded,aromatic nitrogen,4,0.09767906,1
+64,72,1H-Adenosine (protonated),encoded,aromatic nitrogen,7,0.09767906,1
+64,72,1H-Adenosine (protonated),encoded,aromatic nitrogen,9,0.09767906,1
+65,73,1H-Guanosine,encoded,f-:O:0:0,18,0.115748,0
+65,73,1H-Guanosine,encoded,amide,"16,17,18",0.115748,0
+65,73,1H-Guanosine,encoded,aromatic nitrogen,1,0.115748,0
+65,73,1H-Guanosine,encoded,aromatic nitrogen,4,0.115748,0
+65,73,1H-Guanosine,encoded,aromatic nitrogen,14,0.115748,0
+65,73,1H-Guanosine,encoded,aromatic nitrogen,16,0.115748,0
+65,73,1H-Guanosine,encoded,neutral amine,19,0.115748,0
+66,74,1-Methylpyrrolidine,encoded,f-:N:0:0,1,0.23137788,0
+66,74,1-Methylpyrrolidine,encoded,neutral amine,1,0.23137788,0
+67,75,1-Penten-3-one,encoded,f-:O:0:0,3,0.20749183,0
+67,75,1-Penten-3-one,encoded,carbonyl,"2,3",0.20749183,0
+67,75,1-Penten-3-one,encoded,nonaromatic alkene,"4,5",0.20749183,0
+68,76,1-Phenoxy-2-propanol,encoded,f-:O:0:0,3,0.11650388,0
+68,76,1-Phenoxy-2-propanol,encoded,aryl ether,"3,4",0.11650388,0
+69,77,"2,3-Dichlorophenol",encoded,f-:Cl:0:0,7,0.2558261,0
+69,77,"2,3-Dichlorophenol",encoded,phenol,"2,8",0.2558261,0
+70,78,"2,3-Dimethylphenol",encoded,f-:O:0:0,7,0.11582688,0
+70,78,"2,3-Dimethylphenol",encoded,phenol,"3,7",0.11582688,0
+71,79,"2,4,6-Tribromoanisole",encoded,f-:Br:0:0,9,0.20436381,0
+71,79,"2,4,6-Tribromoanisole",encoded,aryl ether,"1,2",0.20436381,0
+72,80,"2,4,6-Trichloroanisole",encoded,f-:Cl:0:0,9,0.20607705,0
+72,80,"2,4,6-Trichloroanisole",encoded,aryl ether,"1,2",0.20607705,0
+73,81,"2,4,6-Triiodophenol (anion)",encoded,f-:I:0:0,3,0.18016027,-1
+73,81,"2,4,6-Triiodophenol (anion)",encoded,phenolate,"0,1",0.18016027,-1
+74,82,"2,4-Diamino-5-methylpyrimidine",encoded,f-:N:0:1,3,0.16469122,0
+74,82,"2,4-Diamino-5-methylpyrimidine",encoded,aromatic nitrogen,3,0.16469122,0
+74,82,"2,4-Diamino-5-methylpyrimidine",encoded,aromatic nitrogen,5,0.16469122,0
+74,82,"2,4-Diamino-5-methylpyrimidine",encoded,neutral amine,7,0.16469122,0
+74,82,"2,4-Diamino-5-methylpyrimidine",encoded,neutral amine,8,0.16469122,0
+75,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,f-:N:0:1,6,0.09491793,1
+75,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,aromatic nitrogen,3,0.09491793,1
+75,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,aromatic nitrogen,6,0.09491793,1
+75,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,neutral amine,5,0.09491793,1
+75,83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",encoded,neutral amine,8,0.09491793,1
+76,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,f-:N:0:0,5,0.07650131,2
+76,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,aromatic nitrogen,3,0.07650131,2
+76,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,aromatic nitrogen,6,0.07650131,2
+76,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,neutral amine,5,0.07650131,2
+76,84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",encoded,neutral amine,8,0.07650131,2
+77,85,"2,4-Dichlorophenoxyacetic acid",encoded,f-:Cl:0:0,6,0.2164743,0
+77,85,"2,4-Dichlorophenoxyacetic acid",encoded,aryl ether,"2,8",0.2164743,0
+77,85,"2,4-Dichlorophenoxyacetic acid",encoded,carboxylic acid,"10,11,12",0.2164743,0
+78,86,"2,4-Dimethylphenol",encoded,f-:O:0:0,7,0.12194468,0
+78,86,"2,4-Dimethylphenol",encoded,phenol,"4,7",0.12194468,0
+79,87,"2,6-Dimethylphenol",encoded,f-:O:0:0,8,0.1129764,0
+79,87,"2,6-Dimethylphenol",encoded,phenol,"2,8",0.1129764,0
+80,88,"2,6-di-tert-Butyl-4-methylphenol",encoded,f-:O:0:0,11,0.10010994,0
+80,88,"2,6-di-tert-Butyl-4-methylphenol",encoded,phenol,"4,11",0.10010994,0
+81,90,2-Chlorophenol,encoded,f-:Cl:0:0,7,0.263197,0
+81,90,2-Chlorophenol,encoded,phenol,"4,6",0.263197,0
+82,91,2-Chlorophenol (anion),encoded,f-:O:-1:0,0,0.2249263,-1
+82,91,2-Chlorophenol (anion),encoded,phenolate,"0,1",0.2249263,-1
+83,92,2'-Deoxyadenosine,encoded,f-:N:0:1,10,0.118849,0
+83,92,2'-Deoxyadenosine,encoded,aromatic nitrogen,5,0.118849,0
+83,92,2'-Deoxyadenosine,encoded,aromatic nitrogen,7,0.118849,0
+83,92,2'-Deoxyadenosine,encoded,aromatic nitrogen,10,0.118849,0
+83,92,2'-Deoxyadenosine,encoded,aromatic nitrogen,12,0.118849,0
+83,92,2'-Deoxyadenosine,encoded,neutral amine,14,0.118849,0
+84,93,2'-Deoxycytidine,encoded,f-:N:0:1,9,0.1073843,0
+84,93,2'-Deoxycytidine,encoded,amide,"5,10,11",0.1073843,0
+84,93,2'-Deoxycytidine,encoded,amide,"9,10,11",0.1073843,0
+84,93,2'-Deoxycytidine,encoded,aromatic nitrogen,5,0.1073843,0
+84,93,2'-Deoxycytidine,encoded,aromatic nitrogen,9,0.1073843,0
+84,93,2'-Deoxycytidine,encoded,neutral amine,12,0.1073843,0
+85,95,2-Fluoroaniline,encoded,f-:N:0:0,6,0.1321251,0
+85,95,2-Fluoroaniline,encoded,neutral amine,6,0.1321251,0
+86,96,2-Hydroxyphenol,encoded,f-:O:0:0,6,0.14380506,0
+86,96,2-Hydroxyphenol,encoded,phenol,"3,7",0.14380506,0
+86,96,2-Hydroxyphenol,encoded,phenol,"4,6",0.14380506,0
+87,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,f-:N:0:1,7,0.15296814,0
+87,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,aromatic nitrogen,4,0.15296814,0
+87,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,aromatic nitrogen,7,0.15296814,0
+87,97,2-Isopropyl-3-methoxypyrazine (IPMP),encoded,aryl ether,"8,9",0.15296814,0
+88,98,2-Methoxyaniline,encoded,f-:N:0:0,8,0.10758879,0
+88,98,2-Methoxyaniline,encoded,aryl ether,"1,2",0.10758879,0
+88,98,2-Methoxyaniline,encoded,neutral amine,8,0.10758879,0
+89,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,f-:Cl:0:0,7,0.24581695,0
+89,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,aryl ether,"2,8",0.24581695,0
+89,99,2-Methyl-4-chlorophenoxyacetic acid,encoded,carboxylic acid,"10,11,12",0.24581695,0
+90,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,f-:Cl:0:0,7,0.23662658,0
+90,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,aryl ether,"2,8",0.23662658,0
+90,100,2-Methyl-4-chlorophenoxypropionic acid,encoded,carboxylic acid,"11,12,13",0.23662658,0
+91,101,2-Methylnaphthalene,encoded,f-:C:0:1,2,0.05483366,0
+92,102,3-(Dimethylaminomethyl)indole,encoded,f-:N:0:0,1,0.12389409,0
+92,102,3-(Dimethylaminomethyl)indole,encoded,aromatic nitrogen,6,0.12389409,0
+92,102,3-(Dimethylaminomethyl)indole,encoded,neutral amine,1,0.12389409,0
+93,103,"3,4,5-Trimethoxytoluene",encoded,f-:O:0:0,9,0.11083855,0
+93,103,"3,4,5-Trimethoxytoluene",encoded,aryl ether,"3,11",0.11083855,0
+93,103,"3,4,5-Trimethoxytoluene",encoded,aryl ether,"4,9",0.11083855,0
+93,103,"3,4,5-Trimethoxytoluene",encoded,aryl ether,"5,7",0.11083855,0
+94,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,f-:O:0:0,0,0.23036075,-1
+94,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,carboxylate,"0,1,2",0.23036075,-1
+94,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,nonaromatic alkene,"3,4",0.23036075,-1
+94,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,phenol,"8,9",0.23036075,-1
+94,104,"3,4-Dihydroxycinnamic acid (anion)",encoded,phenol,"10,11",0.23036075,-1
+95,105,"3,4-Dimethylphenol",encoded,f-:O:0:0,7,0.11600752,0
+95,105,"3,4-Dimethylphenol",encoded,phenol,"4,7",0.11600752,0
+96,106,"3,5-Dimethylisoxazole",encoded,f-:N:0:1,4,0.20346037,0
+96,106,"3,5-Dimethylisoxazole",encoded,aromatic nitrogen,4,0.20346037,0
+96,106,"3,5-Dimethylisoxazole",encoded,aromatic oxygen,5,0.20346037,0
+97,107,3-Chloroaniline,encoded,f-:Cl:0:0,6,0.23732571,0
+97,107,3-Chloroaniline,encoded,neutral amine,7,0.23732571,0
+98,108,3-Fluoroaniline,encoded,f-:N:0:0,7,0.12998348,0
+98,108,3-Fluoroaniline,encoded,neutral amine,7,0.12998348,0
+99,109,3H-5-Chlorouracil (anion),encoded,f-:Cl:0:0,5,0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,amide,"0,1,2",0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,amide,"0,1,8",0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,amide,"6,7,8",0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,anionic nitrogen,8,0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,aromatic nitrogen,2,0.18875687,-1
+99,109,3H-5-Chlorouracil (anion),encoded,aromatic nitrogen,8,0.18875687,-1
+100,111,3H-6-Methyluracil (anion),encoded,f-:O:0:0,4,0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,amide,"3,4,5",0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,amide,"5,6,7",0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,amide,"6,7,8",0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,anionic nitrogen,5,0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,aromatic nitrogen,5,0.21444906,-1
+100,111,3H-6-Methyluracil (anion),encoded,aromatic nitrogen,8,0.21444906,-1
+101,112,3H-Cytosine,encoded,f-:O:0:0,4,0.19452725,0
+101,112,3H-Cytosine,encoded,amide,"2,3,4",0.19452725,0
+101,112,3H-Cytosine,encoded,amide,"3,4,5",0.19452725,0
+101,112,3H-Cytosine,encoded,aromatic nitrogen,2,0.19452725,0
+101,112,3H-Cytosine,encoded,aromatic nitrogen,5,0.19452725,0
+101,112,3H-Cytosine,encoded,neutral amine,7,0.19452725,0
+102,113,3H-Cytosine (anion),encoded,f-:O:0:0,6,0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,amide,"4,5,6",0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,amide,"5,6,7",0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,anionic nitrogen,7,0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,aromatic nitrogen,4,0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,aromatic nitrogen,7,0.20818384,-1
+102,113,3H-Cytosine (anion),encoded,neutral amine,0,0.20818384,-1
+103,114,3H-Cytosine (protonated),encoded,f-:N:0:0,4,0.21196926,1
+103,114,3H-Cytosine (protonated),encoded,amide,"4,5,6",0.21196926,1
+103,114,3H-Cytosine (protonated),encoded,amide,"5,6,7",0.21196926,1
+103,114,3H-Cytosine (protonated),encoded,ammonium,7,0.21196926,1
+103,114,3H-Cytosine (protonated),encoded,neutral amine,0,0.21196926,1
+103,114,3H-Cytosine (protonated),encoded,nonaromatic alkene,"1,2",0.21196926,1
+104,115,3-Hydroxyphenol,encoded,f-:O:0:0,6,0.11892041,0
+104,115,3-Hydroxyphenol,encoded,phenol,"2,7",0.11892041,0
+104,115,3-Hydroxyphenol,encoded,phenol,"4,6",0.11892041,0
+105,116,3-Iodoaniline,encoded,f-:I:0:0,6,0.26469645,0
+105,116,3-Iodoaniline,encoded,neutral amine,7,0.26469645,0
+106,117,3-Methylaniline,encoded,f-:N:0:0,7,0.11787138,0
+106,117,3-Methylaniline,encoded,neutral amine,7,0.11787138,0
+107,118,3-Methylphenol,encoded,f-:O:0:0,7,0.12706973,0
+107,118,3-Methylphenol,encoded,phenol,"3,7",0.12706973,0
+108,119,3-Nitroaniline,encoded,f-:N:0:0,9,0.1236372,0
+108,119,3-Nitroaniline,encoded,neutral amine,9,0.1236372,0
+109,120,4-Chloroaniline,encoded,f-:Cl:0:0,7,0.2708648,0
+109,120,4-Chloroaniline,encoded,neutral amine,6,0.2708648,0
+110,121,4-Chlorophenol,encoded,f-:Cl:0:0,7,0.3025957,0
+110,121,4-Chlorophenol,encoded,phenol,"5,6",0.3025957,0
+111,122,4-Chlorophenol (anion),encoded,f-:O:-1:0,0,0.23062128,-1
+111,122,4-Chlorophenol (anion),encoded,phenolate,"0,1",0.23062128,-1
+112,123,4-Dimethylaminoantipyrine,encoded,f-:N:0:0,14,0.11684141,0
+112,123,4-Dimethylaminoantipyrine,encoded,amide,"3,4,5",0.11684141,0
+112,123,4-Dimethylaminoantipyrine,encoded,aromatic nitrogen,5,0.11684141,0
+112,123,4-Dimethylaminoantipyrine,encoded,aromatic nitrogen,6,0.11684141,0
+112,123,4-Dimethylaminoantipyrine,encoded,neutral amine,14,0.11684141,0
+113,124,4-Fluoroaniline,encoded,f-:F:0:0,7,0.1287104,0
+113,124,4-Fluoroaniline,encoded,neutral amine,6,0.1287104,0
+114,125,4-Hydroxyphenol,encoded,f-:O:0:0,6,0.1340931,0
+114,125,4-Hydroxyphenol,encoded,f-:O:0:0,7,0.1340931,0
+114,125,4-Hydroxyphenol,encoded,phenol,"2,7",0.1340931,0
+114,125,4-Hydroxyphenol,encoded,phenol,"5,6",0.1340931,0
+115,126,4-Iodoaniline,encoded,f-:I:0:0,7,0.28748575,0
+115,126,4-Iodoaniline,encoded,neutral amine,6,0.28748575,0
+116,127,4-Methoxy-1-naphthalenesulfonic acid,encoded,f-:O:0:0,1,0.08567852,0
+116,127,4-Methoxy-1-naphthalenesulfonic acid,encoded,aryl ether,"1,2",0.08567852,0
+117,128,4-Methoxycinnamic acid,encoded,f-:O:0:0,11,0.11388774,0
+117,128,4-Methoxycinnamic acid,encoded,aryl ether,"1,2",0.11388774,0
+117,128,4-Methoxycinnamic acid,encoded,carboxylic acid,"10,11,12",0.11388774,0
+117,128,4-Methoxycinnamic acid,encoded,nonaromatic alkene,"8,9",0.11388774,0
+118,129,4-Methoxycinnamic acid (anion),encoded,f-:O:-1:0,10,0.2337779,-1
+118,129,4-Methoxycinnamic acid (anion),encoded,aryl ether,"1,2",0.2337779,-1
+118,129,4-Methoxycinnamic acid (anion),encoded,carboxylate,"8,9,10",0.2337779,-1
+118,129,4-Methoxycinnamic acid (anion),encoded,nonaromatic alkene,"6,7",0.2337779,-1
+119,130,4-Methylimidazole,encoded,f-:N:0:1,3,0.18962426,0
+119,130,4-Methylimidazole,encoded,aromatic nitrogen,3,0.18962426,0
+119,130,4-Methylimidazole,encoded,aromatic nitrogen,5,0.18962426,0
+120,131,4-Methylphenol,encoded,f-:O:0:0,7,0.13052522,0
+120,131,4-Methylphenol,encoded,phenol,"4,7",0.13052522,0
+121,132,4-Nitroaniline,encoded,f-:N:0:0,6,0.11717806,0
+121,132,4-Nitroaniline,encoded,neutral amine,6,0.11717806,0
+122,133,4-Nitrocinnamic acid (anion),encoded,f-:O:0:0,0,0.21398291,-1
+122,133,4-Nitrocinnamic acid (anion),encoded,carboxylate,"0,1,2",0.21398291,-1
+122,133,4-Nitrocinnamic acid (anion),encoded,nonaromatic alkene,"3,4",0.21398291,-1
+123,134,4-Nitrophenol,encoded,f-:O:0:0,9,0.13297154,0
+123,134,4-Nitrophenol,encoded,phenol,"2,9",0.13297154,0
+124,135,4-Nitrophenol (anion),encoded,f-:O:-1:0,7,0.21674314,-1
+124,135,4-Nitrophenol (anion),encoded,phenolate,"6,7",0.21674314,-1
+125,136,4-n-Nonylphenol,encoded,f-:O:0:0,15,0.07999385,0
+125,136,4-n-Nonylphenol,encoded,phenol,"12,15",0.07999385,0
+126,137,4-n-Nonylphenol (anion),encoded,f-:O:-1:0,13,0.23450768,-1
+126,137,4-n-Nonylphenol (anion),encoded,phenolate,"12,13",0.23450768,-1
+127,138,4-n-Octylphenol,encoded,f-:O:0:0,14,0.08335409,0
+127,138,4-n-Octylphenol,encoded,phenol,"11,14",0.08335409,0
+128,139,"5,6-Dimethylbenzotriazole",encoded,f-:N:0:1,4,0.10504064,0
+128,139,"5,6-Dimethylbenzotriazole",encoded,f-:N:0:1,6,0.10504064,0
+128,139,"5,6-Dimethylbenzotriazole",encoded,aromatic nitrogen,4,0.10504064,0
+128,139,"5,6-Dimethylbenzotriazole",encoded,aromatic nitrogen,5,0.10504064,0
+128,139,"5,6-Dimethylbenzotriazole",encoded,aromatic nitrogen,6,0.10504064,0
+129,140,"5,6-Dimethylbenzotriazole (anion)",encoded,f-:N:0:1,6,0.14939095,-1
+129,140,"5,6-Dimethylbenzotriazole (anion)",encoded,anionic nitrogen,5,0.14939095,-1
+129,140,"5,6-Dimethylbenzotriazole (anion)",encoded,aromatic nitrogen,4,0.14939095,-1
+129,140,"5,6-Dimethylbenzotriazole (anion)",encoded,aromatic nitrogen,5,0.14939095,-1
+129,140,"5,6-Dimethylbenzotriazole (anion)",encoded,aromatic nitrogen,6,0.14939095,-1
+130,141,5'-Adenylic acid,encoded,f-:P:0:0,16,0.12379508,0
+130,141,5'-Adenylic acid,encoded,aromatic nitrogen,1,0.12379508,0
+130,141,5'-Adenylic acid,encoded,aromatic nitrogen,5,0.12379508,0
+130,141,5'-Adenylic acid,encoded,aromatic nitrogen,6,0.12379508,0
+130,141,5'-Adenylic acid,encoded,aromatic nitrogen,8,0.12379508,0
+130,141,5'-Adenylic acid,encoded,neutral amine,22,0.12379508,0
+131,142,5-Chlorobenzotriazole,encoded,f-:Cl:0:0,9,0.28259942,0
+131,142,5-Chlorobenzotriazole,encoded,aromatic nitrogen,3,0.28259942,0
+131,142,5-Chlorobenzotriazole,encoded,aromatic nitrogen,4,0.28259942,0
+131,142,5-Chlorobenzotriazole,encoded,aromatic nitrogen,5,0.28259942,0
+132,143,5-Chlorobenzotriazole (anion),encoded,f-:Cl:0:0,0,0.16416416,-1
+132,143,5-Chlorobenzotriazole (anion),encoded,anionic nitrogen,6,0.16416416,-1
+132,143,5-Chlorobenzotriazole (anion),encoded,aromatic nitrogen,5,0.16416416,-1
+132,143,5-Chlorobenzotriazole (anion),encoded,aromatic nitrogen,6,0.16416416,-1
+132,143,5-Chlorobenzotriazole (anion),encoded,aromatic nitrogen,7,0.16416416,-1
+133,144,5-Chlorouracil,encoded,f-:Cl:0:0,8,0.30715406,0
+133,144,5-Chlorouracil,encoded,amide,"2,3,4",0.30715406,0
+133,144,5-Chlorouracil,encoded,amide,"4,5,6",0.30715406,0
+133,144,5-Chlorouracil,encoded,amide,"5,6,7",0.30715406,0
+133,144,5-Chlorouracil,encoded,aromatic nitrogen,4,0.30715406,0
+133,144,5-Chlorouracil,encoded,aromatic nitrogen,7,0.30715406,0
+134,145,5'-Deoxycytidylic acid,encoded,f-:P:0:0,15,0.1441746,0
+134,145,5'-Deoxycytidylic acid,encoded,amide,"5,10,11",0.1441746,0
+134,145,5'-Deoxycytidylic acid,encoded,amide,"9,10,11",0.1441746,0
+134,145,5'-Deoxycytidylic acid,encoded,aromatic nitrogen,5,0.1441746,0
+134,145,5'-Deoxycytidylic acid,encoded,aromatic nitrogen,9,0.1441746,0
+134,145,5'-Deoxycytidylic acid,encoded,neutral amine,12,0.1441746,0
+135,146,5-Methylbenzotriazole,encoded,f-:N:0:1,4,0.11456206,0
+135,146,5-Methylbenzotriazole,encoded,aromatic nitrogen,4,0.11456206,0
+135,146,5-Methylbenzotriazole,encoded,aromatic nitrogen,5,0.11456206,0
+135,146,5-Methylbenzotriazole,encoded,aromatic nitrogen,6,0.11456206,0
+136,147,5-Methylbenzotriazole (anion),encoded,f-:N:0:1,5,0.15355076,-1
+136,147,5-Methylbenzotriazole (anion),encoded,anionic nitrogen,6,0.15355076,-1
+136,147,5-Methylbenzotriazole (anion),encoded,aromatic nitrogen,5,0.15355076,-1
+136,147,5-Methylbenzotriazole (anion),encoded,aromatic nitrogen,6,0.15355076,-1
+136,147,5-Methylbenzotriazole (anion),encoded,aromatic nitrogen,7,0.15355076,-1
+137,148,5'-Thymidylic acid,encoded,f-:P:0:0,16,0.1249853,0
+137,148,5'-Thymidylic acid,encoded,amide,"3,4,5",0.1249853,0
+137,148,5'-Thymidylic acid,encoded,amide,"4,5,6",0.1249853,0
+137,148,5'-Thymidylic acid,encoded,amide,"6,7,8",0.1249853,0
+137,148,5'-Thymidylic acid,encoded,aromatic nitrogen,3,0.1249853,0
+137,148,5'-Thymidylic acid,encoded,aromatic nitrogen,6,0.1249853,0
+138,149,6-Methyluracil,encoded,f-:O:0:0,4,0.20642664,0
+138,149,6-Methyluracil,encoded,amide,"3,4,5",0.20642664,0
+138,149,6-Methyluracil,encoded,amide,"5,6,7",0.20642664,0
+138,149,6-Methyluracil,encoded,amide,"6,7,8",0.20642664,0
+138,149,6-Methyluracil,encoded,aromatic nitrogen,5,0.20642664,0
+138,149,6-Methyluracil,encoded,aromatic nitrogen,8,0.20642664,0
+139,150,Acebutolol (protonated),encoded,f-:O:0:0,22,0.09667959,1
+139,150,Acebutolol (protonated),encoded,amide,"3,4,5",0.09667959,1
+139,150,Acebutolol (protonated),encoded,ammonium,15,0.09667959,1
+139,150,Acebutolol (protonated),encoded,aryl ether,"9,10",0.09667959,1
+139,150,Acebutolol (protonated),encoded,carbonyl,"20,22",0.09667959,1
+140,151,Acebutolol,encoded,f-:N:0:0,16,0.11732271,0
+140,151,Acebutolol,encoded,amide,"3,4,5",0.11732271,0
+140,151,Acebutolol,encoded,aryl ether,"9,12",0.11732271,0
+140,151,Acebutolol,encoded,carbonyl,"21,22",0.11732271,0
+140,151,Acebutolol,encoded,neutral amine,16,0.11732271,0
+141,152,Aciclovir (anion),encoded,f-:O:0:0,14,0.18828516,-1
+141,152,Aciclovir (anion),encoded,amide,"13,14,15",0.18828516,-1
+141,152,Aciclovir (anion),encoded,anionic nitrogen,15,0.18828516,-1
+141,152,Aciclovir (anion),encoded,aromatic nitrogen,2,0.18828516,-1
+141,152,Aciclovir (anion),encoded,aromatic nitrogen,5,0.18828516,-1
+141,152,Aciclovir (anion),encoded,aromatic nitrogen,7,0.18828516,-1
+141,152,Aciclovir (anion),encoded,aromatic nitrogen,15,0.18828516,-1
+141,152,Aciclovir (anion),encoded,neutral amine,0,0.18828516,-1
+142,153,Acrylamide,encoded,f-:O:0:0,3,0.26818588,0
+142,153,Acrylamide,encoded,amide,"2,3,4",0.26818588,0
+142,153,Acrylamide,encoded,nonaromatic alkene,"0,1",0.26818588,0
+143,154,Acrylic acid,encoded,f-:O:0:0,3,0.26984206,0
+143,154,Acrylic acid,encoded,carboxylic acid,"2,3,4",0.26984206,0
+143,154,Acrylic acid,encoded,nonaromatic alkene,"0,1",0.26984206,0
+144,156,Adenine (anion),encoded,f-:N:0:1,6,0.16351932,-1
+144,156,Adenine (anion),encoded,anionic nitrogen,8,0.16351932,-1
+144,156,Adenine (anion),encoded,aromatic nitrogen,2,0.16351932,-1
+144,156,Adenine (anion),encoded,aromatic nitrogen,4,0.16351932,-1
+144,156,Adenine (anion),encoded,aromatic nitrogen,6,0.16351932,-1
+144,156,Adenine (anion),encoded,aromatic nitrogen,8,0.16351932,-1
+144,156,Adenine (anion),encoded,neutral amine,0,0.16351932,-1
+145,157,Adenosine,encoded,f-:N:0:1,1,0.12004474,0
+145,157,Adenosine,encoded,aromatic nitrogen,1,0.12004474,0
+145,157,Adenosine,encoded,aromatic nitrogen,5,0.12004474,0
+145,157,Adenosine,encoded,aromatic nitrogen,6,0.12004474,0
+145,157,Adenosine,encoded,aromatic nitrogen,8,0.12004474,0
+145,157,Adenosine,encoded,neutral amine,18,0.12004474,0
+146,158,Alachlor,encoded,f-:Cl:0:0,17,0.09033521,0
+146,158,Alachlor,encoded,amide,"10,14,15",0.09033521,0
+147,160,Amidotrizoic acid,encoded,f-:I:0:0,14,0.17581593,0
+147,160,Amidotrizoic acid,encoded,amide,"1,2,3",0.17581593,0
+147,160,Amidotrizoic acid,encoded,amide,"15,16,17",0.17581593,0
+147,160,Amidotrizoic acid,encoded,carboxylic acid,"11,12,13",0.17581593,0
+148,162,Anatoxin-a,encoded,f-:O:0:0,2,0.1495119,0
+148,162,Anatoxin-a,encoded,carbonyl,"1,2",0.1495119,0
+148,162,Anatoxin-a,encoded,neutral amine,11,0.1495119,0
+148,162,Anatoxin-a,encoded,nonaromatic alkene,"3,4",0.1495119,0
+149,163,Aniline,encoded,f-:N:0:0,6,0.13264342,0
+149,163,Aniline,encoded,neutral amine,6,0.13264342,0
+150,164,Anisole,encoded,f-:O:0:0,1,0.15662953,0
+150,164,Anisole,encoded,aryl ether,"1,2",0.15662953,0
+151,166,Asparagine,encoded,f-:O:-1:0,4,0.18876843,-1
+151,166,Asparagine,encoded,amide,"6,7,8",0.18876843,-1
+151,166,Asparagine,encoded,carboxylate,"2,3,4",0.18876843,-1
+151,166,Asparagine,encoded,neutral amine,5,0.18876843,-1
+152,168,Atenolol (protonated),encoded,f-:O:0:0,16,0.17443614,1
+152,168,Atenolol (protonated),encoded,amide,"14,15,16",0.17443614,1
+152,168,Atenolol (protonated),encoded,ammonium,3,0.17443614,1
+152,168,Atenolol (protonated),encoded,aryl ether,"8,9",0.17443614,1
+153,169,Atenolol,encoded,f-:N:0:0,3,0.1292505,0
+153,169,Atenolol,encoded,amide,"15,16,17",0.1292505,0
+153,169,Atenolol,encoded,aryl ether,"7,8",0.1292505,0
+153,169,Atenolol,encoded,neutral amine,3,0.1292505,0
+154,170,Azithromycin,encoded,f-:N:0:0,6,0.05559118,0
+154,170,Azithromycin,encoded,neutral amine,6,0.05559118,0
+154,170,Azithromycin,encoded,neutral amine,40,0.05559118,0
+155,171,Benzaldehyde,encoded,f-:O:0:0,7,0.21645139,0
+155,171,Benzaldehyde,encoded,carbonyl,"6,7",0.21645139,0
+156,172,Benzene,encoded,f-:C:0:1,2,0.06000724,0
+156,172,Benzene,encoded,f-:C:0:1,5,0.06000724,0
+157,173,Benzene sulfonate (anion),encoded,f-:S:0:0,1,0.2450084,-1
+158,174,Benzoate (anion),encoded,f-:O:-1:0,2,0.25023916,-1
+158,174,Benzoate (anion),encoded,carboxylate,"0,1,2",0.25023916,-1
+159,175,Benzotriazole,encoded,f-:N:0:1,3,0.13160443,0
+159,175,Benzotriazole,encoded,aromatic nitrogen,3,0.13160443,0
+159,175,Benzotriazole,encoded,aromatic nitrogen,4,0.13160443,0
+159,175,Benzotriazole,encoded,aromatic nitrogen,5,0.13160443,0
+160,176,Benzylamine,encoded,f-:N:0:0,7,0.1287447,0
+160,176,Benzylamine,encoded,neutral amine,7,0.1287447,0
+161,177,Bezafibrate,encoded,f-:Cl:0:0,24,0.13359818,0
+161,177,Bezafibrate,encoded,amide,"15,16,17",0.13359818,0
+161,177,Bezafibrate,encoded,aryl ether,"6,7",0.13359818,0
+161,177,Bezafibrate,encoded,carboxylic acid,"3,4,5",0.13359818,0
+162,178,bis(2-Hydroxyethyl)disulfide,encoded,f-:S:0:0,3,0.3435424,0
+162,178,bis(2-Hydroxyethyl)disulfide,encoded,neutral divalent sulfur,2,0.3435424,0
+162,178,bis(2-Hydroxyethyl)disulfide,encoded,neutral divalent sulfur,3,0.3435424,0
+163,179,Bisphenol-A,encoded,f-:O:0:0,9,0.07813402,0
+163,179,Bisphenol-A,encoded,phenol,"6,9",0.07813402,0
+163,179,Bisphenol-A,encoded,phenol,"13,16",0.07813402,0
+164,180,Bisphenol-A (monoanion),encoded,f-:O:-1:0,7,0.22991613,-1
+164,180,Bisphenol-A (monoanion),encoded,phenol,"13,14",0.22991613,-1
+164,180,Bisphenol-A (monoanion),encoded,phenolate,"6,7",0.22991613,-1
+165,181,But-1-en-2-ol,encoded,f-:O:0:0,4,0.13699122,0
+165,181,But-1-en-2-ol,encoded,nonaromatic alkene,"2,3",0.13699122,0
+166,182,Carbamazepine,encoded,f-:O:0:0,16,0.06959834,0
+166,182,Carbamazepine,encoded,amide,"14,15,16",0.06959834,0
+166,182,Carbamazepine,encoded,amide,"15,16,17",0.06959834,0
+166,182,Carbamazepine,encoded,nonaromatic alkene,"6,7",0.06959834,0
+167,183,Carbofuran,encoded,f-:O:0:0,5,0.10161365,0
+167,183,Carbofuran,encoded,amide,"11,12,13",0.10161365,0
+167,183,Carbofuran,encoded,aryl ether,"4,5",0.10161365,0
+167,183,Carbofuran,encoded,aryl ether,"6,10",0.10161365,0
+168,184,Cephalexin (anion),encoded,f-:O:0:0,22,0.17932384,-1
+168,184,Cephalexin (anion),encoded,amide,"3,6,7",0.17932384,-1
+168,184,Cephalexin (anion),encoded,amide,"8,9,10",0.17932384,-1
+168,184,Cephalexin (anion),encoded,carboxylate,"21,22,23",0.17932384,-1
+168,184,Cephalexin (anion),encoded,neutral amine,18,0.17932384,-1
+168,184,Cephalexin (anion),encoded,neutral divalent sulfur,19,0.17932384,-1
+168,184,Cephalexin (anion),encoded,nonaromatic alkene,"1,2",0.17932384,-1
+169,185,Chlorobenzene,encoded,f-:Cl:0:0,6,0.3516773,0
+170,186,Chlorotoluron,encoded,f-:Cl:0:0,13,0.15125784,0
+170,186,Chlorotoluron,encoded,amide,"7,8,9",0.15125784,0
+170,186,Chlorotoluron,encoded,amide,"8,9,10",0.15125784,0
+171,187,Ciprofloxacin (anion),encoded,f-:O:0:0,0,0.19466583,-1
+171,187,Ciprofloxacin (anion),encoded,aromatic nitrogen,5,0.19466583,-1
+171,187,Ciprofloxacin (anion),encoded,carbonyl,"22,23",0.19466583,-1
+171,187,Ciprofloxacin (anion),encoded,carboxylate,"0,1,2",0.19466583,-1
+171,187,Ciprofloxacin (anion),encoded,neutral amine,12,0.19466583,-1
+171,187,Ciprofloxacin (anion),encoded,neutral amine,15,0.19466583,-1
+172,188,"cis-1,2-Dibromoethene",encoded,f-:Br:0:0,2,0.341797,0
+172,188,"cis-1,2-Dibromoethene",encoded,f-:Br:0:0,3,0.341797,0
+172,188,"cis-1,2-Dibromoethene",encoded,nonaromatic alkene,"0,1",0.341797,0
+173,189,"cis-1,2-Dichloroethene",encoded,f-:Cl:0:0,2,0.35110122,0
+173,189,"cis-1,2-Dichloroethene",encoded,f-:Cl:0:0,3,0.35110122,0
+173,189,"cis-1,2-Dichloroethene",encoded,nonaromatic alkene,"0,1",0.35110122,0
+174,190,cis-3-Hexen-1-ol,encoded,f-:O:0:0,6,0.09670658,0
+174,190,cis-3-Hexen-1-ol,encoded,nonaromatic alkene,"2,3",0.09670658,0
+175,191,Cyclohexanemethylamine,encoded,f-:N:0:0,7,0.13080642,0
+175,191,Cyclohexanemethylamine,encoded,neutral amine,7,0.13080642,0
+176,192,Cyclohexylamine,encoded,f-:N:0:0,6,0.14672793,0
+176,192,Cyclohexylamine,encoded,neutral amine,6,0.14672793,0
+177,195,Cytidine,encoded,f-:N:0:1,5,0.10582283,0
+177,195,Cytidine,encoded,amide,"2,3,4",0.10582283,0
+177,195,Cytidine,encoded,amide,"3,4,5",0.10582283,0
+177,195,Cytidine,encoded,aromatic nitrogen,2,0.10582283,0
+177,195,Cytidine,encoded,aromatic nitrogen,5,0.10582283,0
+177,195,Cytidine,encoded,neutral amine,7,0.10582283,0
+178,196,Cytidine (protonated),encoded,f-:O:0:0,9,0.11146129,1
+178,196,Cytidine (protonated),encoded,amide,"4,14,15",0.11146129,1
+178,196,Cytidine (protonated),encoded,amide,"14,15,16",0.11146129,1
+178,196,Cytidine (protonated),encoded,aromatic nitrogen,4,0.11146129,1
+178,196,Cytidine (protonated),encoded,aromatic nitrogen,16,0.11146129,1
+178,196,Cytidine (protonated),encoded,neutral amine,0,0.11146129,1
+179,197,Diazepam,encoded,f-:Cl:0:0,13,0.14214848,0
+179,197,Diazepam,encoded,amide,"1,2,3",0.14214848,0
+180,199,Diethyl vinylphosphonate,encoded,f-:P:0:0,3,0.16911647,0
+180,199,Diethyl vinylphosphonate,encoded,nonaromatic alkene,"5,6",0.16911647,0
+181,200,Diethylamine,encoded,f-:N:0:0,2,0.20293449,0
+181,200,Diethylamine,encoded,neutral amine,2,0.20293449,0
+182,201,Diethyl-o-phthalate,encoded,f-:O:0:0,12,0.11251671,0
+183,202,Dimethyl sulfoxide,encoded,f-:S:0:0,1,0.46650964,0
+184,203,Dimethylamine,encoded,f-:N:0:0,1,0.2628452,0
+184,203,Dimethylamine,encoded,neutral amine,1,0.2628452,0
+185,204,Dimethylaniline,encoded,f-:N:0:0,1,0.16243556,0
+185,204,Dimethylaniline,encoded,neutral amine,1,0.16243556,0
+186,205,Dimethylchloramine,encoded,f-:Cl:0:0,3,0.2807732,0
+187,206,Dimethylethanolamine,encoded,f-:N:0:0,1,0.2201011,0
+187,206,Dimethylethanolamine,encoded,neutral amine,1,0.2201011,0
+188,207,Diuron,encoded,f-:Cl:0:0,12,0.18794934,0
+188,207,Diuron,encoded,amide,"1,3,4",0.18794934,0
+188,207,Diuron,encoded,amide,"3,4,5",0.18794934,0
+189,208,Enrofloxacin,encoded,f-:O:0:0,20,0.1823388,-1
+189,208,Enrofloxacin,encoded,aromatic nitrogen,13,0.1823388,-1
+189,208,Enrofloxacin,encoded,carbonyl,"22,23",0.1823388,-1
+189,208,Enrofloxacin,encoded,carboxylate,"19,20,21",0.1823388,-1
+189,208,Enrofloxacin,encoded,neutral amine,2,0.1823388,-1
+189,208,Enrofloxacin,encoded,neutral amine,5,0.1823388,-1
+190,209,Estriol,encoded,f-:O:0:0,20,0.07275288,0
+190,209,Estriol,encoded,phenol,"18,20",0.07275288,0
+191,210,Estriol (anion),encoded,f-:O:-1:0,18,0.3001365,-1
+191,210,Estriol (anion),encoded,phenol,"8,9",0.3001365,-1
+192,211,Estrone,encoded,f-:O:0:0,10,0.10798514,0
+192,211,Estrone,encoded,carbonyl,"9,10",0.10798514,0
+192,211,Estrone,encoded,phenol,"17,19",0.10798514,0
+193,212,Estrone (anion),encoded,f-:O:-1:0,9,0.20831083,-1
+193,212,Estrone (anion),encoded,carbonyl,"18,19",0.20831083,-1
+193,212,Estrone (anion),encoded,phenolate,"8,9",0.20831083,-1
+194,213,Ethene,encoded,f-:C:0:0,0,0.04955509,0
+194,213,Ethene,encoded,f-:C:0:0,1,0.04955509,0
+194,213,Ethene,encoded,nonaromatic alkene,"0,1",0.04955509,0
+195,214,Ethyl N-piperazine carboxylate,encoded,f-:N:0:0,8,0.1341559,0
+195,214,Ethyl N-piperazine carboxylate,encoded,amide,"3,4,5",0.1341559,0
+195,214,Ethyl N-piperazine carboxylate,encoded,neutral amine,8,0.1341559,0
+196,215,Ethylbenzene,encoded,f-:C:0:1,5,0.0659988,0
+197,216,Flumequine,encoded,f-:O:0:0,10,0.13187753,0
+197,216,Flumequine,encoded,aromatic nitrogen,6,0.13187753,0
+197,216,Flumequine,encoded,carbonyl,"9,10",0.13187753,0
+197,216,Flumequine,encoded,carboxylic acid,"16,17,18",0.13187753,0
+198,217,Flumequine (anion),encoded,f-:O:0:0,14,0.20988002,-1
+198,217,Flumequine (anion),encoded,aromatic nitrogen,17,0.20988002,-1
+198,217,Flumequine (anion),encoded,carbonyl,"10,11",0.20988002,-1
+198,217,Flumequine (anion),encoded,carboxylate,"13,14,15",0.20988002,-1
+199,219,Galaxolide,encoded,f-:O:0:0,3,0.07753535,0
+200,220,Glutamine,encoded,f-:O:-1:0,8,0.2363094,-1
+200,220,Glutamine,encoded,amide,"2,3,4",0.2363094,-1
+200,220,Glutamine,encoded,carboxylate,"6,7,8",0.2363094,-1
+200,220,Glutamine,encoded,neutral amine,9,0.2363094,-1
+201,223,Glycine,encoded,f-:O:-1:0,3,0.26693666,-1
+201,223,Glycine,encoded,carboxylate,"1,2,3",0.26693666,-1
+201,223,Glycine,encoded,neutral amine,4,0.26693666,-1
+202,224,Guanosine (anion),encoded,f-:O:0:0,18,0.18806598,-1
+202,224,Guanosine (anion),encoded,amide,"17,18,19",0.18806598,-1
+202,224,Guanosine (anion),encoded,anionic nitrogen,19,0.18806598,-1
+202,224,Guanosine (anion),encoded,aromatic nitrogen,2,0.18806598,-1
+202,224,Guanosine (anion),encoded,aromatic nitrogen,5,0.18806598,-1
+202,224,Guanosine (anion),encoded,aromatic nitrogen,7,0.18806598,-1
+202,224,Guanosine (anion),encoded,aromatic nitrogen,19,0.18806598,-1
+202,224,Guanosine (anion),encoded,neutral amine,0,0.18806598,-1
+203,226,Hexachlorocyclopentadiene,encoded,f-:Cl:0:0,9,0.19973306,0
+203,226,Hexachlorocyclopentadiene,encoded,nonaromatic alkene,"0,1",0.19973306,0
+203,226,Hexachlorocyclopentadiene,encoded,nonaromatic alkene,"3,4",0.19973306,0
+204,228,Ibuprofen,encoded,f-:O:0:0,13,0.0793755,0
+204,228,Ibuprofen,encoded,carboxylic acid,"12,13,14",0.0793755,0
+205,230,Indigotrisulfonate,encoded,f-:S:0:0,23,0.10766671,-3
+205,230,Indigotrisulfonate,encoded,aromatic nitrogen,18,0.10766671,-3
+205,230,Indigotrisulfonate,encoded,carbonyl,"10,11",0.10766671,-3
+205,230,Indigotrisulfonate,encoded,phenol,"15,31",0.10766671,-3
+206,231,Isoleucine,encoded,f-:O:-1:0,7,0.23034312,-1
+206,231,Isoleucine,encoded,carboxylate,"5,6,7",0.23034312,-1
+206,231,Isoleucine,encoded,neutral amine,8,0.23034312,-1
+207,232,Isopropylbenzene,encoded,f-:C:0:1,6,0.06209882,0
+208,233,Isoproturon,encoded,f-:N:0:0,12,0.08790903,0
+208,233,Isoproturon,encoded,amide,"9,10,11",0.08790903,0
+208,233,Isoproturon,encoded,amide,"10,11,12",0.08790903,0
+209,234,Leucine,encoded,f-:O:-1:0,7,0.23332432,-1
+209,234,Leucine,encoded,carboxylate,"5,6,7",0.23332432,-1
+209,234,Leucine,encoded,neutral amine,8,0.23332432,-1
+210,235,Levonorgestrel,encoded,f-:O:0:0,19,0.12008181,0
+210,235,Levonorgestrel,encoded,alkyne,"11,12",0.12008181,0
+210,235,Levonorgestrel,encoded,carbonyl,"18,19",0.12008181,0
+210,235,Levonorgestrel,encoded,nonaromatic alkene,"16,17",0.12008181,0
+211,236,Lincomycin,encoded,f-:S:0:0,19,0.2276788,0
+211,236,Lincomycin,encoded,amide,"9,10,11",0.2276788,0
+211,236,Lincomycin,encoded,neutral amine,6,0.2276788,0
+211,236,Lincomycin,encoded,neutral divalent sulfur,19,0.2276788,0
+212,237,Linuron,encoded,f-:Cl:0:0,11,0.18938737,0
+212,237,Linuron,encoded,amide,"1,2,3",0.18938737,0
+212,237,Linuron,encoded,amide,"2,3,4",0.18938737,0
+213,239,Medroxyprogesterone,encoded,f-:O:0:0,21,0.09319006,0
+213,239,Medroxyprogesterone,encoded,carbonyl,"12,13",0.09319006,0
+213,239,Medroxyprogesterone,encoded,carbonyl,"20,21",0.09319006,0
+213,239,Medroxyprogesterone,encoded,nonaromatic alkene,"18,19",0.09319006,0
+214,240,Methacrylic acid,encoded,f-:O:0:0,4,0.21948536,0
+214,240,Methacrylic acid,encoded,carboxylic acid,"3,4,5",0.21948536,0
+214,240,Methacrylic acid,encoded,nonaromatic alkene,"1,2",0.21948536,0
+215,241,Methacrylic acid (anion),encoded,f-:O:-1:0,5,0.26139355,-1
+215,241,Methacrylic acid (anion),encoded,carboxylate,"3,4,5",0.26139355,-1
+215,241,Methacrylic acid (anion),encoded,nonaromatic alkene,"0,1",0.26139355,-1
+216,242,Methanesulfinate,encoded,f-:S:0:0,1,0.4817001,-1
+217,243,Methoxychlor,encoded,f-:O:0:0,1,0.08087525,0
+217,243,Methoxychlor,encoded,aryl ether,"1,2",0.08087525,0
+217,243,Methoxychlor,encoded,aryl ether,"12,15",0.08087525,0
+218,245,Methylchloramine,encoded,f-:Cl:0:0,2,0.34183842,0
+219,246,Metolachlor,encoded,f-:Cl:0:0,17,0.09805731,0
+219,246,Metolachlor,encoded,amide,"8,14,15",0.09805731,0
+220,247,Metoprolol,encoded,f-:N:0:0,3,0.12652451,0
+220,247,Metoprolol,encoded,aryl ether,"7,8",0.12652451,0
+220,247,Metoprolol,encoded,neutral amine,3,0.12652451,0
+221,248,Metoprolol (protonated),encoded,f-:O:0:0,1,0.13048774,1
+221,248,Metoprolol (protonated),encoded,ammonium,13,0.13048774,1
+221,248,Metoprolol (protonated),encoded,aryl ether,"7,8",0.13048774,1
+222,249,Microcystin-LR,encoded,f-:N:0:0,50,0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"3,4,5",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"7,8,9",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"12,13,14",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"16,17,18",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"20,21,22",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"25,26,27",0.05458984,0
+222,249,Microcystin-LR,encoded,amide,"31,32,33",0.05458984,0
+222,249,Microcystin-LR,encoded,carboxylic acid,"34,35,36",0.05458984,0
+222,249,Microcystin-LR,encoded,carboxylic acid,"43,44,45",0.05458984,0
+222,249,Microcystin-LR,encoded,nonaromatic alkene,"23,24",0.05458984,0
+222,249,Microcystin-LR,encoded,nonaromatic alkene,"54,55",0.05458984,0
+222,249,Microcystin-LR,encoded,nonaromatic alkene,"56,57",0.05458984,0
+223,252,Morpholine,encoded,f-:N:0:0,5,0.16833381,0
+223,252,Morpholine,encoded,neutral amine,5,0.16833381,0
+224,253,m-Xylene,encoded,f-:C:0:1,6,0.06152063,0
+225,254,N-(4)-Acetylsulfamethoxazole,encoded,f-:O:0:0,18,0.10003969,0
+225,254,N-(4)-Acetylsulfamethoxazole,encoded,amide,"16,17,18",0.10003969,0
+225,254,N-(4)-Acetylsulfamethoxazole,encoded,aromatic nitrogen,4,0.10003969,0
+225,254,N-(4)-Acetylsulfamethoxazole,encoded,aromatic oxygen,5,0.10003969,0
+226,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,f-:N:-1:0,11,0.13551253,-1
+226,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,amide,"1,2,3",0.13551253,-1
+226,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,anionic nitrogen,11,0.13551253,-1
+226,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,aromatic nitrogen,17,0.13551253,-1
+226,255,N-(4)-Acetylsulfamethoxazole (anion),encoded,aromatic oxygen,16,0.13551253,-1
+227,256,"N,N-Dimethylcyclohexylamine",encoded,f-:N:0:0,1,0.1869845,0
+227,256,"N,N-Dimethylcyclohexylamine",encoded,neutral amine,1,0.1869845,0
+228,257,Naphthalene,encoded,f-:C:0:1,2,0.05536692,0
+228,257,Naphthalene,encoded,f-:C:0:1,4,0.05536692,0
+228,257,Naphthalene,encoded,f-:C:0:1,9,0.05536692,0
+229,258,Naproxen (anion),encoded,f-:O:-1:0,12,0.19487154,-1
+229,258,Naproxen (anion),encoded,aryl ether,"1,2",0.19487154,-1
+229,258,Naproxen (anion),encoded,carboxylate,"10,11,12",0.19487154,-1
+230,259,n-Butylamine,encoded,f-:N:0:0,4,0.1612523,0
+230,259,n-Butylamine,encoded,neutral amine,4,0.1612523,0
+231,261,Nitrobenzene,encoded,f-:O:-1:0,8,0.15103438,0
+232,262,Norethindrone,encoded,f-:O:0:0,18,0.12465499,0
+232,262,Norethindrone,encoded,alkyne,"10,11",0.12465499,0
+232,262,Norethindrone,encoded,carbonyl,"17,18",0.12465499,0
+232,262,Norethindrone,encoded,nonaromatic alkene,"15,16",0.12465499,0
+233,263,N-α-Acetyllysine,encoded,f-:O:-1:0,12,0.20465603,-1
+233,263,N-α-Acetyllysine,encoded,amide,"1,2,3",0.20465603,-1
+233,263,N-α-Acetyllysine,encoded,carboxylate,"10,11,12",0.20465603,-1
+233,263,N-α-Acetyllysine,encoded,neutral amine,9,0.20465603,-1
+234,264,N-ϵ-Acetyllysine,encoded,f-:O:-1:0,11,0.22675467,-1
+234,264,N-ϵ-Acetyllysine,encoded,amide,"1,2,3",0.22675467,-1
+234,264,N-ϵ-Acetyllysine,encoded,carboxylate,"9,10,11",0.22675467,-1
+234,264,N-ϵ-Acetyllysine,encoded,neutral amine,12,0.22675467,-1
+235,265,Orotic acid,encoded,f-:O:0:0,7,0.20488293,0
+235,265,Orotic acid,encoded,amide,"2,3,4",0.20488293,0
+235,265,Orotic acid,encoded,amide,"3,4,5",0.20488293,0
+235,265,Orotic acid,encoded,amide,"5,6,7",0.20488293,0
+235,265,Orotic acid,encoded,aromatic nitrogen,2,0.20488293,0
+235,265,Orotic acid,encoded,aromatic nitrogen,5,0.20488293,0
+235,265,Orotic acid,encoded,carboxylic acid,"8,9,10",0.20488293,0
+236,267,o-Xylene,encoded,f-:C:0:1,6,0.06539881,0
+237,269,Pentabromophenol (anion),encoded,f-:O:-1:0,0,0.1624805,-1
+237,269,Pentabromophenol (anion),encoded,phenolate,"0,1",0.1624805,-1
+238,270,Pentachlorophenol (anion),encoded,f-:O:-1:0,0,0.17358339,-1
+238,270,Pentachlorophenol (anion),encoded,phenolate,"0,1",0.17358339,-1
+239,271,Phenol,encoded,f-:O:0:0,6,0.15774022,0
+239,271,Phenol,encoded,phenol,"3,6",0.15774022,0
+240,272,Phenol (anion),encoded,f-:O:-1:0,0,0.25247845,-1
+240,272,Phenol (anion),encoded,phenolate,"0,1",0.25247845,-1
+241,273,Phenylalanine,encoded,f-:O:-1:0,8,0.22267795,-1
+241,273,Phenylalanine,encoded,carboxylate,"6,7,8",0.22267795,-1
+241,273,Phenylalanine,encoded,neutral amine,9,0.22267795,-1
+242,274,Progesterone,encoded,f-:O:0:0,17,0.12622476,0
+242,274,Progesterone,encoded,carbonyl,"1,2",0.12622476,0
+242,274,Progesterone,encoded,carbonyl,"16,17",0.12622476,0
+242,274,Progesterone,encoded,nonaromatic alkene,"14,15",0.12622476,0
+243,275,Proline,encoded,f-:O:-1:0,5,0.23182154,-1
+243,275,Proline,encoded,carboxylate,"3,4,5",0.23182154,-1
+243,275,Proline,encoded,neutral amine,6,0.23182154,-1
+244,276,Propachlor,encoded,f-:Cl:0:0,13,0.19267292,0
+244,276,Propachlor,encoded,amide,"3,10,11",0.19267292,0
+245,277,Propene,encoded,f-:C:0:0,2,0.10775699,0
+245,277,Propene,encoded,nonaromatic alkene,"1,2",0.10775699,0
+246,278,p-Xylene,encoded,f-:C:0:1,1,0.07482554,0
+246,278,p-Xylene,encoded,f-:C:0:1,4,0.07482554,0
+247,279,Pyridine (protonated),encoded,f-:N:1:1,3,0.05910069,1
+247,279,Pyridine (protonated),encoded,aromatic nitrogen,3,0.05910069,1
+248,280,Quinoline,encoded,f-:N:0:1,9,0.18201658,0
+248,280,Quinoline,encoded,aromatic nitrogen,9,0.18201658,0
+249,281,Roxithromycin,encoded,f-:O:0:0,8,0.05832284,0
+249,281,Roxithromycin,encoded,neutral amine,47,0.05832284,0
+250,282,Salicylic acid (anion),encoded,f-:O:-1:0,2,0.21773544,-1
+250,282,Salicylic acid (anion),encoded,carboxylate,"0,1,2",0.21773544,-1
+250,282,Salicylic acid (anion),encoded,phenol,"8,9",0.21773544,-1
+251,283,sec-Butylamine,encoded,f-:N:0:0,4,0.16558373,0
+251,283,sec-Butylamine,encoded,neutral amine,4,0.16558373,0
+252,284,Serine,encoded,f-:O:-1:0,4,0.22512566,-1
+252,284,Serine,encoded,carboxylate,"2,3,4",0.22512566,-1
+252,284,Serine,encoded,neutral amine,5,0.22512566,-1
+253,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,f-:S:0:0,9,0.2887761,0
+253,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,amide,"3,7,8",0.2887761,0
+253,285,"S-ethyl-N,N-dipropylthiocarbamate",encoded,neutral divalent sulfur,9,0.2887761,0
+254,286,Simazine,encoded,f-:Cl:0:0,9,0.13710201,0
+254,286,Simazine,encoded,aromatic nitrogen,4,0.13710201,0
+254,286,Simazine,encoded,aromatic nitrogen,6,0.13710201,0
+254,286,Simazine,encoded,aromatic nitrogen,8,0.13710201,0
+254,286,Simazine,encoded,neutral amine,2,0.13710201,0
+254,286,Simazine,encoded,neutral amine,10,0.13710201,0
+255,287,Spectinomycin,encoded,f-:N:0:0,16,0.1164429,0
+255,287,Spectinomycin,encoded,carbonyl,"3,4",0.1164429,0
+255,287,Spectinomycin,encoded,neutral amine,16,0.1164429,0
+255,287,Spectinomycin,encoded,neutral amine,19,0.1164429,0
+256,288,Spectinomycin (protonated),encoded,f-:O:0:0,18,0.1077072,1
+256,288,Spectinomycin (protonated),encoded,ammonium,6,0.1077072,1
+256,288,Spectinomycin (protonated),encoded,carbonyl,"17,18",0.1077072,1
+256,288,Spectinomycin (protonated),encoded,neutral amine,1,0.1077072,1
+257,289,Sulfamethoxazole,encoded,f-:N:0:1,4,0.09718363,0
+257,289,Sulfamethoxazole,encoded,aromatic nitrogen,4,0.09718363,0
+257,289,Sulfamethoxazole,encoded,aromatic oxygen,5,0.09718363,0
+257,289,Sulfamethoxazole,encoded,neutral amine,16,0.09718363,0
+258,290,Sulfamethoxazole (anion),encoded,f-:N:-1:0,4,0.13358755,-1
+258,290,Sulfamethoxazole (anion),encoded,anionic nitrogen,4,0.13358755,-1
+258,290,Sulfamethoxazole (anion),encoded,aromatic nitrogen,15,0.13358755,-1
+258,290,Sulfamethoxazole (anion),encoded,aromatic oxygen,16,0.13358755,-1
+258,290,Sulfamethoxazole (anion),encoded,neutral amine,12,0.13358755,-1
+259,291,tert-Butylamine,encoded,f-:N:0:0,4,0.1836599,0
+259,291,tert-Butylamine,encoded,neutral amine,4,0.1836599,0
+260,292,Threonine,encoded,f-:O:-1:0,5,0.23801716,-1
+260,292,Threonine,encoded,carboxylate,"3,4,5",0.23801716,-1
+260,292,Threonine,encoded,neutral amine,6,0.23801716,-1
+261,293,Thymidine,encoded,f-:O:0:0,8,0.10640242,0
+261,293,Thymidine,encoded,amide,"3,4,5",0.10640242,0
+261,293,Thymidine,encoded,amide,"4,5,6",0.10640242,0
+261,293,Thymidine,encoded,amide,"6,7,8",0.10640242,0
+261,293,Thymidine,encoded,aromatic nitrogen,3,0.10640242,0
+261,293,Thymidine,encoded,aromatic nitrogen,6,0.10640242,0
+262,294,Thymidine (anion),encoded,f-:O:0:0,16,0.18951017,-1
+262,294,Thymidine (anion),encoded,amide,"3,12,13",0.18951017,-1
+262,294,Thymidine (anion),encoded,amide,"12,13,14",0.18951017,-1
+262,294,Thymidine (anion),encoded,amide,"14,15,16",0.18951017,-1
+262,294,Thymidine (anion),encoded,anionic nitrogen,14,0.18951017,-1
+262,294,Thymidine (anion),encoded,aromatic nitrogen,3,0.18951017,-1
+262,294,Thymidine (anion),encoded,aromatic nitrogen,14,0.18951017,-1
+263,295,Toluene,encoded,f-:C:0:1,1,0.07774611,0
+264,296,Tonalide,encoded,f-:O:0:0,14,0.11927017,0
+264,296,Tonalide,encoded,carbonyl,"13,14",0.11927017,0
+265,297,Tramadol,encoded,f-:N:0:0,1,0.12608185,0
+265,297,Tramadol,encoded,aryl ether,"12,16",0.12608185,0
+265,297,Tramadol,encoded,neutral amine,1,0.12608185,0
+266,298,"trans-1,2-Dithiane-4,5-diol",encoded,f-:S:0:0,5,0.3373444,0
+266,298,"trans-1,2-Dithiane-4,5-diol",encoded,neutral divalent sulfur,4,0.3373444,0
+266,298,"trans-1,2-Dithiane-4,5-diol",encoded,neutral divalent sulfur,5,0.3373444,0
+267,299,"trans-cis-2,6-Nonadienal",encoded,f-:O:0:0,9,0.14675736,0
+267,299,"trans-cis-2,6-Nonadienal",encoded,carbonyl,"8,9",0.14675736,0
+267,299,"trans-cis-2,6-Nonadienal",encoded,nonaromatic alkene,"2,3",0.14675736,0
+267,299,"trans-cis-2,6-Nonadienal",encoded,nonaromatic alkene,"6,7",0.14675736,0
+268,300,Trichloroethene,encoded,f-:Cl:0:0,4,0.31929877,0
+268,300,Trichloroethene,encoded,nonaromatic alkene,"0,1",0.31929877,0
+269,301,Triclosan,encoded,f-:Cl:0:0,6,0.1841401,0
+269,301,Triclosan,encoded,aryl ether,"2,8",0.1841401,0
+269,301,Triclosan,encoded,phenol,"3,7",0.1841401,0
+270,302,Triclosan (anion),encoded,f-:O:-1:0,0,0.18329278,-1
+270,302,Triclosan (anion),encoded,aryl ether,"7,8",0.18329278,-1
+270,302,Triclosan (anion),encoded,phenolate,"0,1",0.18329278,-1
+271,303,Triethylamine,encoded,f-:N:0:0,2,0.2125606,0
+271,303,Triethylamine,encoded,neutral amine,2,0.2125606,0
+272,304,Trimethoprim (monoprotonated),encoded,f-:O:0:0,19,0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,aromatic nitrogen,8,0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,aromatic nitrogen,11,0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,aryl ether,"1,2",0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,aryl ether,"15,16",0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,aryl ether,"18,19",0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,neutral amine,10,0.11770709,1
+272,304,Trimethoprim (monoprotonated),encoded,neutral amine,13,0.11770709,1
+273,305,Trimethoprim (diprotonated),encoded,f-:O:0:0,19,0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,aromatic nitrogen,8,0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,aromatic nitrogen,11,0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,aryl ether,"1,2",0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,aryl ether,"15,16",0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,aryl ether,"18,19",0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,neutral amine,10,0.07713453,2
+273,305,Trimethoprim (diprotonated),encoded,neutral amine,13,0.07713453,2
+274,306,Trimethoprim,encoded,f-:N:0:1,15,0.09307822,0
+274,306,Trimethoprim,encoded,aromatic nitrogen,15,0.09307822,0
+274,306,Trimethoprim,encoded,aromatic nitrogen,17,0.09307822,0
+274,306,Trimethoprim,encoded,aryl ether,"1,2",0.09307822,0
+274,306,Trimethoprim,encoded,aryl ether,"6,10",0.09307822,0
+274,306,Trimethoprim,encoded,aryl ether,"7,8",0.09307822,0
+274,306,Trimethoprim,encoded,neutral amine,19,0.09307822,0
+274,306,Trimethoprim,encoded,neutral amine,20,0.09307822,0
+275,307,Trimethylamine,encoded,f-:N:0:0,1,0.26741022,0
+275,307,Trimethylamine,encoded,neutral amine,1,0.26741022,0
+276,309,Tylosin (protonated),encoded,f-:O:0:0,25,0.05211839,1
+276,309,Tylosin (protonated),encoded,ammonium,30,0.05211839,1
+276,309,Tylosin (protonated),encoded,carbonyl,"37,38",0.05211839,1
+276,309,Tylosin (protonated),encoded,carbonyl,"42,43",0.05211839,1
+276,309,Tylosin (protonated),encoded,nonaromatic alkene,"44,45",0.05211839,1
+276,309,Tylosin (protonated),encoded,nonaromatic alkene,"46,48",0.05211839,1
+277,310,Tylosine,encoded,f-:N:0:0,41,0.07686944,0
+277,310,Tylosine,encoded,carbonyl,"8,9",0.07686944,0
+277,310,Tylosine,encoded,carbonyl,"46,47",0.07686944,0
+277,310,Tylosine,encoded,neutral amine,41,0.07686944,0
+277,310,Tylosine,encoded,nonaromatic alkene,"4,5",0.07686944,0
+277,310,Tylosine,encoded,nonaromatic alkene,"6,7",0.07686944,0
+278,311,Valine,encoded,f-:O:-1:0,6,0.23771322,-1
+278,311,Valine,encoded,carboxylate,"4,5,6",0.23771322,-1
+278,311,Valine,encoded,neutral amine,7,0.23771322,-1
+279,312,Vinyl acetate,encoded,f-:O:0:0,2,0.19395545,0
+279,312,Vinyl acetate,encoded,nonaromatic alkene,"4,5",0.19395545,0
+280,313,Vinyl bromide,encoded,f-:Br:0:0,2,0.4702595,0
+280,313,Vinyl bromide,encoded,nonaromatic alkene,"0,1",0.4702595,0
+281,314,Vinyl chloride,encoded,f-:Cl:0:0,2,0.48155132,0
+281,314,Vinyl chloride,encoded,nonaromatic alkene,"0,1",0.48155132,0
+282,315,Vinyl phosphonic acid,encoded,f-:P:0:0,2,0.27240467,0
+282,315,Vinyl phosphonic acid,encoded,nonaromatic alkene,"0,1",0.27240467,0
+283,316,Vinyl phosphonic acid (monoanion),encoded,f-:P:0:0,2,0.30969435,-1
+283,316,Vinyl phosphonic acid (monoanion),encoded,nonaromatic alkene,"0,1",0.30969435,-1
+284,317,Vinyl phosphonic acid (dianion),encoded,f-:P:0:0,2,0.4201986,-2
+284,317,Vinyl phosphonic acid (dianion),encoded,nonaromatic alkene,"0,1",0.4201986,-2
+285,318,Vinylsulfonate ion (anion),encoded,f-:S:0:0,2,0.26846302,-1
+285,318,Vinylsulfonate ion (anion),encoded,nonaromatic alkene,"0,1",0.26846302,-1
+286,320,Creatinine,encoded,f-:O:0:0,4,0.21452518,0
+286,320,Creatinine,encoded,amide,"3,4,5",0.21452518,0
+287,321,Ciprofloxacin (protonated),encoded,f-:O:0:0,0,0.13546573,1
+287,321,Ciprofloxacin (protonated),encoded,ammonium,15,0.13546573,1
+287,321,Ciprofloxacin (protonated),encoded,aromatic nitrogen,5,0.13546573,1
+287,321,Ciprofloxacin (protonated),encoded,carbonyl,"22,23",0.13546573,1
+287,321,Ciprofloxacin (protonated),encoded,carboxylic acid,"0,1,2",0.13546573,1
+287,321,Ciprofloxacin (protonated),encoded,neutral amine,12,0.13546573,1
+288,323,N-nitrosodiethylamine,encoded,f-:N:0:0,3,0.17307736,0
+289,324,N-nitrosodi-n-propylamine,encoded,f-:N:0:0,4,0.1512717,0
+290,325,N-nitrosopyrrolidine,encoded,f-:O:0:0,0,0.21339928,0
+291,326,Caffeine,encoded,f-:O:0:0,3,0.10939267,0
+291,326,Caffeine,encoded,amide,"1,2,3",0.10939267,0
+291,326,Caffeine,encoded,amide,"1,12,13",0.10939267,0
+291,326,Caffeine,encoded,amide,"10,12,13",0.10939267,0
+291,326,Caffeine,encoded,aromatic nitrogen,1,0.10939267,0
+291,326,Caffeine,encoded,aromatic nitrogen,6,0.10939267,0
+291,326,Caffeine,encoded,aromatic nitrogen,8,0.10939267,0
+291,326,Caffeine,encoded,aromatic nitrogen,10,0.10939267,0
+292,327,Lovastatin,encoded,f-:O:0:0,5,0.08462817,0
+292,327,Lovastatin,encoded,nonaromatic alkene,"13,14",0.08462817,0
+293,328,Simvastatin,encoded,f-:O:0:0,6,0.07561811,0
+293,328,Simvastatin,encoded,nonaromatic alkene,"14,15",0.07561811,0
+294,329,sulfamethazine,encoded,f-:N:0:1,6,0.10700979,0
+294,329,sulfamethazine,encoded,aromatic nitrogen,4,0.10700979,0
+294,329,sulfamethazine,encoded,aromatic nitrogen,6,0.10700979,0
+294,329,sulfamethazine,encoded,neutral amine,17,0.10700979,0
+295,330,metformin,encoded,f-:N:0:0,7,0.16847432,0
+296,331,"N,N'-Diethyltoluamide",encoded,f-:O:0:0,6,0.12732598,0
+296,331,"N,N'-Diethyltoluamide",encoded,amide,"2,5,6",0.12732598,0
+297,332,atrazine,encoded,f-:Cl:0:0,9,0.1326409,0
+297,332,atrazine,encoded,aromatic nitrogen,4,0.1326409,0
+297,332,atrazine,encoded,aromatic nitrogen,6,0.1326409,0
+297,332,atrazine,encoded,aromatic nitrogen,8,0.1326409,0
+297,332,atrazine,encoded,neutral amine,2,0.1326409,0
+297,332,atrazine,encoded,neutral amine,10,0.1326409,0
+298,334,unsymmetrical dimethylhydrazine (protonated),encoded,f-:N:0:0,3,0.21002197,1
+298,334,unsymmetrical dimethylhydrazine (protonated),encoded,ammonium,1,0.21002197,1
+299,335,unsymmetrical dimethylhydrazine,encoded,f-:N:0:0,1,0.2270826,0
+300,336,daminozide,encoded,f-:N:0:0,1,0.16147263,0
+300,336,daminozide,encoded,amide,"3,4,5",0.16147263,0
+300,336,daminozide,encoded,carboxylic acid,"8,9,10",0.16147263,0
+301,337,3-chloromethylparaben (anion),encoded,f-:Cl:0:0,10,0.19584793,-1
+301,337,3-chloromethylparaben (anion),encoded,phenolate,"7,8",0.19584793,-1
+302,338,3-bromomethylparaben (anion),encoded,f-:Br:0:0,10,0.19698696,-1
+302,338,3-bromomethylparaben (anion),encoded,phenolate,"7,8",0.19698696,-1
+303,340,3-chloro-5-bromomethylparaben,encoded,f-:Br:0:0,11,0.22323717,0
+303,340,3-chloro-5-bromomethylparaben,encoded,phenol,"8,9",0.22323717,0
+304,341,"3,5-dibromomethylparaben",encoded,f-:Br:0:0,10,0.22068787,0
+304,341,"3,5-dibromomethylparaben",encoded,phenol,"7,11",0.22068787,0
+305,342,styrene,encoded,f-:C:0:1,5,0.06776098,0
+305,342,styrene,encoded,nonaromatic alkene,"0,1",0.06776098,0
+306,343,primidone,encoded,f-:O:0:0,10,0.10205178,0
+306,343,primidone,encoded,amide,"9,10,11",0.10205178,0
+306,343,primidone,encoded,amide,"13,14,15",0.10205178,0
+307,345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,encoded,f-:S:0:0,4,0.27667764,0
+307,345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,encoded,neutral divalent sulfur,4,0.27667764,0
+308,346,"1,2,3-triazole",encoded,f-:N:0:1,1,0.22893281,0
+308,346,"1,2,3-triazole",encoded,aromatic nitrogen,1,0.22893281,0
+308,346,"1,2,3-triazole",encoded,aromatic nitrogen,2,0.22893281,0
+308,346,"1,2,3-triazole",encoded,aromatic nitrogen,3,0.22893281,0
+309,347,"1,2,3-triazole (monoanion)",encoded,f-:N:-1:1,3,0.22536023,-1
+309,347,"1,2,3-triazole (monoanion)",encoded,anionic nitrogen,3,0.22536023,-1
+309,347,"1,2,3-triazole (monoanion)",encoded,aromatic nitrogen,2,0.22536023,-1
+309,347,"1,2,3-triazole (monoanion)",encoded,aromatic nitrogen,3,0.22536023,-1
+309,347,"1,2,3-triazole (monoanion)",encoded,aromatic nitrogen,4,0.22536023,-1
+310,348,"1,2-isothiazole",encoded,f-:S:0:1,2,0.5446293,0
+310,348,"1,2-isothiazole",encoded,aromatic nitrogen,3,0.5446293,0
+310,348,"1,2-isothiazole",encoded,aromatic sulfur,2,0.5446293,0
+311,349,"1,2-isoxazole",encoded,f-:N:0:1,3,0.2925622,0
+311,349,"1,2-isoxazole",encoded,aromatic nitrogen,3,0.2925622,0
+311,349,"1,2-isoxazole",encoded,aromatic oxygen,2,0.2925622,0
+312,350,"1,3-benzothiazole",encoded,f-:S:0:1,8,0.3537441,0
+312,350,"1,3-benzothiazole",encoded,aromatic nitrogen,6,0.3537441,0
+312,350,"1,3-benzothiazole",encoded,aromatic sulfur,8,0.3537441,0
+313,351,"1,3-benzoxazole",encoded,f-:N:0:1,6,0.16058713,0
+313,351,"1,3-benzoxazole",encoded,aromatic nitrogen,6,0.16058713,0
+313,351,"1,3-benzoxazole",encoded,aromatic oxygen,8,0.16058713,0
+314,352,1-benzofuran,encoded,f-:O:0:1,8,0.10327696,0
+314,352,1-benzofuran,encoded,aromatic oxygen,8,0.10327696,0
+315,353,1-benzothiophene,encoded,f-:S:0:1,8,0.35965097,0
+315,353,1-benzothiophene,encoded,aromatic sulfur,8,0.35965097,0
+316,354,2-methyloxazole,encoded,f-:N:0:1,2,0.17271715,0
+316,354,2-methyloxazole,encoded,aromatic nitrogen,2,0.17271715,0
+316,354,2-methyloxazole,encoded,aromatic oxygen,5,0.17271715,0
+317,355,2-methyloxazole-4-carboxamide,encoded,f-:O:0:0,7,0.20168912,0
+317,355,2-methyloxazole-4-carboxamide,encoded,amide,"6,7,8",0.20168912,0
+317,355,2-methyloxazole-4-carboxamide,encoded,aromatic nitrogen,2,0.20168912,0
+317,355,2-methyloxazole-4-carboxamide,encoded,aromatic oxygen,5,0.20168912,0
+318,356,2-methyloxazoline,encoded,f-:N:0:0,2,0.17465518,0
+319,357,2-methylthiazole,encoded,f-:S:0:1,5,0.3601046,0
+319,357,2-methylthiazole,encoded,aromatic nitrogen,2,0.3601046,0
+319,357,2-methylthiazole,encoded,aromatic sulfur,5,0.3601046,0
+320,358,2-methylthiazole-4-carboxamide,encoded,f-:S:0:1,5,0.28111115,0
+320,358,2-methylthiazole-4-carboxamide,encoded,amide,"6,7,8",0.28111115,0
+320,358,2-methylthiazole-4-carboxamide,encoded,aromatic nitrogen,2,0.28111115,0
+320,358,2-methylthiazole-4-carboxamide,encoded,aromatic sulfur,5,0.28111115,0
+321,359,2-methylthiazoline,encoded,f-:S:0:0,5,0.475641,0
+321,359,2-methylthiazoline,encoded,neutral divalent sulfur,5,0.475641,0
+322,360,"3,3'-dithiodipropionic acid (dianion)",encoded,f-:O:0:0,0,0.1295983,-2
+322,360,"3,3'-dithiodipropionic acid (dianion)",encoded,carboxylate,"0,1,2",0.1295983,-2
+322,360,"3,3'-dithiodipropionic acid (dianion)",encoded,carboxylate,"9,10,11",0.1295983,-2
+322,360,"3,3'-dithiodipropionic acid (dianion)",encoded,neutral divalent sulfur,5,0.1295983,-2
+322,360,"3,3'-dithiodipropionic acid (dianion)",encoded,neutral divalent sulfur,6,0.1295983,-2
+323,361,4-oxazolecarboxaldehyde,encoded,f-:O:0:0,6,0.25682122,0
+323,361,4-oxazolecarboxaldehyde,encoded,aromatic nitrogen,2,0.25682122,0
+323,361,4-oxazolecarboxaldehyde,encoded,aromatic oxygen,4,0.25682122,0
+323,361,4-oxazolecarboxaldehyde,encoded,carbonyl,"5,6",0.25682122,0
+324,364,aldicarb,encoded,f-:S:0:0,10,0.41086733,0
+324,364,aldicarb,encoded,amide,"6,7,8",0.41086733,0
+324,364,aldicarb,encoded,neutral divalent sulfur,10,0.41086733,0
+325,365,benzimidazole,encoded,f-:N:0:1,8,0.17267647,0
+325,365,benzimidazole,encoded,aromatic nitrogen,6,0.17267647,0
+325,365,benzimidazole,encoded,aromatic nitrogen,8,0.17267647,0
+326,366,benzotriazole (monoanion),encoded,f-:N:0:1,4,0.16064928,-1
+326,366,benzotriazole (monoanion),encoded,f-:N:0:1,6,0.16064928,-1
+326,366,benzotriazole (monoanion),encoded,anionic nitrogen,5,0.16064928,-1
+326,366,benzotriazole (monoanion),encoded,aromatic nitrogen,4,0.16064928,-1
+326,366,benzotriazole (monoanion),encoded,aromatic nitrogen,5,0.16064928,-1
+326,366,benzotriazole (monoanion),encoded,aromatic nitrogen,6,0.16064928,-1
+327,367,dimethyl sulfide,encoded,f-:S:0:0,1,0.6575725,0
+327,367,dimethyl sulfide,encoded,neutral divalent sulfur,1,0.6575725,0
+328,368,dipheynyl sulfide,encoded,f-:S:0:0,6,0.3857186,0
+328,368,dipheynyl sulfide,encoded,neutral divalent sulfur,6,0.3857186,0
+329,369,furan,encoded,f-:O:0:1,2,0.12027091,0
+329,369,furan,encoded,aromatic oxygen,2,0.12027091,0
+330,370,furfuryl-methyl-sulfide,encoded,f-:S:0:0,1,0.41975707,0
+330,370,furfuryl-methyl-sulfide,encoded,aromatic oxygen,7,0.41975707,0
+330,370,furfuryl-methyl-sulfide,encoded,neutral divalent sulfur,1,0.41975707,0
+331,371,imidazole,encoded,f-:N:0:1,2,0.24294078,0
+331,371,imidazole,encoded,aromatic nitrogen,2,0.24294078,0
+331,371,imidazole,encoded,aromatic nitrogen,4,0.24294078,0
+332,372,indole,encoded,f-:N:0:1,8,0.07887106,0
+332,372,indole,encoded,aromatic nitrogen,8,0.07887106,0
+333,373,irgarol,encoded,f-:S:0:0,15,0.26771367,0
+333,373,irgarol,encoded,aromatic nitrogen,6,0.26771367,0
+333,373,irgarol,encoded,aromatic nitrogen,8,0.26771367,0
+333,373,irgarol,encoded,aromatic nitrogen,10,0.26771367,0
+333,373,irgarol,encoded,neutral amine,4,0.26771367,0
+333,373,irgarol,encoded,neutral amine,11,0.26771367,0
+333,373,irgarol,encoded,neutral divalent sulfur,15,0.26771367,0
+334,374,Methomyl,encoded,f-:S:0:0,8,0.3705458,0
+334,374,Methomyl,encoded,amide,"4,5,6",0.3705458,0
+334,374,Methomyl,encoded,neutral divalent sulfur,8,0.3705458,0
+335,376,oxazole,encoded,f-:N:0:1,4,0.25375918,0
+335,376,oxazole,encoded,aromatic nitrogen,4,0.25375918,0
+335,376,oxazole,encoded,aromatic oxygen,2,0.25375918,0
+336,377,oxazole-4-carboxamide,encoded,f-:O:0:0,6,0.24172829,0
+336,377,oxazole-4-carboxamide,encoded,amide,"5,6,7",0.24172829,0
+336,377,oxazole-4-carboxamide,encoded,aromatic nitrogen,2,0.24172829,0
+336,377,oxazole-4-carboxamide,encoded,aromatic oxygen,4,0.24172829,0
+337,378,pyrazole,encoded,f-:N:0:1,3,0.24585772,0
+337,378,pyrazole,encoded,aromatic nitrogen,2,0.24585772,0
+337,378,pyrazole,encoded,aromatic nitrogen,3,0.24585772,0
+338,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,f-:S:0:0,6,0.17286338,0
+338,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,amide,"1,2,3",0.17286338,0
+338,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,amide,"11,12,14",0.17286338,0
+338,379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,encoded,neutral divalent sulfur,6,0.17286338,0
+339,380,tert-butyl thiol,encoded,f-:S:0:0,4,0.578239,0
+339,380,tert-butyl thiol,encoded,neutral divalent sulfur,4,0.578239,0
+340,381,tetrahydrothiophene,encoded,f-:S:0:0,3,0.6091705,0
+340,381,tetrahydrothiophene,encoded,neutral divalent sulfur,3,0.6091705,0
+341,382,tetrazole,encoded,f-:N:0:1,4,0.27990642,0
+341,382,tetrazole,encoded,aromatic nitrogen,1,0.27990642,0
+341,382,tetrazole,encoded,aromatic nitrogen,2,0.27990642,0
+341,382,tetrazole,encoded,aromatic nitrogen,3,0.27990642,0
+341,382,tetrazole,encoded,aromatic nitrogen,4,0.27990642,0
+342,383,thiazole,encoded,f-:S:0:1,2,0.44067603,0
+342,383,thiazole,encoded,aromatic nitrogen,4,0.44067603,0
+342,383,thiazole,encoded,aromatic sulfur,2,0.44067603,0
+343,384,thiazole-4-carboxaldehyde,encoded,f-:S:0:1,4,0.31683582,0
+343,384,thiazole-4-carboxaldehyde,encoded,aromatic nitrogen,2,0.31683582,0
+343,384,thiazole-4-carboxaldehyde,encoded,aromatic sulfur,4,0.31683582,0
+343,384,thiazole-4-carboxaldehyde,encoded,carbonyl,"5,6",0.31683582,0
+344,386,thioacetate,encoded,f-:S:-1:0,3,0.68882614,-1
+344,386,thioacetate,encoded,carbonyl,"1,2",0.68882614,-1
+344,386,thioacetate,encoded,thiolate,3,0.68882614,-1
+345,387,thiophene,encoded,f-:S:0:1,2,0.4518641,0
+345,387,thiophene,encoded,aromatic sulfur,2,0.4518641,0
+346,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,f-:S:0:0,4,0.29951224,0
+346,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,neutral divalent sulfur,4,0.29951224,0
+346,388,"trans-4,5-dihydroxy-1,2-dithiane",encoded,neutral divalent sulfur,5,0.29951224,0
+347,389,1-acetyl-1-cyclohexane,encoded,f-:O:0:0,2,0.15944865,0
+347,389,1-acetyl-1-cyclohexane,encoded,carbonyl,"1,2",0.15944865,0
+347,389,1-acetyl-1-cyclohexane,encoded,nonaromatic alkene,"3,4",0.15944865,0
+348,390,2-cyclopenten-1-one,encoded,f-:O:0:0,3,0.27600747,0
+348,390,2-cyclopenten-1-one,encoded,carbonyl,"2,3",0.27600747,0
+348,390,2-cyclopenten-1-one,encoded,nonaromatic alkene,"4,5",0.27600747,0
+349,391,2-ethylnylbenzaldehyde,encoded,f-:O:0:0,9,0.16761515,0
+349,391,2-ethylnylbenzaldehyde,encoded,alkyne,"0,1",0.16761515,0
+349,391,2-ethylnylbenzaldehyde,encoded,carbonyl,"8,9",0.16761515,0
+350,392,3-buten-1-ol,encoded,f-:O:0:0,4,0.13280362,0
+350,392,3-buten-1-ol,encoded,nonaromatic alkene,"0,1",0.13280362,0
+351,393,3-buten-2-ol,encoded,f-:O:0:0,4,0.15181056,0
+351,393,3-buten-2-ol,encoded,nonaromatic alkene,"2,3",0.15181056,0
+352,394,3-butyn-1-ol,encoded,f-:O:0:0,4,0.1517477,0
+352,394,3-butyn-1-ol,encoded,alkyne,"0,1",0.1517477,0
+353,395,3-butynoic acid,encoded,f-:O:0:0,4,0.20630112,0
+353,395,3-butynoic acid,encoded,alkyne,"0,1",0.20630112,0
+353,395,3-butynoic acid,encoded,carboxylic acid,"3,4,5",0.20630112,0
+354,396,3-butynoic acid (monoanion),encoded,f-:O:-1:0,5,0.25284603,-1
+354,396,3-butynoic acid (monoanion),encoded,alkyne,"0,1",0.25284603,-1
+354,396,3-butynoic acid (monoanion),encoded,carboxylate,"3,4,5",0.25284603,-1
+355,397,"4-cyclopentene-1,3-dione",encoded,f-:O:0:0,2,0.22169451,0
+355,397,"4-cyclopentene-1,3-dione",encoded,f-:O:0:0,6,0.22169451,0
+355,397,"4-cyclopentene-1,3-dione",encoded,carbonyl,"1,2",0.22169451,0
+355,397,"4-cyclopentene-1,3-dione",encoded,carbonyl,"5,6",0.22169451,0
+355,397,"4-cyclopentene-1,3-dione",encoded,nonaromatic alkene,"3,4",0.22169451,0
+356,398,Cinnamate,encoded,f-:O:-1:0,10,0.25055692,-1
+356,398,Cinnamate,encoded,carboxylate,"8,9,10",0.25055692,-1
+356,398,Cinnamate,encoded,nonaromatic alkene,"6,7",0.25055692,-1
+357,399,"cis-1,4-dichloro-2-butene",encoded,f-:Cl:0:0,4,0.264025,0
+357,399,"cis-1,4-dichloro-2-butene",encoded,f-:Cl:0:0,5,0.264025,0
+357,399,"cis-1,4-dichloro-2-butene",encoded,nonaromatic alkene,"1,2",0.264025,0
+358,400,"cis-2-buten-1,4-dial",encoded,f-:O:0:0,3,0.2120905,0
+358,400,"cis-2-buten-1,4-dial",encoded,f-:O:0:0,5,0.2120905,0
+358,400,"cis-2-buten-1,4-dial",encoded,carbonyl,"2,3",0.2120905,0
+358,400,"cis-2-buten-1,4-dial",encoded,carbonyl,"4,5",0.2120905,0
+358,400,"cis-2-buten-1,4-dial",encoded,nonaromatic alkene,"0,1",0.2120905,0
+359,401,"cis-2-buten-1,4-diol",encoded,f-:O:0:0,5,0.11693703,0
+359,401,"cis-2-buten-1,4-diol",encoded,nonaromatic alkene,"1,2",0.11693703,0
+360,402,fumaric acid (monoanion),encoded,f-:O:0:0,0,0.263339,-1
+360,402,fumaric acid (monoanion),encoded,carboxylate,"0,1,2",0.263339,-1
+360,402,fumaric acid (monoanion),encoded,carboxylic acid,"5,6,7",0.263339,-1
+360,402,fumaric acid (monoanion),encoded,nonaromatic alkene,"3,4",0.263339,-1
+361,403,maleic acid (monoanion),encoded,f-:O:-1:0,2,0.25655845,-1
+361,403,maleic acid (monoanion),encoded,carboxylate,"0,1,2",0.25655845,-1
+361,403,maleic acid (monoanion),encoded,carboxylic acid,"5,6,7",0.25655845,-1
+361,403,maleic acid (monoanion),encoded,nonaromatic alkene,"3,4",0.25655845,-1
+362,404,sorbic alcohol,encoded,f-:O:0:0,6,0.07623134,0
+362,404,sorbic alcohol,encoded,nonaromatic alkene,"1,2",0.07623134,0
+362,404,sorbic alcohol,encoded,nonaromatic alkene,"3,4",0.07623134,0
+363,405,sorbic aldehyde,encoded,f-:O:0:0,6,0.2006627,0
+363,405,sorbic aldehyde,encoded,carbonyl,"5,6",0.2006627,0
+363,405,sorbic aldehyde,encoded,nonaromatic alkene,"1,2",0.2006627,0
+363,405,sorbic aldehyde,encoded,nonaromatic alkene,"3,4",0.2006627,0
+364,406,"trans,trans-muconic acid",encoded,f-:O:0:0,3,0.17669939,0
+364,406,"trans,trans-muconic acid",encoded,carboxylic acid,"2,3,4",0.17669939,0
+364,406,"trans,trans-muconic acid",encoded,carboxylic acid,"7,8,9",0.17669939,0
+364,406,"trans,trans-muconic acid",encoded,nonaromatic alkene,"0,1",0.17669939,0
+364,406,"trans,trans-muconic acid",encoded,nonaromatic alkene,"5,6",0.17669939,0
+365,407,"trans,trans-muconic acid (monoanion)",encoded,f-:O:0:0,0,0.25011316,-1
+365,407,"trans,trans-muconic acid (monoanion)",encoded,carboxylate,"0,1,2",0.25011316,-1
+365,407,"trans,trans-muconic acid (monoanion)",encoded,carboxylic acid,"7,8,9",0.25011316,-1
+365,407,"trans,trans-muconic acid (monoanion)",encoded,nonaromatic alkene,"3,4",0.25011316,-1
+365,407,"trans,trans-muconic acid (monoanion)",encoded,nonaromatic alkene,"5,6",0.25011316,-1
+366,408,"trans,trans-muconic acid (dianion)",encoded,f-:O:0:0,0,0.16216405,-2
+366,408,"trans,trans-muconic acid (dianion)",encoded,carboxylate,"0,1,2",0.16216405,-2
+366,408,"trans,trans-muconic acid (dianion)",encoded,carboxylate,"7,8,9",0.16216405,-2
+366,408,"trans,trans-muconic acid (dianion)",encoded,nonaromatic alkene,"3,4",0.16216405,-2
+366,408,"trans,trans-muconic acid (dianion)",encoded,nonaromatic alkene,"5,6",0.16216405,-2
+367,409,"trans-2-buten-1,4-dial",encoded,f-:O:0:0,3,0.2263014,0
+367,409,"trans-2-buten-1,4-dial",encoded,f-:O:0:0,5,0.2263014,0
+367,409,"trans-2-buten-1,4-dial",encoded,carbonyl,"2,3",0.2263014,0
+367,409,"trans-2-buten-1,4-dial",encoded,carbonyl,"4,5",0.2263014,0
+367,409,"trans-2-buten-1,4-dial",encoded,nonaromatic alkene,"0,1",0.2263014,0
+368,410,trans-2-methyl-2-butenal,encoded,f-:O:0:0,5,0.20656452,0
+368,410,trans-2-methyl-2-butenal,encoded,carbonyl,"4,5",0.20656452,0
+368,410,trans-2-methyl-2-butenal,encoded,nonaromatic alkene,"1,2",0.20656452,0
+369,411,trans-2-pentanal,encoded,f-:O:0:0,5,0.22727518,0
+369,411,trans-2-pentanal,encoded,carbonyl,"4,5",0.22727518,0
+369,411,trans-2-pentanal,encoded,nonaromatic alkene,"2,3",0.22727518,0
+370,412,Acetaminophen,encoded,f-:O:0:0,2,0.11236948,0
+370,412,Acetaminophen,encoded,amide,"1,2,3",0.11236948,0
+370,412,Acetaminophen,encoded,phenol,"7,10",0.11236948,0
+371,413,Acetaminophen (anion),encoded,f-:O:-1:0,8,0.21404275,-1
+371,413,Acetaminophen (anion),encoded,amide,"1,2,3",0.21404275,-1
+371,413,Acetaminophen (anion),encoded,phenolate,"7,8",0.21404275,-1
+372,414,"2,4-dichlorophenol",encoded,f-:Cl:0:0,5,0.24613275,0
+372,414,"2,4-dichlorophenol",encoded,phenol,"0,1",0.24613275,0
+373,415,"2,4-dichlorophenol (anion)",encoded,f-:O:-1:0,0,0.20800877,-1
+373,415,"2,4-dichlorophenol (anion)",encoded,phenolate,"0,1",0.20800877,-1
+374,416,"2,4,6-trichlorophenol",encoded,f-:Cl:0:0,6,0.22936271,0
+374,416,"2,4,6-trichlorophenol",encoded,phenol,"0,1",0.22936271,0
+375,417,"2,4,6-trichlorophenol (anion)",encoded,f-:O:-1:0,0,0.19183977,-1
+375,417,"2,4,6-trichlorophenol (anion)",encoded,phenolate,"0,1",0.19183977,-1
+376,418,4-chloroguaiacol,encoded,f-:Cl:0:0,5,0.23786056,0
+376,418,4-chloroguaiacol,encoded,aryl ether,"1,2",0.23786056,0
+376,418,4-chloroguaiacol,encoded,phenol,"8,9",0.23786056,0
+377,420,tetrachlorocatechol (anion),encoded,f-:O:-1:0,0,0.178534,-1
+377,420,tetrachlorocatechol (anion),encoded,phenol,"4,5",0.178534,-1
+377,420,tetrachlorocatechol (anion),encoded,phenolate,"0,1",0.178534,-1
+378,421,tetrachlorocatechol,encoded,f-:Cl:0:0,7,0.19627656,0
+378,421,tetrachlorocatechol,encoded,f-:Cl:0:0,11,0.19627656,0
+378,421,tetrachlorocatechol,encoded,phenol,"0,1",0.19627656,0
+378,421,tetrachlorocatechol,encoded,phenol,"4,5",0.19627656,0
+379,422,"2,3,4,6-tetrachlorophenol",encoded,f-:Cl:0:0,6,0.19659777,0
+379,422,"2,3,4,6-tetrachlorophenol",encoded,phenol,"2,9",0.19659777,0
+380,423,"2,3,4,6-tetrachlorophenol (anion)",encoded,f-:O:-1:0,0,0.18200901,-1
+380,423,"2,3,4,6-tetrachlorophenol (anion)",encoded,phenolate,"0,1",0.18200901,-1
+381,424,2-propanol,encoded,f-:O:0:0,2,0.19621383,0
+382,425,1-naphthol,encoded,f-:O:0:0,10,0.08750025,0
+382,425,1-naphthol,encoded,phenol,"9,10",0.08750025,0
+383,426,1-naphthol (anion),encoded,f-:O:-1:0,0,0.18042989,-1
+383,426,1-naphthol (anion),encoded,phenolate,"0,1",0.18042989,-1
+384,427,1-propanol,encoded,f-:O:0:0,3,0.1735372,0
+385,428,acetochlor,encoded,f-:Cl:0:0,16,0.08999147,0
+385,428,acetochlor,encoded,amide,"8,13,14",0.08999147,0
+386,429,acetone oxime,encoded,f-:N:0:0,2,0.19848505,0
+387,430,Allyl alcohol,encoded,f-:O:0:0,3,0.17103882,0
+387,430,Allyl alcohol,encoded,nonaromatic alkene,"0,1",0.17103882,0
+388,431,Allylbenzene,encoded,f-:C:0:1,6,0.05669666,0
+388,431,Allylbenzene,encoded,nonaromatic alkene,"0,1",0.05669666,0
+389,1030,"2,5-dimethylfuran",encoded,f-:C:0:1,1,0.08521491,0
+389,1030,"2,5-dimethylfuran",encoded,f-:C:0:1,4,0.08521491,0
+389,1030,"2,5-dimethylfuran",encoded,aromatic oxygen,5,0.08521491,0
+390,1037,"furan-3,4-diyldimethanol",encoded,f-:O:0:0,8,0.10104064,0
+390,1037,"furan-3,4-diyldimethanol",encoded,aromatic oxygen,4,0.10104064,0
+391,1040,furfuryl alcohol,encoded,f-:O:0:0,6,0.0989912,0
+391,1040,furfuryl alcohol,encoded,aromatic oxygen,2,0.0989912,0
+392,1049,isoprene,encoded,f-:C:0:0,2,0.09036637,0
+392,1049,isoprene,encoded,nonaromatic alkene,"1,2",0.09036637,0
+392,1049,isoprene,encoded,nonaromatic alkene,"3,4",0.09036637,0
+393,1057,methacrolein,encoded,f-:O:0:0,4,0.24721827,0
+393,1057,methacrolein,encoded,carbonyl,"3,4",0.24721827,0
+393,1057,methacrolein,encoded,nonaromatic alkene,"1,2",0.24721827,0
+394,1066,methyl vinyl ketone,encoded,f-:O:0:0,2,0.25355434,0
+394,1066,methyl vinyl ketone,encoded,carbonyl,"1,2",0.25355434,0
+394,1066,methyl vinyl ketone,encoded,nonaromatic alkene,"3,4",0.25355434,0
+395,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,f-:Cl:0:0,6,0.18759154,0
+395,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,nonaromatic alkene,"0,1",0.18759154,0
+395,1072,"1,1,2,4,4-pentachloro-1,3-butadiene",encoded,nonaromatic alkene,"4,5",0.18759154,0
+396,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,f-:Cl:0:0,6,0.21575579,0
+396,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,nonaromatic alkene,"0,1",0.21575579,0
+396,1083,"1,1,2,3-tetrachloro-1,3-butadiene",encoded,nonaromatic alkene,"2,3",0.21575579,0
+397,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,f-:Cl:0:0,7,0.20016946,0
+397,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,nonaromatic alkene,"0,1",0.20016946,0
+397,1084,"1,1,4,4-tetrachloro-1,3-butadiene",encoded,nonaromatic alkene,"4,5",0.20016946,0
+398,1103,tamoxifen (+1),encoded,f-:C:0:0,2,0.03974595,1
+398,1103,tamoxifen (+1),encoded,ammonium,19,0.03974595,1
+398,1103,tamoxifen (+1),encoded,aryl ether,"13,16",0.03974595,1
+398,1103,tamoxifen (+1),encoded,nonaromatic alkene,"2,3",0.03974595,1
+399,1104,toremifene (+1),encoded,f-:Cl:0:0,16,0.13082594,1
+399,1104,toremifene (+1),encoded,ammonium,1,0.13082594,1
+399,1104,toremifene (+1),encoded,aryl ether,"5,6",0.13082594,1
+399,1104,toremifene (+1),encoded,nonaromatic alkene,"12,13",0.13082594,1
+400,1112,1-ethinyl-1-cyclohexanol,encoded,f-:O:0:0,8,0.09175787,0
+400,1112,1-ethinyl-1-cyclohexanol,encoded,alkyne,"0,1",0.09175787,0
+401,1119,levofloxacin (-1),encoded,f-:O:-1:0,25,0.18921249,-1
+401,1119,levofloxacin (-1),encoded,aromatic nitrogen,6,0.18921249,-1
+401,1119,levofloxacin (-1),encoded,aryl ether,"3,4",0.18921249,-1
+401,1119,levofloxacin (-1),encoded,carbonyl,"9,10",0.18921249,-1
+401,1119,levofloxacin (-1),encoded,carboxylate,"23,24,25",0.18921249,-1
+401,1119,levofloxacin (-1),encoded,neutral amine,15,0.18921249,-1
+401,1119,levofloxacin (-1),encoded,neutral amine,18,0.18921249,-1
+402,1121,levofloxacin (+1),encoded,f-:O:0:0,24,0.13074932,1
+402,1121,levofloxacin (+1),encoded,ammonium,18,0.13074932,1
+402,1121,levofloxacin (+1),encoded,aromatic nitrogen,6,0.13074932,1
+402,1121,levofloxacin (+1),encoded,aryl ether,"3,4",0.13074932,1
+402,1121,levofloxacin (+1),encoded,carbonyl,"9,10",0.13074932,1
+402,1121,levofloxacin (+1),encoded,carboxylic acid,"23,24,25",0.13074932,1
+402,1121,levofloxacin (+1),encoded,neutral amine,15,0.13074932,1
+403,1122,norfloxacin (-1),encoded,f-:O:0:0,21,0.18852922,-1
+403,1122,norfloxacin (-1),encoded,aromatic nitrogen,2,0.18852922,-1
+403,1122,norfloxacin (-1),encoded,carbonyl,"5,6",0.18852922,-1
+403,1122,norfloxacin (-1),encoded,carboxylate,"20,21,22",0.18852922,-1
+403,1122,norfloxacin (-1),encoded,neutral amine,13,0.18852922,-1
+403,1122,norfloxacin (-1),encoded,neutral amine,16,0.18852922,-1
+404,1124,norfloxacin (+1),encoded,f-:O:0:0,6,0.13224407,1
+404,1124,norfloxacin (+1),encoded,ammonium,16,0.13224407,1
+404,1124,norfloxacin (+1),encoded,aromatic nitrogen,2,0.13224407,1
+404,1124,norfloxacin (+1),encoded,carbonyl,"5,6",0.13224407,1
+404,1124,norfloxacin (+1),encoded,carboxylic acid,"20,21,22",0.13224407,1
+404,1124,norfloxacin (+1),encoded,neutral amine,13,0.13224407,1
+405,1210,N-methylacetamide (0),encoded,f-:O:0:0,2,0.24429393,0
+405,1210,N-methylacetamide (0),encoded,amide,"1,2,3",0.24429393,0
+406,1401,"3,4-dimethoxytoluene",encoded,f-:O:0:0,7,0.1223437,0
+406,1401,"3,4-dimethoxytoluene",encoded,aryl ether,"3,9",0.1223437,0
+406,1401,"3,4-dimethoxytoluene",encoded,aryl ether,"4,7",0.1223437,0
+407,1437,1-butanol,encoded,f-:O:0:0,4,0.15396526,0
+408,1448,ethanol ,encoded,f-:O:0:0,2,0.20936844,0
+409,1451,geosmin,encoded,f-:O:0:0,11,0.07560283,0
+410,1459,2-methylisoborneol,encoded,f-:O:0:0,11,0.07510319,0
+411,1476,tetrahydrofuran,encoded,f-:O:0:0,3,0.22409183,0
+412,1477,tetranitromethane,encoded,f-:O:0:0,8,0.11779982,0
+413,-1,N-acetylglycine,neutral,f-:O:0:0,2,0.2246212,0
+413,-1,N-acetylglycine,neutral,amide,"1,2,3",0.2246212,0
+413,-1,N-acetylglycine,neutral,carboxylic acid,"5,6,7",0.2246212,0
+414,-2,N-acetylglycine,anion,f-:O:-1:0,7,0.2489815,-1
+414,-2,N-acetylglycine,anion,amide,"1,2,3",0.2489815,-1
+414,-2,N-acetylglycine,anion,carboxylate,"5,6,7",0.2489815,-1
+415,-3,N-acetyl-L-serine,neutral,f-:O:0:0,6,0.14549403,0
+415,-3,N-acetyl-L-serine,neutral,amide,"1,2,3",0.14549403,0
+415,-3,N-acetyl-L-serine,neutral,carboxylic acid,"7,8,9",0.14549403,0
+416,-4,N-acetyl-L-serine,anion,f-:O:-1:0,9,0.2254074,-1
+416,-4,N-acetyl-L-serine,anion,amide,"1,2,3",0.2254074,-1
+416,-4,N-acetyl-L-serine,anion,carboxylate,"7,8,9",0.2254074,-1
+417,-5,MIT,neutral,f-:S:0:1,6,0.43387532,0
+417,-5,MIT,neutral,amide,"1,2,3",0.43387532,0
+417,-5,MIT,neutral,aromatic nitrogen,1,0.43387532,0
+417,-5,MIT,neutral,aromatic sulfur,6,0.43387532,0
+418,-6,OIT,neutral,f-:S:0:1,13,0.26286104,0
+418,-6,OIT,neutral,amide,"8,9,10",0.26286104,0
+418,-6,OIT,neutral,aromatic nitrogen,8,0.26286104,0
+418,-6,OIT,neutral,aromatic sulfur,13,0.26286104,0
+419,-7,octinoxate,neutral,f-:O:0:0,17,0.07731642,0
+419,-7,octinoxate,neutral,aryl ether,"16,17",0.07731642,0
+419,-7,octinoxate,neutral,nonaromatic alkene,"11,12",0.07731642,0
+420,-8,octocrylene,neutral,f-:N:0:0,13,0.05912619,0
+420,-8,octocrylene,neutral,nitrile,"12,13",0.05912619,0
+420,-8,octocrylene,neutral,nonaromatic alkene,"11,14",0.05912619,0
+421,-9,oxybenzone,neutral,f-:O:0:0,7,0.09790737,0
+421,-9,oxybenzone,neutral,aryl ether,"1,2",0.09790737,0
+421,-9,oxybenzone,neutral,carbonyl,"6,7",0.09790737,0
+421,-9,oxybenzone,neutral,phenol,"14,15",0.09790737,0
+422,-10,oxybenzone,anion,f-:O:-1:0,15,0.19931439,-1
+422,-10,oxybenzone,anion,aryl ether,"1,2",0.19931439,-1
+422,-10,oxybenzone,anion,carbonyl,"6,7",0.19931439,-1
+422,-10,oxybenzone,anion,phenolate,"14,15",0.19931439,-1
+423,-11,methylparaben,neutral,f-:O:0:0,3,0.12344095,0
+423,-11,methylparaben,neutral,phenol,"7,8",0.12344095,0
+424,-12,methylparaben,anion,f-:O:-1:0,8,0.22243851,-1
+424,-12,methylparaben,anion,phenolate,"7,8",0.22243851,-1
+425,-13,ethylparaben,neutral,f-:O:0:0,9,0.10662801,0
+425,-13,ethylparaben,neutral,phenol,"8,9",0.10662801,0
+426,-14,ethylparaben,anion,f-:O:-1:0,9,0.22107045,-1
+426,-14,ethylparaben,anion,phenolate,"8,9",0.22107045,-1
+427,-15,propylparaben,neutral,f-:O:0:0,10,0.09790036,0
+427,-15,propylparaben,neutral,phenol,"9,10",0.09790036,0
+428,-16,propylparaben,anion,f-:O:-1:0,10,0.22137626,-1
+428,-16,propylparaben,anion,phenolate,"9,10",0.22137626,-1
+429,-17,butylparaben,neutral,f-:O:0:0,11,0.09116942,0
+429,-17,butylparaben,neutral,phenol,"10,11",0.09116942,0
+430,-18,butylparaben,anion,f-:O:-1:0,11,0.22045395,-1
+430,-18,butylparaben,anion,phenolate,"10,11",0.22045395,-1

@@ -1,0 +1,11 @@
+motif,smarts,cohort,records,parents,compounds
+N-acyl alpha-amino acid,"[#6](=O)[#7]-[C;X4]-[C](=O)[O;H1,-1]",development,2,2,Microcystin-LR | N-α-Acetyllysine
+N-acyl alpha-amino acid,"[#6](=O)[#7]-[C;X4]-[C](=O)[O;H1,-1]",external,4,2,N-acetylglycine | N-acetyl-L-serine
+N-alkyl isothiazolinone,[#6;!R]-[#7;R]1~[#6;R](=[O])~[#6;R]~[#6;R]~[#16;R]1,development,0,0,
+N-alkyl isothiazolinone,[#6;!R]-[#7;R]1~[#6;R](=[O])~[#6;R]~[#6;R]~[#16;R]1,external,2,2,MIT | OIT
+alkene with geminal nitrile and carbonyl,[C;!a]=[C;!a]([C]#N)[C](=O),development,0,0,
+alkene with geminal nitrile and carbonyl,[C;!a]=[C;!a]([C]#N)[C](=O),external,1,1,octocrylene
+ortho-hydroxy/phenoxide benzophenone,"[O;H1,-1]-c1ccccc1-C(=O)-c1ccccc1",development,0,0,
+ortho-hydroxy/phenoxide benzophenone,"[O;H1,-1]-c1ccccc1-C(=O)-c1ccccc1",external,2,1,oxybenzone
+paraben hydroxybenzoate ester,"[C;X4]-O-C(=O)-c1ccc([O;H1,-1])cc1",development,4,4,"3-chloromethylparaben (anion) | 3-bromomethylparaben (anion) | 3-chloro-5-bromomethylparaben | 3,5-dibromomethylparaben"
+paraben hydroxybenzoate ester,"[C;X4]-O-C(=O)-c1ccc([O;H1,-1])cc1",external,8,4,methylparaben | ethylparaben | propylparaben | butylparaben

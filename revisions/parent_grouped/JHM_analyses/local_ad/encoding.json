@@ -1,0 +1,23 @@
+{
+  "rdkit": "2025.09.1",
+  "SMARTS": {
+    "phenol": "[O;H1;+0:1]-[c:2]",
+    "phenolate": "[O-:1]-[c:2]",
+    "aryl ether": "[O;X2;H0;+0:1](-[c:2])-[#6]",
+    "nonaromatic alkene": "[C;!a:1]=[C;!a:2]",
+    "alkyne": "[C:1]#[C:2]",
+    "neutral amine": "[N;X3;+0;!$(N-[C,S,P]=[O,S,N]);!$(N-[O,N,S]);!$(N~[!#6;!#1]):1]",
+    "ammonium": "[N;X4;+:1]",
+    "amide": "[#7:1]~[#6:2](=[O:3])",
+    "carboxylate": "[C:1](=[O:2])-[O-:3]",
+    "carboxylic acid": "[C:1](=[O:2])-[O;H1:3]",
+    "carbonyl": "[#6:1]=[O:2]",
+    "nitrile": "[C:1]#[N:2]",
+    "neutral divalent sulfur": "[S;X2;+0:1]",
+    "thiolate": "[S-:1]",
+    "aromatic sulfur": "[s:1]",
+    "aromatic nitrogen": "[n:1]",
+    "aromatic oxygen": "[o:1]",
+    "anionic nitrogen": "[#7;-:1]"
+  }
+}

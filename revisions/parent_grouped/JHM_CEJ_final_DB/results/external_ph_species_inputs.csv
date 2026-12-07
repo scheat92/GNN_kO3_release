@@ -1,0 +1,5 @@
+compound,state,smiles,TPSA,n_aliphatic_CC,n_aromatic_rings,n_nitrogen,HOMO_eV,net_hammett_sigma,global_max_fukui,reactive_site_sigma_op,most_neg_charge
+N-acetylglycine,neutral,CC(=O)NCC(=O)O,66.4000015258789,0.0,0.0,1.0,-10.951800346374512,0.0,0.22462120652198792,0.0,-0.27331602573394775
+N-acetylglycine,anion,CC(=O)NCC(=O)[O-],69.2300033569336,0.0,0.0,1.0,-5.224699974060059,0.0,0.2489815056324005,0.0,-0.27331602573394775
+N-acetyl-L-serine,neutral,CC(=O)N[C@@H](CO)C(=O)O,86.62999725341797,0.0,0.0,1.0,-11.307000160217285,0.0,0.1454940289258957,0.0,-0.2733158469200134
+N-acetyl-L-serine,anion,CC(=O)N[C@@H](CO)C(=O)[O-],89.45999908447266,0.0,0.0,1.0,-5.553199768066406,0.0,0.2254074066877365,0.0,-0.2733158469200134

@@ -7,6 +7,10 @@ Mask Explanation, SME).
 
 > Paper: _citation to be added_  ·  Archived weights & full outputs: _Zenodo DOI to be added_
 
+## Parent-grouped ozone kinetics revision
+
+[Code, datasets, trained weights and reproduction commands](revisions/parent_grouped/README.md) are available for the 413-record parent-grouped analysis and the 408- and 407-record endpoint comparisons. The original 432-record release is described below.
+
 ## Repository layout
 
 ```

@@ -1,0 +1,8 @@
+﻿record_id,compound,parent_id,species_inchikey,charge,k,in_407,in_408,rationale,upstream,source_row,original_pH,verified_pH,doi,locator
+release-382,tetrazole,KJUGUADJHNHALS,KJUGUADJHNHALS-UHFFFAOYSA-N,0,0.1,제외,제외,원문이 측정 가능한 반응을 확인하지 못했다고 보고. DB 수치 0.1의 점추정 근거 불충분.,Rath,386,,,10.1016/j.watres.2025.125271,"Abstract, tetrazole"
+release-400,"cis-2-buten-1,4-dial",JGEMYUOFGVHXKV,JGEMYUOFGVHXKV-UPHRSURJSA-N,0,7000.000000000002,제외,제외,수화된 dialdehyde 전체의 측정값을 cis 화학종에 개별 배정할 근거 불충분.,Wang,226,2.3,,10.1021/acs.est.4c07119,Wang SI Table S4 pp.S23–S24 and SI Table S1
+release-401,"cis-2-buten-1,4-diol",ORTVZLZNOYNASJ,ORTVZLZNOYNASJ-UPHRSURJSA-N,0,12000.000000000007,제외,제외,"원문 pH 2.3, 20 °C의 340,000과 DB 표적 12,000이 불일치.",Wang,227,2.3,,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S24"
+release-409,"trans-2-buten-1,4-dial",JGEMYUOFGVHXKV,JGEMYUOFGVHXKV-OWOJBTEDSA-N,0,3000.000000000004,제외,제외,수화·이성질화 조건에서 trans 화학종의 독립 측정값 확인 불충분.,Wang,404,2.3,,10.1021/acs.est.4c07119,Wang SI Table S1 and Table S4
+release-32,Cinnamic acid (anion),WBYWAXJHAXSJNI,WBYWAXJHAXSJNI-VOTSOKGWSA-M,-1,743137.3977781028,제외,제외,동일 음이온의 혼합 출처값. 직접 측정 행과 원자료가 일부 겹쳤을 가능성.,Mixed,219,,,10.1039/b009327k | 10.1021/acs.est.4c07119,v10 K219 [6] | v10 K219 [9] | v10 K219 [53] | v10 K219 [102]
+release-398,Cinnamate,WBYWAXJHAXSJNI,WBYWAXJHAXSJNI-VOTSOKGWSA-M,-1,889999.9999999991,제외,유지,"원문 pH 7, 20 °C에서 890,000 직접 측정. 저자 원장 pH는 8. 두 행을 모두 제외하는 407 시나리오에만 추가 제외.",Wang,217,8,7,10.1021/acs.est.4c07119,"Wang SI Table S4, p.S23, pH 7, 20 °C; author ledger pH 8 conflicts"
+release-31,Cinnamic acid,WBYWAXJHAXSJNI,WBYWAXJHAXSJNI-VOTSOKGWSA-N,0,61237.24356957958,유지,유지,중성 신남산. 신나메이트 음이온과 다른 화학종이며 기존 측정값을 유지.,Mixed,218,,,10.1039/b009327k | 10.1021/acs.est.4c07119,v10 K218 [9] | v10 K218 [53] | v10 K218 [102]

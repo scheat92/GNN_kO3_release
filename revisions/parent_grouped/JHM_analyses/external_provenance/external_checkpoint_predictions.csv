@@ -1,0 +1,191 @@
+compound,state,fold,seed,logk
+4-Chlorobenzophenone,neutral,0,17,-0.11822278797626495
+Betamethasone,neutral,0,17,4.818324565887451
+Betamethasone-21-acetate,neutral,0,17,4.8581719398498535
+Cortisone,neutral,0,17,3.562553644180298
+Desmethoxyiopromide,neutral,0,17,-0.060565680265426636
+Fenofibrate,neutral,0,17,0.1488313525915146
+Fluoxetine formamide,neutral,0,17,0.5781423449516296
+Gabapentin-lactam,neutral,0,17,-0.13154053688049316
+Hydrocortisone,neutral,0,17,3.5803401470184326
+Licarbazepine,neutral,0,17,0.6406471729278564
+Methylprednisolone,neutral,0,17,4.705047607421875
+Naproxen methyl ester,neutral,0,17,3.4810965061187744
+PEMA,neutral,0,17,0.39234548807144165
+Prednisolone,neutral,0,17,4.820460319519043
+Prednisone,neutral,0,17,4.792228698730469
+imidacloprid,neutral,0,17,1.4629160165786743
+imidacloprid,anion,0,17,1.76829993724823
+clothianidin,neutral,0,17,1.914561152458191
+thiamethoxam,neutral,0,17,2.0799925327301025
+4-Chlorobenzophenone,neutral,0,53,-0.6163927316665649
+Betamethasone,neutral,0,53,4.940144062042236
+Betamethasone-21-acetate,neutral,0,53,5.165882587432861
+Cortisone,neutral,0,53,3.6619155406951904
+Desmethoxyiopromide,neutral,0,53,-0.24994012713432312
+Fenofibrate,neutral,0,53,0.39877310395240784
+Fluoxetine formamide,neutral,0,53,0.6928853392601013
+Gabapentin-lactam,neutral,0,53,-0.7066163420677185
+Hydrocortisone,neutral,0,53,3.6418793201446533
+Licarbazepine,neutral,0,53,1.4843852519989014
+Methylprednisolone,neutral,0,53,4.756768703460693
+Naproxen methyl ester,neutral,0,53,2.9627699851989746
+PEMA,neutral,0,53,0.6054745316505432
+Prednisolone,neutral,0,53,4.870553016662598
+Prednisone,neutral,0,53,4.892767906188965
+imidacloprid,neutral,0,53,0.8196855187416077
+imidacloprid,anion,0,53,1.274747610092163
+clothianidin,neutral,0,53,2.2761945724487305
+thiamethoxam,neutral,0,53,2.1369147300720215
+4-Chlorobenzophenone,neutral,1,17,-0.6186453700065613
+Betamethasone,neutral,1,17,4.850063323974609
+Betamethasone-21-acetate,neutral,1,17,4.983493804931641
+Cortisone,neutral,1,17,3.6465768814086914
+Desmethoxyiopromide,neutral,1,17,5.038148880004883
+Fenofibrate,neutral,1,17,0.21362440288066864
+Fluoxetine formamide,neutral,1,17,0.16675792634487152
+Gabapentin-lactam,neutral,1,17,-0.6796243786811829
+Hydrocortisone,neutral,1,17,3.6545073986053467
+Licarbazepine,neutral,1,17,1.1299948692321777
+Methylprednisolone,neutral,1,17,4.873254299163818
+Naproxen methyl ester,neutral,1,17,3.5678648948669434
+PEMA,neutral,1,17,0.4078060984611511
+Prednisolone,neutral,1,17,4.895462989807129
+Prednisone,neutral,1,17,4.888980865478516
+imidacloprid,neutral,1,17,0.011678576469421387
+imidacloprid,anion,1,17,0.14813300967216492
+clothianidin,neutral,1,17,1.143494725227356
+thiamethoxam,neutral,1,17,1.0534788370132446
+4-Chlorobenzophenone,neutral,1,53,-0.6629000902175903
+Betamethasone,neutral,1,53,5.349998950958252
+Betamethasone-21-acetate,neutral,1,53,5.474401473999023
+Cortisone,neutral,1,53,3.6939008235931396
+Desmethoxyiopromide,neutral,1,53,5.3633317947387695
+Fenofibrate,neutral,1,53,0.697614312171936
+Fluoxetine formamide,neutral,1,53,0.4359913170337677
+Gabapentin-lactam,neutral,1,53,-0.036439549177885056
+Hydrocortisone,neutral,1,53,3.7215898036956787
+Licarbazepine,neutral,1,53,1.58485746383667
+Methylprednisolone,neutral,1,53,5.473544597625732
+Naproxen methyl ester,neutral,1,53,3.121633291244507
+PEMA,neutral,1,53,1.3015503883361816
+Prednisolone,neutral,1,53,5.513589382171631
+Prednisone,neutral,1,53,5.485143661499023
+imidacloprid,neutral,1,53,0.6455140709877014
+imidacloprid,anion,1,53,0.8153822422027588
+clothianidin,neutral,1,53,1.8512665033340454
+thiamethoxam,neutral,1,53,2.1296346187591553
+4-Chlorobenzophenone,neutral,2,17,-0.6798164248466492
+Betamethasone,neutral,2,17,5.069860935211182
+Betamethasone-21-acetate,neutral,2,17,5.182392597198486
+Cortisone,neutral,2,17,4.0092058181762695
+Desmethoxyiopromide,neutral,2,17,-0.4147939085960388
+Fenofibrate,neutral,2,17,0.7382642030715942
+Fluoxetine formamide,neutral,2,17,0.9614123702049255
+Gabapentin-lactam,neutral,2,17,-0.34661054611206055
+Hydrocortisone,neutral,2,17,4.053165435791016
+Licarbazepine,neutral,2,17,2.0652670860290527
+Methylprednisolone,neutral,2,17,5.191143035888672
+Naproxen methyl ester,neutral,2,17,3.8546624183654785
+PEMA,neutral,2,17,1.0737967491149902
+Prednisolone,neutral,2,17,5.133828639984131
+Prednisone,neutral,2,17,5.058881759643555
+imidacloprid,neutral,2,17,0.20959872007369995
+imidacloprid,anion,2,17,0.49889934062957764
+clothianidin,neutral,2,17,1.370337724685669
+thiamethoxam,neutral,2,17,1.0477216243743896
+4-Chlorobenzophenone,neutral,2,53,-0.22278143465518951
+Betamethasone,neutral,2,53,4.761672496795654
+Betamethasone-21-acetate,neutral,2,53,4.87367582321167
+Cortisone,neutral,2,53,3.8475499153137207
+Desmethoxyiopromide,neutral,2,53,-0.49678951501846313
+Fenofibrate,neutral,2,53,0.666206419467926
+Fluoxetine formamide,neutral,2,53,0.40759044885635376
+Gabapentin-lactam,neutral,2,53,-0.5490903258323669
+Hydrocortisone,neutral,2,53,3.8931784629821777
+Licarbazepine,neutral,2,53,0.8310794830322266
+Methylprednisolone,neutral,2,53,4.787316799163818
+Naproxen methyl ester,neutral,2,53,3.2067065238952637
+PEMA,neutral,2,53,0.6443272233009338
+Prednisolone,neutral,2,53,4.898573875427246
+Prednisone,neutral,2,53,4.853753566741943
+imidacloprid,neutral,2,53,0.09481117129325867
+imidacloprid,anion,2,53,1.4884393215179443
+clothianidin,neutral,2,53,1.969177484512329
+thiamethoxam,neutral,2,53,1.7896759510040283
+4-Chlorobenzophenone,neutral,3,17,1.0198365449905396
+Betamethasone,neutral,3,17,5.436589241027832
+Betamethasone-21-acetate,neutral,3,17,5.488682270050049
+Cortisone,neutral,3,17,4.237907886505127
+Desmethoxyiopromide,neutral,3,17,0.906518816947937
+Fenofibrate,neutral,3,17,1.0924923419952393
+Fluoxetine formamide,neutral,3,17,0.8100786805152893
+Gabapentin-lactam,neutral,3,17,1.6420481204986572
+Hydrocortisone,neutral,3,17,4.3429646492004395
+Licarbazepine,neutral,3,17,2.3420867919921875
+Methylprednisolone,neutral,3,17,5.704267978668213
+Naproxen methyl ester,neutral,3,17,2.4626526832580566
+PEMA,neutral,3,17,0.885612964630127
+Prednisolone,neutral,3,17,5.6473469734191895
+Prednisone,neutral,3,17,5.548055171966553
+imidacloprid,neutral,3,17,0.6193679571151733
+imidacloprid,anion,3,17,1.3582432270050049
+clothianidin,neutral,3,17,0.8304334282875061
+thiamethoxam,neutral,3,17,1.5973600149154663
+4-Chlorobenzophenone,neutral,3,53,-0.5947837829589844
+Betamethasone,neutral,3,53,4.646440029144287
+Betamethasone-21-acetate,neutral,3,53,4.705728054046631
+Cortisone,neutral,3,53,4.11316442489624
+Desmethoxyiopromide,neutral,3,53,0.5707119107246399
+Fenofibrate,neutral,3,53,0.1997154802083969
+Fluoxetine formamide,neutral,3,53,0.5338636636734009
+Gabapentin-lactam,neutral,3,53,0.19495032727718353
+Hydrocortisone,neutral,3,53,4.134479999542236
+Licarbazepine,neutral,3,53,1.7182989120483398
+Methylprednisolone,neutral,3,53,4.59911584854126
+Naproxen methyl ester,neutral,3,53,3.1532793045043945
+PEMA,neutral,3,53,0.9965100288391113
+Prednisolone,neutral,3,53,4.641308784484863
+Prednisone,neutral,3,53,4.624414920806885
+imidacloprid,neutral,3,53,1.3328137397766113
+imidacloprid,anion,3,53,2.530673027038574
+clothianidin,neutral,3,53,2.821622133255005
+thiamethoxam,neutral,3,53,2.9647490978240967
+4-Chlorobenzophenone,neutral,4,17,-0.1875297576189041
+Betamethasone,neutral,4,17,4.383838176727295
+Betamethasone-21-acetate,neutral,4,17,4.397637367248535
+Cortisone,neutral,4,17,3.173128604888916
+Desmethoxyiopromide,neutral,4,17,-0.01781610958278179
+Fenofibrate,neutral,4,17,0.590269923210144
+Fluoxetine formamide,neutral,4,17,1.2063157558441162
+Gabapentin-lactam,neutral,4,17,1.2467097043991089
+Hydrocortisone,neutral,4,17,3.2683398723602295
+Licarbazepine,neutral,4,17,2.346602201461792
+Methylprednisolone,neutral,4,17,4.579705715179443
+Naproxen methyl ester,neutral,4,17,3.4736034870147705
+PEMA,neutral,4,17,0.24796798825263977
+Prednisolone,neutral,4,17,4.466565132141113
+Prednisone,neutral,4,17,4.400120735168457
+imidacloprid,neutral,4,17,2.115332841873169
+imidacloprid,anion,4,17,3.5232536792755127
+clothianidin,neutral,4,17,2.1995255947113037
+thiamethoxam,neutral,4,17,2.698383092880249
+4-Chlorobenzophenone,neutral,4,53,-0.3272961378097534
+Betamethasone,neutral,4,53,4.778904914855957
+Betamethasone-21-acetate,neutral,4,53,4.562712669372559
+Cortisone,neutral,4,53,3.1899147033691406
+Desmethoxyiopromide,neutral,4,53,-0.2618442177772522
+Fenofibrate,neutral,4,53,0.25333720445632935
+Fluoxetine formamide,neutral,4,53,0.567341685295105
+Gabapentin-lactam,neutral,4,53,-0.3164140284061432
+Hydrocortisone,neutral,4,53,3.217433452606201
+Licarbazepine,neutral,4,53,1.7505528926849365
+Methylprednisolone,neutral,4,53,4.722171306610107
+Naproxen methyl ester,neutral,4,53,3.0434556007385254
+PEMA,neutral,4,53,-0.10378377139568329
+Prednisolone,neutral,4,53,4.803083896636963
+Prednisone,neutral,4,53,4.77358341217041
+imidacloprid,neutral,4,53,1.1094331741333008
+imidacloprid,anion,4,53,3.0065195560455322
+clothianidin,neutral,4,53,2.7115838527679443
+thiamethoxam,neutral,4,53,4.231002330780029

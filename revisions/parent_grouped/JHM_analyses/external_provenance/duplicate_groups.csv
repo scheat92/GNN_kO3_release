@@ -1,0 +1,69 @@
+﻿comparison,key,count,distinct_full_keys,distinct_rates,folds,records,compounds,rates,interpretation
+parent,BFPYWIDHMRZLRN,2,2,2,1,release-1 | release-2,17a-ethinylestradiol | 17a-ethinylestradiol (anion),183000 | 3.65e+09,Grouped in one fold; related states or stereoisomers
+parent,QAIPRVGONGVQAS,2,2,2,0,release-7 | release-104,"3,4-Dihydroxycinnamic acid | 3,4-Dihydroxycinnamic acid (anion)",2000000 | 12000000,Grouped in one fold; related states or stereoisomers
+parent,KSEBMYQBYZTDHS,2,2,2,3,release-9 | release-10,3-methoxy-4-hydroxycinnamic acid (anion) | 3-methoxy-4-hydroxycinnamic acid,14000000 | 1100000,Grouped in one fold; related states or stereoisomers
+parent,NIXOWILDQLNWCW,2,2,2,1,release-14 | release-154,acrylic acid (anion) | Acrylic acid,160000 | 28000,Grouped in one fold; related states or stereoisomers
+parent,TXXHDPDFNKHHGW,4,4,4,1,release-17 | release-406 | release-407 | release-408,"cis-cis-muconic acid | trans,trans-muconic acid | trans,trans-muconic acid (monoanion) | trans,trans-muconic acid (dianion)",26500 | 8300 | 12000 | 170000,Grouped in one fold; related states or stereoisomers
+parent,KFUSEUYYWQURPO,2,2,2,2,release-28 | release-189,"trans-1,2-dichloroethene | cis-1,2-Dichloroethene",6500 | 540,Grouped in one fold; related states or stereoisomers
+parent,WBYWAXJHAXSJNI,3,2,3,4,release-31 | release-32 | release-398,Cinnamic acid | Cinnamic acid (anion) | Cinnamate,61237.244 | 743137.4 | 890000,Grouped in one fold; related states or stereoisomers
+full_InChIKey,WBYWAXJHAXSJNI-VOTSOKGWSA-M,2,1,2,4,release-32 | release-398,Cinnamic acid (anion) | Cinnamate,743137.4 | 890000,Inspect protonation/tautomer and repeated endpoint
+canonical_isomeric_SMILES,O=C([O-])/C=C/c1ccccc1,2,1,2,4,release-32 | release-398,Cinnamic acid (anion) | Cinnamate,743137.4 | 890000,Identical graph; verify repeated measurement
+canonical_tautomer,O=C([O-])/C=C/c1ccccc1,2,1,2,4,release-32 | release-398,Cinnamic acid (anion) | Cinnamate,743137.4 | 890000,Potential tautomer/charge representation overlap
+parent,VZCYOOQTPOCHFL,6,6,6,0,release-33 | release-34 | release-36 | release-37 | release-402 | release-403,Fumaric acid | Fumaric acid (dianion) | Maleic acid | maleic acid (dianion) | fumaric acid (monoanion) | maleic acid (monoanion),6453.6811 | 94540.719 | 458.25757 | 6090.9769 | 21000 | 2400,Grouped in one fold; related states or stereoisomers
+parent,RAXXELZNTBOGNW,2,2,2,4,release-35 | release-371,imidazole (protonated) | imidazole,190.65334 | 279369.33,Grouped in one fold; related states or stereoisomers
+parent,WSWCOQWTEOXDQX,2,2,2,1,release-41 | release-42,Sorbic acid | sorbic acid (anion),375233.26 | 1385640.6,Grouped in one fold; related states or stereoisomers
+parent,GFFGJBXGBJISGV,3,3,3,2,release-46 | release-70 | release-156,"(7,9H-)Adenine | 1H-9H-Adenine (protonated) | Adenine (anion)",12 | 5 | 130000,Grouped in one fold; related states or stereoisomers
+parent,ISAKRJDGNUQOIC,2,2,2,4,release-54 | release-58,"1,3-H Uracil (anion) | 1,3H-Uracil",920000 | 650,Grouped in one fold; related states or stereoisomers
+parent,RWQNBRDOKXIBIV,2,2,2,4,release-56 | release-57,"1,3H-Thymine | 1,3H-Thymine (anion)",42000 | 3000000,Grouped in one fold; related states or stereoisomers
+parent,IMNIMPAHZVJRPE,2,2,2,0,release-60 | release-61,"1,4-Diazabicyclo[2.2.2]octane | 1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",3200000 | 3500,Grouped in one fold; related states or stereoisomers
+parent,VOXZDWNPVJITMN,2,2,2,3,release-63 | release-64,17β-Estradiol | 17β-Estradiol (anion),221000 | 3.69e+09,Grouped in one fold; related states or stereoisomers
+parent,OLXZPDWKRNYJJZ,2,2,2,4,release-65 | release-92,1H-2'-Deoxyadenosine (protonated) | 2'-Deoxyadenosine,5 | 14,Grouped in one fold; related states or stereoisomers
+parent,MKUXAQIIEYXACX,3,3,3,3,release-68 | release-71 | release-152,1H-7H-Aciclovir (protonated) | 1H-Aciclovir | Aciclovir (anion),250 | 18000 | 3400000,Grouped in one fold; related states or stereoisomers
+parent,NYHBQMYGNKIUIF,3,3,3,0,release-69 | release-73 | release-224,1H-7H-Guanosine (protonated) | 1H-Guanosine | Guanosine (anion),300 | 16000 | 4000000,Grouped in one fold; related states or stereoisomers
+parent,OIRDTQYFTABQOQ,2,2,2,0,release-72 | release-157,1H-Adenosine (protonated) | Adenosine,5 | 16,Grouped in one fold; related states or stereoisomers
+parent,RXYIYUOOCZCTQP,3,3,3,4,release-82 | release-83 | release-84,"2,4-Diamino-5-methylpyrimidine | 2,4-Diamino-5-methylpyrimidine (monoprotonated) | 2,4-Diamino-5-methylpyrimidine (diprotonated)",1300000 | 2900 | 500,Grouped in one fold; related states or stereoisomers
+isomer_formula_rate,C8H10O / 4.994757,2,2,1,1 | 3,release-86 | release-105,"2,4-Dimethylphenol | 3,4-Dimethylphenol",98800,Review only; constitutional or stereoisomers can share a rate
+parent,ISPYQTSUDJAMAB,2,2,2,4,release-90 | release-91,2-Chlorophenol | 2-Chlorophenol (anion),1100 | 2e+08,Grouped in one fold; related states or stereoisomers
+parent,ZFTBZKVVGZNMJR,2,2,2,2,release-109 | release-144,3H-5-Chlorouracil (anion) | 5-Chlorouracil,1300000 | 4300,Grouped in one fold; related states or stereoisomers
+parent,SHVCSCWHWMSGTE,2,2,2,1,release-111 | release-149,3H-6-Methyluracil (anion) | 6-Methyluracil,600000 | 140,Grouped in one fold; related states or stereoisomers
+parent,OPTASPLRGRRNAP,3,3,3,2,release-112 | release-113 | release-114,3H-Cytosine | 3H-Cytosine (anion) | 3H-Cytosine (protonated),1400 | 1500000 | 18,Grouped in one fold; related states or stereoisomers
+parent,WXNZTHHGJRFXKQ,2,2,2,4,release-121 | release-122,4-Chlorophenol | 4-Chlorophenol (anion),600 | 6e+08,Grouped in one fold; related states or stereoisomers
+parent,AFDXODALSZRGIH,2,2,2,1,release-128 | release-129,4-Methoxycinnamic acid | 4-Methoxycinnamic acid (anion),130000 | 680000,Grouped in one fold; related states or stereoisomers
+parent,BTJIUGUIPKRLHP,2,2,2,2,release-134 | release-135,4-Nitrophenol | 4-Nitrophenol (anion),50 | 16000000,Grouped in one fold; related states or stereoisomers
+parent,IGFHQQFPSIBGKE,2,2,2,3,release-136 | release-137,4-n-Nonylphenol | 4-n-Nonylphenol (anion),38000 | 6.83e+09,Grouped in one fold; related states or stereoisomers
+parent,MVPKIPGHRNIOPT,2,2,2,3,release-139 | release-140,"5,6-Dimethylbenzotriazole | 5,6-Dimethylbenzotriazole (anion)",880 | 330000,Grouped in one fold; related states or stereoisomers
+parent,PZBQVZFITSVHAW,2,2,2,0,release-142 | release-143,5-Chlorobenzotriazole | 5-Chlorobenzotriazole (anion),13 | 630,Grouped in one fold; related states or stereoisomers
+parent,LRUDIIUSNGCQKF,2,2,2,2,release-146 | release-147,5-Methylbenzotriazole | 5-Methylbenzotriazole (anion),164 | 10000,Grouped in one fold; related states or stereoisomers
+parent,GOEMGAFJFRBGGG,2,2,2,4,release-150 | release-151,Acebutolol (protonated) | Acebutolol,60 | 290000,Grouped in one fold; related states or stereoisomers
+parent,METKIMKYRPQLGS,2,2,2,1,release-168 | release-169,Atenolol (protonated) | Atenolol,110 | 630000,Grouped in one fold; related states or stereoisomers
+parent,QRUDEWIWKLJBPS,2,2,2,0,release-175 | release-366,Benzotriazole | benzotriazole (monoanion),35 | 2100,Grouped in one fold; related states or stereoisomers
+parent,IISBACLAFKSPIT,2,2,2,0,release-179 | release-180,Bisphenol-A | Bisphenol-A (monoanion),16800 | 1.06e+09,Grouped in one fold; related states or stereoisomers
+parent,MYSWGUAQZAJSOK,2,2,2,1,release-187 | release-321,Ciprofloxacin (anion) | Ciprofloxacin (protonated),900000 | 400,Grouped in one fold; related states or stereoisomers
+parent,UHDGCWIWMRVCDJ,2,2,2,1,release-195 | release-196,Cytidine | Cytidine (protonated),3500 | 40,Grouped in one fold; related states or stereoisomers
+parent,PROQIPRRNZUXQM,2,2,2,0,release-209 | release-210,Estriol | Estriol (anion),101000 | 3.89e+09,Grouped in one fold; related states or stereoisomers
+parent,DNXHEGUUPJUMQT,2,2,2,2,release-211 | release-212,Estrone | Estrone (anion),153000 | 4.24e+09,Grouped in one fold; related states or stereoisomers
+parent,DPSPPJIUMHPXMA,2,2,2,3,release-216 | release-217,Flumequine | Flumequine (anion),1.2 | 1800,Grouped in one fold; related states or stereoisomers
+parent,CERQOIWHTDAKMF,2,2,2,4,release-240 | release-241,Methacrylic acid | Methacrylic acid (anion),150000 | 3700000,Grouped in one fold; related states or stereoisomers
+parent,IUBSYMUCCVWXPE,2,2,2,0,release-247 | release-248,Metoprolol | Metoprolol (protonated),86000000 | 330,Grouped in one fold; related states or stereoisomers
+parent,GXPIUNZCALHVBA,2,2,2,2,release-254 | release-255,N-(4)-Acetylsulfamethoxazole | N-(4)-Acetylsulfamethoxazole (anion),20 | 260,Grouped in one fold; related states or stereoisomers
+parent,ISWSIDIOOBJBQZ,2,2,2,1,release-271 | release-272,Phenol | Phenol (anion),1300 | 1.4e+09,Grouped in one fold; related states or stereoisomers
+parent,UNFWWIHTNXNPBV,2,2,2,2,release-287 | release-288,Spectinomycin | Spectinomycin (protonated),1270000 | 330000,Grouped in one fold; related states or stereoisomers
+parent,JLKIGFTWXXRPMT,2,2,2,3,release-289 | release-290,Sulfamethoxazole | Sulfamethoxazole (anion),47000 | 570000,Grouped in one fold; related states or stereoisomers
+parent,IQFYYKKMVGJFEH,2,2,2,2,release-293 | release-294,Thymidine | Thymidine (anion),30000 | 1200000,Grouped in one fold; related states or stereoisomers
+parent,YPGMOWHXEQDBBV,2,2,2,3,release-298 | release-388,"trans-1,2-Dithiane-4,5-diol | trans-4,5-dihydroxy-1,2-dithiane",210000 | 233666.43,Grouped in one fold; related states or stereoisomers
+parent,XEFQLINVKFYRCS,2,2,2,4,release-301 | release-302,Triclosan | Triclosan (anion),1300 | 5.1e+08,Grouped in one fold; related states or stereoisomers
+parent,IEDVJHCEMCRBQM,3,3,3,3,release-304 | release-305 | release-306,Trimethoprim (monoprotonated) | Trimethoprim (diprotonated) | Trimethoprim,74000 | 33000 | 520000,Grouped in one fold; related states or stereoisomers
+parent,WBPYTXDJUQJLPQ,2,2,2,1,release-309 | release-310,Tylosin (protonated) | Tylosine,77000 | 2700000,Grouped in one fold; related states or stereoisomers
+parent,ZTWTYVWXUKTLCP,3,3,3,2,release-315 | release-316 | release-317,Vinyl phosphonic acid | Vinyl phosphonic acid (monoanion) | Vinyl phosphonic acid (dianion),10000 | 27000 | 100000,Grouped in one fold; related states or stereoisomers
+parent,RHUYHJGZWVXEHW,2,2,2,4,release-334 | release-335,unsymmetrical dimethylhydrazine (protonated) | unsymmetrical dimethylhydrazine,5100 | 2100000,Grouped in one fold; related states or stereoisomers
+parent,QWENRTYMTSOGBR,2,2,2,1,release-346 | release-347,"1,2,3-triazole | 1,2,3-triazole (monoanion)",0.36 | 3400,Grouped in one fold; related states or stereoisomers
+parent,KKAHGSQLSTUDAV,2,2,2,4,release-395 | release-396,3-butynoic acid | 3-butynoic acid (monoanion),180 | 620,Grouped in one fold; related states or stereoisomers
+parent,JGEMYUOFGVHXKV,2,2,2,4,release-400 | release-409,"cis-2-buten-1,4-dial | trans-2-buten-1,4-dial",7000 | 3000,Grouped in one fold; related states or stereoisomers
+parent,RZVAJINKPMORJF,2,2,2,3,release-412 | release-413,Acetaminophen | Acetaminophen (anion),1410 | 9.91e+08,Grouped in one fold; related states or stereoisomers
+parent,HFZWRUODUSTPEG,2,2,2,2,release-414 | release-415,"2,4-dichlorophenol | 2,4-dichlorophenol (anion)",1569 | 6.1e+08,Grouped in one fold; related states or stereoisomers
+parent,LINPIYWFGCPVIE,2,2,2,2,release-416 | release-417,"2,4,6-trichlorophenol | 2,4,6-trichlorophenol (anion)",5953 | 56000000,Grouped in one fold; related states or stereoisomers
+parent,SBQZVLLSNGZXLX,2,2,2,1,release-420 | release-421,tetrachlorocatechol (anion) | tetrachlorocatechol,67000000 | 15656,Grouped in one fold; related states or stereoisomers
+parent,VGVRPFIJEJYOFN,2,2,2,3,release-422 | release-423,"2,3,4,6-tetrachlorophenol | 2,3,4,6-tetrachlorophenol (anion)",9545 | 19000000,Grouped in one fold; related states or stereoisomers
+parent,KJCVRFUGPWSIIH,2,2,2,3,release-425 | release-426,1-naphthol | 1-naphthol (anion),8600 | 5e+09,Grouped in one fold; related states or stereoisomers
+parent,GSDSWSVVBLHKDQ,2,2,2,3,W26-119 | W26-121,levofloxacin (-1) | levofloxacin (+1),1330000 | 1300,Grouped in one fold; related states or stereoisomers
+parent,OGJPXUAPXNRGGI,2,2,2,3,W26-122 | W26-124,norfloxacin (-1) | norfloxacin (+1),454000 | 720,Grouped in one fold; related states or stereoisomers
