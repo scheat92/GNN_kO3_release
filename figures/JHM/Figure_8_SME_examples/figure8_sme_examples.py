@@ -1,7 +1,7 @@
 """JHM Figure 8: SME of the single-modal GINE for six example contaminants, one per cohort.
 
 Redraws the hand-made Figure 8 from the held-out SME results of Figure 6
-(revisions/parent_grouped/JHM_rerun/sme_cohorts). For each compound:
+(submission/JHM_rerun/sme_cohorts). For each compound:
     log k_obs   observed log kO3
     log k_pred  mean of the six held-out GINE_graph predictions (one per repeat, each the
                 mean of seeds 17 and 53) = the points of Figure 5a
@@ -21,8 +21,8 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = next(p for p in HERE.parents if (p / "revisions").is_dir())
-RERUN = REPO / "revisions/parent_grouped/JHM_rerun"
+REPO = next(p for p in HERE.parents if (p / "submission").is_dir())
+RERUN = REPO / "submission/JHM_rerun"
 SME = RERUN / "sme_cohorts/results/sme_fragment_means.csv"
 PRED = RERUN / "architecture_comparison/early_stopping/summary/mean_of_six_predictions_es.csv"
 OUT_STEM = HERE / "figure8_sme_examples"

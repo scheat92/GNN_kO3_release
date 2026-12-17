@@ -14,7 +14,7 @@ Same layout and styling as the original manuscript figure
 Training: epoch budget by early stopping on the inner parent-grouped split
 (up to 3000 epochs, patience 300; SWA 50), seeds 17 and 53 averaged.
 
-Data: revisions/parent_grouped/JHM_rerun/architecture_comparison/early_stopping/summary/
+Data: submission/JHM_rerun/architecture_comparison/early_stopping/summary/
     mean_of_six_predictions_es.csv   model, row_id, logk, parent_id, predicted
     fold_metrics_30_es.csv           model, repeat, outer_fold, R2, RMSE, n_test
 """
@@ -22,13 +22,13 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = next(p for p in HERE.parents if (p / "revisions").is_dir())
-SUMMARY = (REPO / "revisions" / "parent_grouped" / "JHM_rerun" / "architecture_comparison"
+REPO = next(p for p in HERE.parents if (p / "submission").is_dir())
+SUMMARY = (REPO / "submission" / "JHM_rerun" / "architecture_comparison"
            / "early_stopping" / "summary")
 # JHM_TUNED=1: nested-tuned GINE (nested_tuning/results/figure_data)
 TUNED = os.environ.get("JHM_TUNED") == "1"
 if TUNED:
-    SUMMARY = REPO / "revisions/parent_grouped/JHM_rerun/nested_tuning/results/figure_data"
+    SUMMARY = REPO / "submission/JHM_rerun/nested_tuning/results/figure_data"
 SFX = "_tuned" if TUNED else ""
 
 os.environ.setdefault("MPLCONFIGDIR", "/tmp/matplotlib-cache")

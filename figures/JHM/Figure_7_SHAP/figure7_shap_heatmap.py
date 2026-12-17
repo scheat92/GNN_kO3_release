@@ -5,7 +5,7 @@ Mean |SHAP| by functional-group cohort, multi-modal vs single-modal GINE.
 
 JHM version of figures/Figure_SHAP_by_cohort/Figure8_SHAP_heatmap_Multi_Single.py: layout, per-cell
 computation, glyph rules and colour map unchanged; only the data source and output path changed.
-Data: revisions/parent_grouped/JHM_rerun/shap_cohorts/results/shap_values_oof_GINE_{full,graph}.xlsx
+Data: submission/JHM_rerun/shap_cohorts/results/shap_values_oof_GINE_{full,graph}.xlsx
 (413 species; per species the mean over its 12 held-out models, early-stopping budget).
 
     (a) Multi-modal  – tabular features      (left, top)
@@ -50,14 +50,14 @@ import pandas as pd
 
 # ── Paths ──────────────────────────────────────────────────────────────────────
 BASE_DIR = Path(__file__).resolve().parent
-ROOT_DIR = next(p for p in BASE_DIR.parents if (p / "revisions").is_dir())
-SHAP_DIR = ROOT_DIR / "revisions/parent_grouped/JHM_rerun/shap_cohorts/results"
+ROOT_DIR = next(p for p in BASE_DIR.parents if (p / "submission").is_dir())
+SHAP_DIR = ROOT_DIR / "submission/JHM_rerun/shap_cohorts/results"
 MULTI_XLSX = SHAP_DIR / "shap_values_oof_GINE_full.xlsx"
 SINGLE_XLSX = SHAP_DIR / "shap_values_oof_GINE_graph.xlsx"
 OUT_STEM = BASE_DIR / "figure7_shap_heatmap"
 # JHM_TUNED=1: SHAP of the nested-tuned GINE models (nested_tuning/results/shap)
 if os.environ.get("JHM_TUNED") == "1":
-    SHAP_DIR = ROOT_DIR / "revisions/parent_grouped/JHM_rerun/nested_tuning/results/shap"
+    SHAP_DIR = ROOT_DIR / "submission/JHM_rerun/nested_tuning/results/shap"
     MULTI_XLSX = SHAP_DIR / "shap_values_oof_GINE_full.xlsx"
     SINGLE_XLSX = SHAP_DIR / "shap_values_oof_GINE_graph.xlsx"
     OUT_STEM = BASE_DIR / "figure7_shap_heatmap_tuned"

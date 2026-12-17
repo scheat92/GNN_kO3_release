@@ -1,0 +1,156 @@
+== dataset: 413 species, 335 parents, parents with >= 2 species 64 (2: 54, 3: 8, >3: 2); log kO3 -2.00 to 9.83, median 4.32
+cohorts: {'Alkene': 80, 'Others': 71, 'Phenol/Phenoxide': 61, 'Arylamine': 56, 'Alkylamine': 56, 'Heteroaromatic': 46, 'Aryl Ether': 27, 'Aliphatic S': 16}
+
+== fold-level performance (tuned GINE / MPNN / GAT, upstream KANO)
+                R2  R2_sd  R2_med  R2_min  R2_max   RMSE  RMSE_sd
+model                                                           
+GAT_full    0.726  0.065   0.724   0.609   0.847  1.264    0.161
+GAT_graph   0.650  0.102   0.626   0.408   0.827  1.424    0.228
+GINE_full   0.740  0.083   0.765   0.542   0.876  1.225    0.202
+GINE_graph  0.729  0.100   0.741   0.442   0.867  1.245    0.225
+GINE_no_CC  0.740  0.075   0.729   0.591   0.875  1.227    0.184
+KANO_full   0.641  0.096   0.650   0.461   0.810  1.447    0.204
+KANO_graph  0.636  0.104   0.646   0.424   0.824  1.453    0.213
+MPNN_full   0.706  0.090   0.729   0.488   0.831  1.305    0.193
+MPNN_graph  0.706  0.078   0.702   0.577   0.839  1.306    0.186
+mean-of-six R2: {'GAT_full': 0.779, 'GAT_graph': 0.728, 'GINE_full': 0.792, 'GINE_graph': 0.789, 'GINE_no_CC': 0.792, 'MPNN_full': 0.768, 'MPNN_graph': 0.764}
+
+== corrected tests (all pairs)
+          A          B metric  mean_d  ci_low  ci_high      t     p  folds_A_better
+ GINE_full GINE_graph     R2   0.011  -0.083    0.104  0.230 0.819              16
+ GINE_full GINE_graph   RMSE  -0.021  -0.220    0.178 -0.215 0.832              16
+ GINE_full  MPNN_full     R2   0.034  -0.033    0.102  1.049 0.303              24
+ GINE_full  MPNN_full   RMSE  -0.080  -0.234    0.074 -1.065 0.296              24
+ GINE_full MPNN_graph     R2   0.034  -0.046    0.113  0.863 0.395              20
+ GINE_full MPNN_graph   RMSE  -0.082  -0.264    0.101 -0.917 0.367              20
+ GINE_full   GAT_full     R2   0.014  -0.039    0.067  0.545 0.590              19
+ GINE_full   GAT_full   RMSE  -0.039  -0.174    0.095 -0.595 0.557              19
+ GINE_full  GAT_graph     R2   0.090  -0.032    0.212  1.514 0.141              24
+ GINE_full  GAT_graph   RMSE  -0.200  -0.471    0.072 -1.502 0.144              24
+ GINE_full  KANO_full     R2   0.099  -0.002    0.200  2.014 0.053              25
+ GINE_full  KANO_full   RMSE  -0.222  -0.434   -0.010 -2.143 0.041              25
+ GINE_full KANO_graph     R2   0.104  -0.005    0.213  1.955 0.060              25
+ GINE_full KANO_graph   RMSE  -0.229  -0.459    0.002 -2.031 0.052              25
+ GINE_full GINE_no_CC     R2  -0.000  -0.042    0.041 -0.008 0.994              16
+ GINE_full GINE_no_CC   RMSE  -0.002  -0.095    0.091 -0.044 0.965              16
+GINE_graph  MPNN_full     R2   0.024  -0.063    0.111  0.560 0.580              20
+GINE_graph  MPNN_full   RMSE  -0.059  -0.236    0.118 -0.685 0.499              20
+GINE_graph MPNN_graph     R2   0.023  -0.066    0.111  0.531 0.599              22
+GINE_graph MPNN_graph   RMSE  -0.061  -0.254    0.133 -0.643 0.525              22
+GINE_graph   GAT_full     R2   0.004  -0.087    0.094  0.080 0.937              21
+GINE_graph   GAT_full   RMSE  -0.018  -0.208    0.171 -0.197 0.845              21
+GINE_graph  GAT_graph     R2   0.080  -0.041    0.200  1.346 0.189              24
+GINE_graph  GAT_graph   RMSE  -0.179  -0.440    0.083 -1.398 0.173              24
+GINE_graph  KANO_full     R2   0.089  -0.008    0.185  1.883 0.070              26
+GINE_graph  KANO_full   RMSE  -0.201  -0.403    0.001 -2.039 0.051              26
+GINE_graph KANO_graph     R2   0.094  -0.011    0.198  1.838 0.076              27
+GINE_graph KANO_graph   RMSE  -0.208  -0.427    0.012 -1.934 0.063              27
+GINE_graph GINE_no_CC     R2  -0.011  -0.097    0.075 -0.256 0.800              13
+GINE_graph GINE_no_CC   RMSE   0.019  -0.163    0.201  0.212 0.833              13
+ MPNN_full MPNN_graph     R2  -0.001  -0.081    0.079 -0.023 0.982              14
+ MPNN_full MPNN_graph   RMSE  -0.001  -0.178    0.175 -0.017 0.986              14
+ MPNN_full   GAT_full     R2  -0.020  -0.089    0.048 -0.608 0.548              11
+ MPNN_full   GAT_full   RMSE   0.041  -0.116    0.198  0.535 0.596              11
+ MPNN_full  GAT_graph     R2   0.056  -0.056    0.167  1.023 0.315              17
+ MPNN_full  GAT_graph   RMSE  -0.119  -0.360    0.121 -1.015 0.318              17
+ MPNN_full  KANO_full     R2   0.065  -0.025    0.155  1.476 0.151              24
+ MPNN_full  KANO_full   RMSE  -0.142  -0.327    0.043 -1.568 0.128              24
+ MPNN_full KANO_graph     R2   0.070  -0.028    0.168  1.457 0.156              24
+ MPNN_full KANO_graph   RMSE  -0.148  -0.352    0.055 -1.491 0.147              24
+ MPNN_full GINE_no_CC     R2  -0.035  -0.094    0.025 -1.193 0.243               6
+ MPNN_full GINE_no_CC   RMSE   0.078  -0.060    0.217  1.154 0.258               6
+MPNN_graph   GAT_full     R2  -0.019  -0.090    0.051 -0.566 0.576              12
+MPNN_graph   GAT_full   RMSE   0.043  -0.119    0.204  0.537 0.595              12
+MPNN_graph  GAT_graph     R2   0.057  -0.038    0.151  1.224 0.231              25
+MPNN_graph  GAT_graph   RMSE  -0.118  -0.322    0.086 -1.181 0.247              25
+MPNN_graph  KANO_full     R2   0.066  -0.021    0.152  1.557 0.130              25
+MPNN_graph  KANO_full   RMSE  -0.140  -0.317    0.037 -1.621 0.116              25
+MPNN_graph KANO_graph     R2   0.071  -0.019    0.161  1.608 0.119              24
+MPNN_graph KANO_graph   RMSE  -0.147  -0.329    0.035 -1.647 0.110              24
+MPNN_graph GINE_no_CC     R2  -0.034  -0.100    0.032 -1.047 0.304               7
+MPNN_graph GINE_no_CC   RMSE   0.080  -0.070    0.229  1.088 0.285               7
+  GAT_full  GAT_graph     R2   0.076  -0.034    0.186  1.419 0.167              23
+  GAT_full  GAT_graph   RMSE  -0.160  -0.399    0.078 -1.376 0.179              23
+  GAT_full  KANO_full     R2   0.085  -0.002    0.173  1.988 0.056              24
+  GAT_full  KANO_full   RMSE  -0.183  -0.363   -0.003 -2.078 0.047              24
+  GAT_full KANO_graph     R2   0.090  -0.009    0.189  1.866 0.072              26
+  GAT_full KANO_graph   RMSE  -0.189  -0.394    0.015 -1.892 0.069              26
+  GAT_full GINE_no_CC     R2  -0.014  -0.065    0.037 -0.571 0.573              11
+  GAT_full GINE_no_CC   RMSE   0.037  -0.096    0.170  0.571 0.573              11
+ GAT_graph  KANO_full     R2   0.009  -0.101    0.120  0.174 0.863              20
+ GAT_graph  KANO_full   RMSE  -0.022  -0.248    0.203 -0.203 0.840              20
+ GAT_graph KANO_graph     R2   0.014  -0.099    0.127  0.257 0.799              18
+ GAT_graph KANO_graph   RMSE  -0.029  -0.262    0.204 -0.254 0.801              18
+ GAT_graph GINE_no_CC     R2  -0.090  -0.197    0.016 -1.735 0.093               3
+ GAT_graph GINE_no_CC   RMSE   0.198  -0.040    0.435  1.702 0.099               3
+ KANO_full KANO_graph     R2   0.005  -0.024    0.034  0.338 0.737              18
+ KANO_full KANO_graph   RMSE  -0.007  -0.074    0.061 -0.198 0.844              18
+ KANO_full GINE_no_CC     R2  -0.100  -0.178   -0.022 -2.610 0.014               3
+ KANO_full GINE_no_CC   RMSE   0.220   0.053    0.387  2.696 0.012               3
+KANO_graph GINE_no_CC     R2  -0.104  -0.191   -0.018 -2.475 0.019               4
+KANO_graph GINE_no_CC   RMSE   0.227   0.042    0.411  2.516 0.018               4
+min p among the six tuned configurations: 0.141
+min p of any pair without GINE_no_CC: 0.041
+
+== within-parent differences (all species pairs of one parent)
+GINE_full: 99 pairs, Pearson r = 0.912
+GINE_graph: 99 pairs, Pearson r = 0.921
+
+== SME cohort medians (nested_tuning/results/sme/sme_fragment_means.csv)
+                  GINE_full  GINE_graph  GINE_no_CC    n
+cohort                                                  
+Aliphatic S            0.36        0.95        0.24   21
+Alkene                 0.63        2.33        1.81   96
+Alkylamine             1.39        1.60        1.11   64
+Aryl Ether             0.39        0.66        0.44   35
+Arylamine              0.48        0.54        0.43   67
+Heteroaromatic         0.05        0.11        0.05  132
+Phenol/Phenoxide       2.24        3.02        2.51   70
+All: {'GINE_full': 0.52, 'GINE_graph': 0.86, 'GINE_no_CC': 0.67}
+max SME vs log kO3, GINE_full: slope 0.34, r 0.49, n 338
+max SME vs log kO3, GINE_graph: slope 0.44, r 0.50, n 338
+max SME vs log kO3, GINE_no_CC: slope 0.33, r 0.43, n 338
+
+== Figure 7 top-3 cells per cohort
+Multi : submission/JHM_rerun/nested_tuning/results/shap/shap_values_oof_GINE_full.xlsx
+Single: submission/JHM_rerun/nested_tuning/results/shap/shap_values_oof_GINE_graph.xlsx
+Alignment verified: same compounds, cohorts and node/edge features in both models
+  (a) (9, 8)  max=0.973
+  (b) (23, 8)  max=1.734
+  (c) (23, 8)  max=1.579
+Shared colour scale: 0 – 1.8
+(a)
+  Phenol/Phenoxide  HOMO energy 0.53▲; N atom count 0.36*; aliphatic C=C 0.24*
+  Arylamine         N atom count 0.62*; HOMO energy 0.45▲; net Hammett σ 0.35▼
+  Alkylamine        HOMO energy 0.34▲; aliphatic C=C 0.28*; TPSA 0.23*
+  Aliphatic S       max. Fukui f⁻ 0.34▲; aliphatic C=C 0.28*; N atom count 0.27*
+  Alkene            aliphatic C=C 0.97*; HOMO energy 0.47▲; N atom count 0.28*
+  Heteroaromatics   HOMO energy 0.48▲; N atom count 0.34*; net Hammett σ 0.27▼
+  Aryl Ether        aliphatic C=C 0.39*; HOMO energy 0.37▲; N atom count 0.28*
+  Others            HOMO energy 0.44▲; aliphatic C=C 0.36*; N atom count 0.24*
+(b)
+  Phenol/Phenoxide  aromatic atom 0.98*; formal charge 0.46▼; atomic volume 0.30*
+  Arylamine         aromatic atom 0.84*; electron affinity 0.77*; atomic volume 0.31*
+  Alkylamine        electron affinity 1.08*; aromatic atom 0.94*; conjugated bond 0.55▼
+  Aliphatic S       aromatic atom 1.19*; electron affinity 0.87*; Fukui f⁻ (atom) 0.75▲
+  Alkene            aromatic atom 0.88*; lone pairs 0.29▼; conjugated bond 0.24○
+  Heteroaromatics   aromatic atom 1.73*; electron affinity 0.41*; atomic volume 0.40*
+  Aryl Ether        aromatic atom 0.54*; lone pairs 0.44▼; atomic volume 0.33*
+  Others            aromatic atom 0.96*; electron affinity 0.48*; conjugated bond 0.45▲
+(c)
+  Phenol/Phenoxide  formal charge 0.88▼; aromatic atom 0.76*; hybridization 0.44▲
+  Arylamine         electron affinity 0.97*; aromatic atom 0.92*; atomic volume 0.53*
+  Alkylamine        electron affinity 1.39*; aromatic atom 0.99*; conjugated bond 0.54▼
+  Aliphatic S       aromatic atom 1.39*; Fukui f⁻ (atom) 1.23▲; electron affinity 1.12*
+  Alkene            aromatic atom 0.79*; lone pairs 0.39▼; atomic volume 0.39*
+  Heteroaromatics   aromatic atom 1.58*; atomic volume 0.60*; electron affinity 0.54*
+  Aryl Ether        aromatic atom 0.50*; lone pairs 0.50▼; atomic volume 0.48*
+  Others            aromatic atom 0.98*; lone pairs 0.64○; conjugated bond 0.61▲
+
+== top moiety per compound (Figure 8 compounds): single-modal vs multi-modal
+  17β-Estradiol (anion)    single: Phenoxide 6.81 | multi: Phenoxide 4.10 (multi at the single-modal moiety 4.10)
+  Sulfamethoxazole         single: Arylamine_PriSec 3.38 | multi: Arylamine_PriSec 3.32 (multi at the single-modal moiety 3.32)
+  Acebutolol               single: Alkylamine_PriSec 2.38 | multi: Alkylamine_PriSec 2.35 (multi at the single-modal moiety 2.35)
+  Bezafibrate              single: Aryl_Alkoxy 2.47 | multi: Aryl_Alkoxy 1.61 (multi at the single-modal moiety 1.61)
+  β-cyclocitral            single: Alkene 3.40 | multi: Alkene 2.59 (multi at the single-modal moiety 2.59)
+  Molinate                 single: Thioether_Sulfide 1.39 | multi: Thioether_Sulfide 0.36 (multi at the single-modal moiety 0.36)

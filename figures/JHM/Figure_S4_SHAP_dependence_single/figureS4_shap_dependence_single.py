@@ -1,6 +1,6 @@
 """
 JHM revision copy of explain/GINE_ImplicitH_Kekule_Single_v4/shap_dependence_arrows_GINE_ImplicitH_Kekule_Single_v4.py: data = held-out GradientSHAP of GINE_graph
-(revisions/parent_grouped/JHM_rerun/shap_cohorts); only paths changed.
+(submission/JHM_rerun/shap_cohorts); only paths changed.
 
 SHAP dependence panels for the directional (▲/▼) cells of the main-text heatmap.
 
@@ -27,8 +27,8 @@ Outputs:
 # --- paths (JHM revision) -----------------------------------------------------
 from pathlib import Path as _Path
 _HERE = _Path(__file__).resolve().parent
-_ROOT = next(p for p in _HERE.parents if (p / "revisions").is_dir())
-_SHAP = _ROOT / "revisions/parent_grouped/JHM_rerun/shap_cohorts/results"
+_ROOT = next(p for p in _HERE.parents if (p / "submission").is_dir())
+_SHAP = _ROOT / "submission/JHM_rerun/shap_cohorts/results"
 # -----------------------------------------------------------------------------
 import os
 
@@ -52,7 +52,7 @@ XLSX = str(_SHAP / "shap_values_oof_GINE_graph.xlsx")
 OUT_STEM = str(_HERE / "figureS4_shap_dependence_single")
 # JHM_TUNED=1: SHAP of the nested-tuned GINE models (nested_tuning/results/shap)
 if os.environ.get("JHM_TUNED") == "1":
-    _SHAP = _ROOT / "revisions/parent_grouped/JHM_rerun/nested_tuning/results/shap"
+    _SHAP = _ROOT / "submission/JHM_rerun/nested_tuning/results/shap"
     XLSX = str(_SHAP / _Path(XLSX).name)
     OUT_STEM = str(_HERE / "figureS4_shap_dependence_single_tuned")
 

@@ -16,7 +16,7 @@ column highlighted. seaborn is not used; the violins are drawn directly with the
 One value = one functional-group instance of a cohort-defining group, averaged over the 12 models
 for which its species was held out (6 repeats x 2 seeds, early-stopping budget).
 
-Data: revisions/parent_grouped/JHM_rerun/sme_cohorts/results/sme_fragment_means.csv
+Data: submission/JHM_rerun/sme_cohorts/results/sme_fragment_means.csv
 Output: figure6_sme_cohorts_abc.png / .pdf (this folder)
 usage: python figure6_sme_cohorts_abc.py [path/to/sme_fragment_means.csv]
 """
@@ -25,13 +25,13 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-REPO = next(p for p in HERE.parents if (p / "revisions").is_dir())
+REPO = next(p for p in HERE.parents if (p / "submission").is_dir())
 DATA = (Path(sys.argv[1]) if len(sys.argv) > 1 else
-        REPO / "revisions/parent_grouped/JHM_rerun/sme_cohorts/results/sme_fragment_means.csv")
+        REPO / "submission/JHM_rerun/sme_cohorts/results/sme_fragment_means.csv")
 # JHM_TUNED=1: SME of the nested-tuned GINE models (nested_tuning/results/sme)
 TUNED = os.environ.get("JHM_TUNED") == "1"
 if TUNED and len(sys.argv) == 1:
-    DATA = REPO / "revisions/parent_grouped/JHM_rerun/nested_tuning/results/sme/sme_fragment_means.csv"
+    DATA = REPO / "submission/JHM_rerun/nested_tuning/results/sme/sme_fragment_means.csv"
 SFX = "_tuned" if TUNED else ""
 
 os.environ.setdefault("MPLCONFIGDIR", "/tmp/matplotlib-cache")

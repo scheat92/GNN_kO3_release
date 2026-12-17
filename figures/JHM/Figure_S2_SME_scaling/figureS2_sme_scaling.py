@@ -13,8 +13,8 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = next(p for p in HERE.parents if (p / "revisions").is_dir())
-RERUN = ROOT / "revisions/parent_grouped/JHM_rerun"
+ROOT = next(p for p in HERE.parents if (p / "submission").is_dir())
+RERUN = ROOT / "submission/JHM_rerun"
 SME = RERUN / "sme_cohorts/results/sme_fragment_means.csv"
 SUFFIX = ""
 if os.environ.get("JHM_TUNED") == "1":

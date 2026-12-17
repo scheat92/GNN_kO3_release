@@ -16,8 +16,8 @@ from itertools import combinations
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = next(p for p in HERE.parents if (p / "revisions").is_dir())
-RERUN = ROOT / "revisions/parent_grouped/JHM_rerun"
+ROOT = next(p for p in HERE.parents if (p / "submission").is_dir())
+RERUN = ROOT / "submission/JHM_rerun"
 PRED = RERUN / "architecture_comparison/early_stopping/summary/mean_of_six_predictions_es.csv"
 SUFFIX = ""
 if os.environ.get("JHM_TUNED") == "1":

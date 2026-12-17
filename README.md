@@ -34,30 +34,31 @@ retrained without the aliphatic C=C-count descriptor 1.85.
 ## Layout
 
 ```
-figures/JHM/                       one folder per manuscript figure (Figures 1-8, S1-S6, graphical abstract):
-                                   plotting script, plotted values (csv) and the figure (png / pdf)
-revisions/parent_grouped/
-  JHM_CEJ_final_DB/final_DB.csv    the 413-record dataset (SMILES, log kO3, parent, sources)
-  JHM_CEJ_final_DB/                dataset build, frozen five parent-grouped folds
-                                   (results/split_manifest.csv), archived checkpoints
-  JHM_CEJ_species_recovery/code/   model and featurization code (GINE training: evaluate_parent_gine.py),
-                                   pinned environment (environment_revision.yml)
-  JHM_analyses/                    source audit, external measurements, applicability domain
-  endpoint_comparison/             408- and 407-record endpoint refits
-  JHM_rerun/                       every analysis of the JHM manuscript (see its README):
-    repeated_cv/                   6 x 5 parent-grouped partitions
-    architecture_comparison/       GINE / MPNN / GAT, fixed template, early stopping
-    kano_es/                       KANO under the same folds
-    nested_tuning/                 nested hyperparameter search (main analysis), baselines,
-                                   SME / SHAP of the tuned models (explain/)
-    sme_cohorts/, shap_cohorts/    cohort-level SME and GradientSHAP, C=C-count ablation
-    si_tables/                     SI table numbers
+figures/JHM/                    one folder per manuscript figure (Figures 1-8, S1-S6, graphical abstract):
+                                plotting script, plotted values (csv) and the figure (png / pdf)
+submission/
+  JHM_final_DB/final_DB.csv     the 413-record dataset (SMILES, log kO3, parent, sources)
+  JHM_final_DB/                 dataset build, frozen five parent-grouped folds
+                                (results/split_manifest.csv), archived checkpoints
+  JHM_species_recovery/code/    model and featurization code (GINE training: evaluate_parent_gine.py),
+                                pinned environment (environment_revision.yml)
+  JHM_DB_expansion/             records added from the Wang et al. compilation after source checks
+  JHM_analyses/                 source audit, external measurements, applicability domain
+  endpoint_comparison/          408- and 407-record endpoint refits
+  JHM_rerun/                    every analysis of the JHM manuscript (see its README):
+    repeated_cv/                6 x 5 parent-grouped partitions
+    architecture_comparison/    GINE / MPNN / GAT, fixed template, early stopping
+    kano_es/                    KANO under the same folds
+    nested_tuning/              nested hyperparameter search (main analysis), baselines,
+                                SME / SHAP of the tuned models (explain/)
+    sme_cohorts/, shap_cohorts/ cohort-level SME and GradientSHAP, C=C-count ablation
+    si_tables/                  SI table numbers
 ```
 
 ## Installation
 
 ```shell
-conda env create -f revisions/parent_grouped/JHM_CEJ_species_recovery/code/environment_revision.yml
+conda env create -f submission/JHM_species_recovery/code/environment_revision.yml
 conda activate ozone-parent-reanalysis
 export BABEL_DATADIR=$CONDA_PREFIX/share/openbabel/3.1.0 OMP_NUM_THREADS=1
 ```
@@ -80,8 +81,8 @@ fixed-template sensitivity analysis. Figures 1 and 2 are schematics and are prov
 ## Re-running the analyses
 
 The commands, run times and checks for every analysis are in
-[revisions/parent_grouped/JHM_rerun/README.md](revisions/parent_grouped/JHM_rerun/README.md). The nested
-search was run on a GPU; all other fits are CPU fits with fixed seeds (17 and 53).
+[submission/JHM_rerun/README.md](submission/JHM_rerun/README.md). The nested search was run on a
+GPU; all other fits are CPU fits with fixed seeds (17 and 53).
 
 Trained weights of the re-run (`*.pt`, about 1.3 GB) are not stored in Git; the scripts write them again
 when re-run.
@@ -90,5 +91,5 @@ when re-run.
 
 Code: MIT License (see `LICENSE`). Data (`final_DB.csv` and the other csv/xlsx tables): CC BY 4.0. The
 rate constants were compiled from the published studies cited in the manuscript and in
-`revisions/parent_grouped/JHM_analyses/external_provenance/training_audit.csv`; please cite those sources
+`submission/JHM_analyses/external_provenance/training_audit.csv`; please cite those sources
 as well.

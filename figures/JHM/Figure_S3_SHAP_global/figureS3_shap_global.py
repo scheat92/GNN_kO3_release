@@ -9,7 +9,7 @@ panel) are those of the originals; one feature-value colorbar is shared by all b
     (a) multi tabular beeswarm      (b) multi tabular mean |SHAP|     (e) single node+edge beeswarm
     (c) multi node+edge beeswarm    (d) multi node+edge mean |SHAP|   (f) single node+edge mean |SHAP|
 
-Data: held-out GradientSHAP, revisions/parent_grouped/JHM_rerun/shap_cohorts/results/
+Data: held-out GradientSHAP, submission/JHM_rerun/shap_cohorts/results/
       shap_values_oof_GINE_full.xlsx (multi), shap_values_oof_GINE_graph.xlsx (single).
       One row = one species: SHAP averaged over the 12 models for which it was held out.
 Output: figureS3_shap_global.png / .pdf (this folder)
@@ -18,14 +18,14 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = next(p for p in HERE.parents if (p / "revisions").is_dir())
-SHAP = ROOT / "revisions/parent_grouped/JHM_rerun/shap_cohorts/results"
+ROOT = next(p for p in HERE.parents if (p / "submission").is_dir())
+SHAP = ROOT / "submission/JHM_rerun/shap_cohorts/results"
 MULTI_XLSX = SHAP / "shap_values_oof_GINE_full.xlsx"
 SINGLE_XLSX = SHAP / "shap_values_oof_GINE_graph.xlsx"
 OUT_STEM = HERE / "figureS3_shap_global"
 # JHM_TUNED=1: SHAP of the nested-tuned GINE models (nested_tuning/results/shap)
 if os.environ.get("JHM_TUNED") == "1":
-    SHAP = ROOT / "revisions/parent_grouped/JHM_rerun/nested_tuning/results/shap"
+    SHAP = ROOT / "submission/JHM_rerun/nested_tuning/results/shap"
     MULTI_XLSX = SHAP / "shap_values_oof_GINE_full.xlsx"
     SINGLE_XLSX = SHAP / "shap_values_oof_GINE_graph.xlsx"
     OUT_STEM = HERE / "figureS3_shap_global_tuned"

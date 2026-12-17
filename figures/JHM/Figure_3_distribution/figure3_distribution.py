@@ -6,7 +6,7 @@ Same layout and styling as figures/Dataset_chemical_space/chemical_space_logk_di
 (a) Horizontal histogram of log k(O3) (0.5 bins) with a Gaussian KDE (Scott).
 (b) Per-cohort violin + jittered records + narrow box (white median), cohorts ordered by
     descending median, n above each violin.
-Data: revisions/parent_grouped/JHM_rerun/rerun_413/results/cohort_distribution.csv
+Data: submission/JHM_rerun/rerun_413/results/cohort_distribution.csv
 Output: figure3_distribution.png / .pdf (this folder)
 """
 from pathlib import Path
@@ -21,8 +21,8 @@ from matplotlib import gridspec
 from scipy.stats import gaussian_kde
 
 OUT = Path(__file__).resolve().parent
-REPO = next(p for p in OUT.parents if (p / "revisions").is_dir())
-DATA = REPO / "revisions/parent_grouped/JHM_rerun/rerun_413/results/cohort_distribution.csv"
+REPO = next(p for p in OUT.parents if (p / "submission").is_dir())
+DATA = REPO / "submission/JHM_rerun/rerun_413/results/cohort_distribution.csv"
 
 for _p in ("/mnt/c/Windows/Fonts/arial.ttf", "/mnt/c/Windows/Fonts/arialbd.ttf",
            "C:/Windows/Fonts/arial.ttf", "C:/Windows/Fonts/arialbd.ttf"):
