@@ -1,0 +1,365 @@
+58 jobs
+repeat 0 fold 1 KANO_graph: selection epoch 100: best 1.437 at 29
+repeat 0 fold 1 KANO_full: selection epoch 100: best 1.434 at 32
+repeat 0 fold 2 KANO_graph: selection epoch 100: best 1.425 at 36
+repeat 0 fold 2 KANO_full: selection epoch 100: best 1.469 at 25
+repeat 0 fold 1 KANO_graph: selection epoch 200: best 1.437 at 29
+repeat 0 fold 1 KANO_full: selection epoch 200: best 1.434 at 32
+repeat 0 fold 2 KANO_graph: selection epoch 200: best 1.425 at 36
+repeat 0 fold 2 KANO_full: selection epoch 200: best 1.469 at 25
+repeat 0 fold 1 KANO_graph: selection epoch 300: best 1.437 at 29
+repeat 0 fold 1 KANO_full: selection epoch 300: best 1.434 at 32
+repeat 0 fold 1 KANO_graph: selected 50 epochs (best 29, stopped 329); refitting
+repeat 0 fold 1 KANO_full: selected 50 epochs (best 32, stopped 332); refitting
+repeat 0 fold 2 KANO_graph: selection epoch 300: best 1.425 at 36
+repeat 0 fold 2 KANO_full: selection epoch 300: best 1.469 at 25
+repeat 0 fold 2 KANO_full: selected 50 epochs (best 25, stopped 325); refitting
+repeat 0 fold 2 KANO_graph: selected 50 epochs (best 36, stopped 336); refitting
+repeat 0 fold 1 KANO_graph: best epoch 29, stopped 329, test R2 0.592, 1648 s
+repeat 0 fold 1 KANO_full: best epoch 32, stopped 332, test R2 0.615, 1669 s
+repeat 0 fold 2 KANO_full: best epoch 25, stopped 325, test R2 0.488, 1969 s
+repeat 0 fold 2 KANO_graph: best epoch 36, stopped 336, test R2 0.519, 1994 s
+repeat 0 fold 3 KANO_full: selection epoch 100: best 1.464 at 35
+repeat 0 fold 3 KANO_graph: selection epoch 100: best 1.494 at 32
+repeat 0 fold 4 KANO_full: selection epoch 100: best 1.420 at 36
+repeat 0 fold 4 KANO_graph: selection epoch 100: best 1.422 at 36
+repeat 0 fold 3 KANO_full: selection epoch 200: best 1.464 at 35
+repeat 0 fold 3 KANO_graph: selection epoch 200: best 1.494 at 32
+repeat 0 fold 4 KANO_full: selection epoch 200: best 1.420 at 36
+repeat 0 fold 4 KANO_graph: selection epoch 200: best 1.422 at 36
+repeat 0 fold 3 KANO_full: selection epoch 300: best 1.464 at 35
+repeat 0 fold 3 KANO_graph: selection epoch 300: best 1.494 at 32
+repeat 0 fold 3 KANO_full: selected 50 epochs (best 35, stopped 335); refitting
+repeat 0 fold 3 KANO_graph: selected 50 epochs (best 32, stopped 332); refitting
+repeat 0 fold 4 KANO_full: selection epoch 300: best 1.420 at 36
+repeat 0 fold 4 KANO_graph: selection epoch 300: best 1.422 at 36
+repeat 0 fold 4 KANO_full: selected 50 epochs (best 36, stopped 336); refitting
+repeat 0 fold 4 KANO_graph: selected 50 epochs (best 36, stopped 336); refitting
+repeat 0 fold 3 KANO_graph: best epoch 32, stopped 332, test R2 0.677, 2002 s
+repeat 0 fold 3 KANO_full: best epoch 35, stopped 335, test R2 0.691, 2032 s
+repeat 0 fold 4 KANO_full: best epoch 36, stopped 336, test R2 0.516, 2057 s
+repeat 1 fold 0 KANO_full: selection epoch 100: best 1.425 at 19
+repeat 1 fold 0 KANO_graph: selection epoch 100: best 1.446 at 82
+repeat 0 fold 4 KANO_graph: best epoch 36, stopped 336, test R2 0.518, 2210 s
+repeat 1 fold 1 KANO_full: selection epoch 100: best 1.296 at 34
+repeat 1 fold 0 KANO_full: selection epoch 200: best 1.425 at 19
+repeat 1 fold 0 KANO_graph: selection epoch 200: best 1.446 at 173
+repeat 1 fold 1 KANO_graph: selection epoch 100: best 1.310 at 27
+repeat 1 fold 1 KANO_full: selection epoch 200: best 1.296 at 34
+repeat 1 fold 0 KANO_graph: selection epoch 300: best 1.445 at 289
+repeat 1 fold 0 KANO_full: selection epoch 300: best 1.425 at 19
+repeat 1 fold 1 KANO_graph: selection epoch 200: best 1.310 at 27
+repeat 1 fold 0 KANO_full: selected 50 epochs (best 19, stopped 319); refitting
+repeat 1 fold 1 KANO_full: selection epoch 300: best 1.296 at 34
+repeat 1 fold 0 KANO_graph: selection epoch 400: best 1.443 at 377
+repeat 1 fold 1 KANO_graph: selection epoch 300: best 1.310 at 27
+repeat 1 fold 1 KANO_full: selected 50 epochs (best 34, stopped 334); refitting
+repeat 1 fold 0 KANO_full: best epoch 19, stopped 319, test R2 0.744, 2046 s
+repeat 1 fold 1 KANO_graph: selected 50 epochs (best 27, stopped 327); refitting
+repeat 1 fold 0 KANO_graph: selection epoch 500: best 1.441 at 498
+repeat 1 fold 1 KANO_full: best epoch 34, stopped 334, test R2 0.639, 2164 s
+repeat 1 fold 2 KANO_full: selection epoch 100: best 2.008 at 30
+repeat 1 fold 1 KANO_graph: best epoch 27, stopped 327, test R2 0.624, 2110 s
+repeat 1 fold 0 KANO_graph: selection epoch 600: best 1.426 at 554
+repeat 1 fold 2 KANO_graph: selection epoch 100: best 2.010 at 97
+repeat 1 fold 2 KANO_full: selection epoch 200: best 2.008 at 30
+repeat 1 fold 3 KANO_full: selection epoch 100: best 1.682 at 41
+repeat 1 fold 0 KANO_graph: selection epoch 700: best 1.426 at 554
+repeat 1 fold 3 KANO_full: selection epoch 200: best 1.682 at 41
+repeat 1 fold 2 KANO_graph: selection epoch 200: best 1.999 at 191
+repeat 1 fold 2 KANO_full: selection epoch 300: best 2.008 at 246
+repeat 1 fold 0 KANO_graph: selection epoch 800: best 1.426 at 554
+repeat 1 fold 0 KANO_graph: selected 554 epochs (best 554, stopped 854); refitting
+repeat 1 fold 3 KANO_full: selection epoch 300: best 1.682 at 41
+repeat 1 fold 2 KANO_graph: selection epoch 300: best 1.998 at 224
+repeat 1 fold 2 KANO_full: selection epoch 400: best 2.005 at 359
+repeat 1 fold 3 KANO_full: selected 50 epochs (best 41, stopped 341); refitting
+repeat 1 fold 2 KANO_graph: selection epoch 400: best 1.998 at 224
+repeat 1 fold 2 KANO_full: selection epoch 500: best 2.000 at 495
+repeat 1 fold 3 KANO_full: best epoch 41, stopped 341, test R2 0.701, 1940 s
+repeat 1 fold 3 KANO_graph: selection epoch 100: best 1.712 at 30
+repeat 1 fold 2 KANO_graph: selection epoch 500: best 1.997 at 452
+repeat 1 fold 2 KANO_full: selection epoch 600: best 1.990 at 523
+repeat 1 fold 3 KANO_graph: selection epoch 200: best 1.712 at 30
+repeat 1 fold 2 KANO_graph: selection epoch 600: best 1.977 at 563
+repeat 1 fold 2 KANO_full: selection epoch 700: best 1.989 at 626
+repeat 1 fold 3 KANO_graph: selection epoch 300: best 1.712 at 30
+repeat 1 fold 3 KANO_graph: selected 50 epochs (best 30, stopped 330); refitting
+repeat 1 fold 2 KANO_graph: selection epoch 700: best 1.977 at 563
+repeat 1 fold 2 KANO_full: selection epoch 800: best 1.984 at 771
+repeat 1 fold 3 KANO_graph: best epoch 30, stopped 330, test R2 0.695, 1818 s
+repeat 1 fold 2 KANO_graph: selection epoch 800: best 1.977 at 563
+repeat 1 fold 2 KANO_full: selection epoch 900: best 1.971 at 844
+repeat 1 fold 4 KANO_full: selection epoch 100: best 1.231 at 52
+repeat 1 fold 2 KANO_graph: selection epoch 900: best 1.974 at 858
+repeat 1 fold 2 KANO_full: selection epoch 1000: best 1.968 at 1000
+repeat 1 fold 4 KANO_full: selection epoch 200: best 1.231 at 52
+repeat 1 fold 2 KANO_graph: selection epoch 1000: best 1.971 at 945
+repeat 1 fold 2 KANO_full: selection epoch 1100: best 1.968 at 1000
+repeat 1 fold 4 KANO_full: selection epoch 300: best 1.231 at 52
+repeat 1 fold 2 KANO_graph: selection epoch 1100: best 1.969 at 1030
+repeat 1 fold 2 KANO_full: selection epoch 1200: best 1.965 at 1156
+repeat 1 fold 4 KANO_full: selected 52 epochs (best 52, stopped 352); refitting
+repeat 1 fold 2 KANO_graph: selection epoch 1200: best 1.965 at 1187
+repeat 1 fold 2 KANO_full: selection epoch 1300: best 1.965 at 1156
+repeat 1 fold 4 KANO_full: best epoch 52, stopped 352, test R2 0.533, 2403 s
+repeat 1 fold 2 KANO_graph: selection epoch 1300: best 1.965 at 1187
+repeat 1 fold 2 KANO_full: selection epoch 1400: best 1.962 at 1386
+repeat 1 fold 4 KANO_graph: selection epoch 100: best 1.261 at 46
+repeat 1 fold 0 KANO_graph: best epoch 554, stopped 854, test R2 0.824, 9398 s
+repeat 1 fold 2 KANO_graph: selection epoch 1400: best 1.965 at 1187
+repeat 1 fold 2 KANO_full: selection epoch 1500: best 1.959 at 1406
+repeat 1 fold 4 KANO_graph: selection epoch 200: best 1.261 at 46
+repeat 2 fold 0 KANO_full: selection epoch 100: best 1.425 at 36
+repeat 1 fold 2 KANO_graph: selected 1187 epochs (best 1187, stopped 1487); refitting
+repeat 1 fold 2 KANO_full: selection epoch 1600: best 1.959 at 1406
+repeat 1 fold 4 KANO_graph: selection epoch 300: best 1.261 at 46
+repeat 2 fold 0 KANO_full: selection epoch 200: best 1.425 at 36
+repeat 1 fold 4 KANO_graph: selected 50 epochs (best 46, stopped 346); refitting
+repeat 1 fold 2 KANO_full: selection epoch 1700: best 1.959 at 1406
+repeat 1 fold 2 KANO_full: selected 1406 epochs (best 1406, stopped 1706); refitting
+repeat 2 fold 0 KANO_full: selection epoch 300: best 1.425 at 36
+repeat 2 fold 0 KANO_full: selected 50 epochs (best 36, stopped 336); refitting
+repeat 1 fold 4 KANO_graph: best epoch 46, stopped 346, test R2 0.503, 3027 s
+repeat 2 fold 0 KANO_graph: selection epoch 100: best 1.658 at 39
+repeat 2 fold 0 KANO_full: best epoch 36, stopped 336, test R2 0.564, 3057 s
+repeat 2 fold 1 KANO_full: selection epoch 100: best 1.367 at 45
+repeat 2 fold 0 KANO_graph: selection epoch 200: best 1.658 at 39
+repeat 2 fold 1 KANO_full: selection epoch 200: best 1.367 at 45
+repeat 2 fold 0 KANO_graph: selection epoch 300: best 1.651 at 300
+repeat 2 fold 1 KANO_full: selection epoch 300: best 1.367 at 45
+repeat 2 fold 1 KANO_full: selected 50 epochs (best 45, stopped 345); refitting
+repeat 2 fold 0 KANO_graph: selection epoch 400: best 1.639 at 367
+repeat 2 fold 1 KANO_full: best epoch 45, stopped 345, test R2 0.642, 2620 s
+repeat 2 fold 0 KANO_graph: selection epoch 500: best 1.635 at 499
+repeat 2 fold 1 KANO_graph: selection epoch 100: best 1.315 at 37
+repeat 2 fold 0 KANO_graph: selection epoch 600: best 1.622 at 598
+repeat 2 fold 1 KANO_graph: selection epoch 200: best 1.315 at 37
+repeat 2 fold 0 KANO_graph: selection epoch 700: best 1.622 at 598
+repeat 2 fold 1 KANO_graph: selection epoch 300: best 1.315 at 37
+repeat 2 fold 1 KANO_graph: selected 50 epochs (best 37, stopped 337); refitting
+repeat 2 fold 0 KANO_graph: selection epoch 800: best 1.618 at 725
+repeat 2 fold 1 KANO_graph: best epoch 37, stopped 337, test R2 0.645, 2417 s
+repeat 2 fold 0 KANO_graph: selection epoch 900: best 1.618 at 725
+repeat 2 fold 2 KANO_full: selection epoch 100: best 1.401 at 24
+repeat 2 fold 0 KANO_graph: selection epoch 1000: best 1.609 at 908
+repeat 2 fold 2 KANO_full: selection epoch 200: best 1.401 at 24
+repeat 2 fold 0 KANO_graph: selection epoch 1100: best 1.609 at 908
+repeat 2 fold 2 KANO_full: selection epoch 300: best 1.401 at 24
+repeat 2 fold 2 KANO_full: selected 50 epochs (best 24, stopped 324); refitting
+repeat 2 fold 0 KANO_graph: selection epoch 1200: best 1.609 at 908
+repeat 2 fold 0 KANO_graph: selected 908 epochs (best 908, stopped 1208); refitting
+repeat 2 fold 2 KANO_full: best epoch 24, stopped 324, test R2 0.810, 2963 s
+repeat 2 fold 2 KANO_graph: selection epoch 100: best 1.431 at 77
+repeat 2 fold 2 KANO_graph: selection epoch 200: best 1.431 at 77
+repeat 2 fold 2 KANO_graph: selection epoch 300: best 1.431 at 77
+repeat 2 fold 2 KANO_graph: selected 77 epochs (best 77, stopped 377); refitting
+repeat 2 fold 2 KANO_graph: best epoch 77, stopped 377, test R2 0.764, 3272 s
+repeat 2 fold 3 KANO_full: selection epoch 100: best 1.401 at 35
+repeat 2 fold 3 KANO_full: selection epoch 200: best 1.401 at 35
+repeat 2 fold 3 KANO_full: selection epoch 300: best 1.401 at 35
+repeat 2 fold 3 KANO_full: selected 50 epochs (best 35, stopped 335); refitting
+repeat 2 fold 3 KANO_full: best epoch 35, stopped 335, test R2 0.465, 2348 s
+repeat 2 fold 3 KANO_graph: selection epoch 100: best 1.474 at 60
+repeat 1 fold 2 KANO_graph: best epoch 1187, stopped 1487, test R2 0.795, 24317 s
+repeat 2 fold 3 KANO_graph: selection epoch 200: best 1.474 at 60
+repeat 2 fold 4 KANO_full: selection epoch 100: best 1.368 at 30
+repeat 2 fold 3 KANO_graph: selection epoch 300: best 1.474 at 60
+repeat 2 fold 4 KANO_full: selection epoch 200: best 1.368 at 30
+repeat 2 fold 3 KANO_graph: selected 60 epochs (best 60, stopped 360); refitting
+repeat 2 fold 4 KANO_full: selection epoch 300: best 1.368 at 30
+repeat 2 fold 4 KANO_full: selected 50 epochs (best 30, stopped 330); refitting
+repeat 2 fold 3 KANO_graph: best epoch 60, stopped 360, test R2 0.454, 2684 s
+repeat 2 fold 4 KANO_full: best epoch 30, stopped 330, test R2 0.730, 2262 s
+repeat 2 fold 4 KANO_graph: selection epoch 100: best 1.461 at 26
+repeat 3 fold 0 KANO_full: selection epoch 100: best 1.503 at 36
+repeat 2 fold 4 KANO_graph: selection epoch 200: best 1.461 at 26
+repeat 3 fold 0 KANO_full: selection epoch 200: best 1.503 at 36
+repeat 2 fold 4 KANO_graph: selection epoch 300: best 1.461 at 26
+repeat 2 fold 4 KANO_graph: selected 50 epochs (best 26, stopped 326); refitting
+repeat 1 fold 2 KANO_full: best epoch 1406, stopped 1706, test R2 0.747, 28358 s
+repeat 3 fold 0 KANO_full: selection epoch 300: best 1.503 at 36
+repeat 3 fold 0 KANO_full: selected 50 epochs (best 36, stopped 336); refitting
+repeat 2 fold 4 KANO_graph: best epoch 26, stopped 326, test R2 0.733, 2171 s
+repeat 3 fold 0 KANO_graph: selection epoch 100: best 1.536 at 25
+repeat 2 fold 0 KANO_graph: best epoch 908, stopped 1208, test R2 0.579, 19426 s
+repeat 3 fold 1 KANO_full: selection epoch 100: best 1.651 at 30
+repeat 3 fold 0 KANO_full: best epoch 36, stopped 336, test R2 0.636, 2372 s
+repeat 3 fold 0 KANO_graph: selection epoch 200: best 1.536 at 25
+repeat 3 fold 1 KANO_graph: selection epoch 100: best 1.641 at 40
+repeat 3 fold 2 KANO_full: selection epoch 100: best 1.662 at 42
+repeat 3 fold 1 KANO_full: selection epoch 200: best 1.651 at 30
+repeat 3 fold 0 KANO_graph: selection epoch 300: best 1.536 at 25
+repeat 3 fold 0 KANO_graph: selected 50 epochs (best 25, stopped 325); refitting
+repeat 3 fold 1 KANO_graph: selection epoch 200: best 1.641 at 40
+repeat 3 fold 2 KANO_full: selection epoch 200: best 1.662 at 42
+repeat 3 fold 1 KANO_full: selection epoch 300: best 1.651 at 30
+repeat 3 fold 1 KANO_full: selected 50 epochs (best 30, stopped 330); refitting
+repeat 3 fold 0 KANO_graph: best epoch 25, stopped 325, test R2 0.652, 2368 s
+repeat 3 fold 1 KANO_graph: selection epoch 300: best 1.641 at 40
+repeat 3 fold 2 KANO_full: selection epoch 300: best 1.662 at 42
+repeat 3 fold 1 KANO_graph: selected 50 epochs (best 40, stopped 340); refitting
+repeat 3 fold 2 KANO_full: selected 50 epochs (best 42, stopped 342); refitting
+repeat 3 fold 1 KANO_full: best epoch 30, stopped 330, test R2 0.671, 2261 s
+repeat 3 fold 2 KANO_graph: selection epoch 100: best 1.629 at 44
+repeat 3 fold 1 KANO_graph: best epoch 40, stopped 340, test R2 0.648, 2272 s
+repeat 3 fold 2 KANO_full: best epoch 42, stopped 342, test R2 0.658, 2135 s
+repeat 3 fold 3 KANO_full: selection epoch 100: best 2.047 at 23
+repeat 3 fold 2 KANO_graph: selection epoch 200: best 1.629 at 44
+repeat 3 fold 3 KANO_graph: selection epoch 100: best 2.104 at 35
+repeat 3 fold 4 KANO_full: selection epoch 100: best 1.516 at 31
+repeat 3 fold 3 KANO_full: selection epoch 200: best 2.047 at 23
+repeat 3 fold 2 KANO_graph: selection epoch 300: best 1.629 at 44
+repeat 3 fold 4 KANO_full: selection epoch 200: best 1.516 at 31
+repeat 3 fold 2 KANO_graph: selected 50 epochs (best 44, stopped 344); refitting
+repeat 3 fold 3 KANO_graph: selection epoch 200: best 2.104 at 35
+repeat 3 fold 3 KANO_full: selection epoch 300: best 2.047 at 23
+repeat 3 fold 3 KANO_full: selected 50 epochs (best 23, stopped 323); refitting
+repeat 3 fold 4 KANO_full: selection epoch 300: best 1.516 at 31
+repeat 3 fold 4 KANO_full: selected 50 epochs (best 31, stopped 331); refitting
+repeat 3 fold 3 KANO_graph: selection epoch 300: best 2.104 at 35
+repeat 3 fold 2 KANO_graph: best epoch 44, stopped 344, test R2 0.627, 2134 s
+repeat 3 fold 3 KANO_graph: selected 50 epochs (best 35, stopped 335); refitting
+repeat 3 fold 3 KANO_full: best epoch 23, stopped 323, test R2 0.642, 1926 s
+repeat 3 fold 4 KANO_full: best epoch 31, stopped 331, test R2 0.461, 1712 s
+repeat 3 fold 4 KANO_graph: selection epoch 100: best 1.560 at 40
+repeat 3 fold 3 KANO_graph: best epoch 35, stopped 335, test R2 0.642, 1958 s
+repeat 4 fold 0 KANO_full: selection epoch 100: best 1.315 at 30
+repeat 3 fold 4 KANO_graph: selection epoch 200: best 1.560 at 40
+repeat 4 fold 0 KANO_graph: selection epoch 100: best 1.348 at 48
+repeat 4 fold 1 KANO_full: selection epoch 100: best 1.668 at 35
+repeat 4 fold 0 KANO_full: selection epoch 200: best 1.315 at 30
+repeat 3 fold 4 KANO_graph: selection epoch 300: best 1.560 at 40
+repeat 4 fold 0 KANO_graph: selection epoch 200: best 1.348 at 48
+repeat 3 fold 4 KANO_graph: selected 50 epochs (best 40, stopped 340); refitting
+repeat 4 fold 1 KANO_full: selection epoch 200: best 1.668 at 35
+repeat 4 fold 0 KANO_full: selection epoch 300: best 1.315 at 30
+repeat 4 fold 0 KANO_full: selected 50 epochs (best 30, stopped 330); refitting
+repeat 4 fold 0 KANO_graph: selection epoch 300: best 1.348 at 48
+repeat 3 fold 4 KANO_graph: best epoch 40, stopped 340, test R2 0.424, 1937 s
+repeat 4 fold 1 KANO_full: selection epoch 300: best 1.668 at 35
+repeat 4 fold 0 KANO_graph: selected 50 epochs (best 48, stopped 348); refitting
+repeat 4 fold 1 KANO_full: selected 50 epochs (best 35, stopped 335); refitting
+repeat 4 fold 0 KANO_full: best epoch 30, stopped 330, test R2 0.555, 2205 s
+repeat 4 fold 1 KANO_graph: selection epoch 100: best 1.579 at 32
+repeat 4 fold 0 KANO_graph: best epoch 48, stopped 348, test R2 0.554, 2318 s
+repeat 4 fold 1 KANO_full: best epoch 35, stopped 335, test R2 0.730, 2220 s
+repeat 4 fold 2 KANO_full: selection epoch 100: best 1.639 at 22
+repeat 4 fold 1 KANO_graph: selection epoch 200: best 1.579 at 32
+repeat 4 fold 2 KANO_graph: selection epoch 100: best 1.639 at 18
+repeat 4 fold 3 KANO_full: selection epoch 100: best 1.527 at 33
+repeat 4 fold 2 KANO_full: selection epoch 200: best 1.639 at 22
+repeat 4 fold 1 KANO_graph: selection epoch 300: best 1.579 at 32
+repeat 4 fold 1 KANO_graph: selected 50 epochs (best 32, stopped 332); refitting
+repeat 4 fold 2 KANO_graph: selection epoch 200: best 1.639 at 18
+repeat 4 fold 3 KANO_full: selection epoch 200: best 1.527 at 33
+repeat 4 fold 2 KANO_full: selection epoch 300: best 1.639 at 22
+repeat 4 fold 2 KANO_full: selected 50 epochs (best 22, stopped 322); refitting
+repeat 4 fold 1 KANO_graph: best epoch 32, stopped 332, test R2 0.719, 2306 s
+repeat 4 fold 2 KANO_graph: selection epoch 300: best 1.639 at 18
+repeat 4 fold 2 KANO_graph: selected 50 epochs (best 18, stopped 318); refitting
+repeat 4 fold 3 KANO_full: selection epoch 300: best 1.527 at 33
+repeat 4 fold 2 KANO_full: best epoch 22, stopped 322, test R2 0.701, 2310 s
+repeat 4 fold 3 KANO_full: selected 50 epochs (best 33, stopped 333); refitting
+repeat 4 fold 3 KANO_graph: selection epoch 100: best 1.472 at 30
+repeat 4 fold 2 KANO_graph: best epoch 18, stopped 318, test R2 0.669, 2284 s
+repeat 4 fold 4 KANO_full: selection epoch 100: best 1.450 at 28
+repeat 4 fold 3 KANO_graph: selection epoch 200: best 1.472 at 30
+repeat 4 fold 3 KANO_full: best epoch 33, stopped 333, test R2 0.599, 2564 s
+repeat 4 fold 4 KANO_graph: selection epoch 100: best 1.519 at 26
+repeat 4 fold 4 KANO_full: selection epoch 200: best 1.450 at 28
+repeat 4 fold 4 KANO_graph: selection epoch 200: best 1.519 at 26
+repeat 4 fold 3 KANO_graph: selection epoch 300: best 1.472 at 30
+repeat 5 fold 0 KANO_full: selection epoch 100: best 1.574 at 60
+repeat 4 fold 4 KANO_full: selection epoch 300: best 1.450 at 28
+repeat 4 fold 3 KANO_graph: selected 50 epochs (best 30, stopped 330); refitting
+repeat 4 fold 4 KANO_full: selected 50 epochs (best 28, stopped 328); refitting
+repeat 4 fold 4 KANO_graph: selection epoch 300: best 1.519 at 26
+repeat 4 fold 4 KANO_graph: selected 50 epochs (best 26, stopped 326); refitting
+repeat 5 fold 0 KANO_full: selection epoch 200: best 1.574 at 60
+repeat 4 fold 4 KANO_full: best epoch 28, stopped 328, test R2 0.685, 1816 s
+repeat 4 fold 3 KANO_graph: best epoch 30, stopped 330, test R2 0.570, 2375 s
+repeat 4 fold 4 KANO_graph: best epoch 26, stopped 326, test R2 0.706, 1786 s
+repeat 5 fold 0 KANO_full: selection epoch 300: best 1.574 at 60
+repeat 5 fold 0 KANO_graph: selection epoch 100: best 1.549 at 28
+repeat 5 fold 1 KANO_full: selection epoch 100: best 1.358 at 26
+repeat 5 fold 0 KANO_full: selected 60 epochs (best 60, stopped 360); refitting
+repeat 5 fold 1 KANO_graph: selection epoch 100: best 1.267 at 22
+repeat 5 fold 0 KANO_graph: selection epoch 200: best 1.549 at 28
+repeat 5 fold 1 KANO_full: selection epoch 200: best 1.358 at 26
+repeat 5 fold 1 KANO_graph: selection epoch 200: best 1.267 at 22
+repeat 5 fold 0 KANO_full: best epoch 60, stopped 360, test R2 0.492, 2453 s
+repeat 5 fold 1 KANO_full: selection epoch 300: best 1.358 at 26
+repeat 5 fold 0 KANO_graph: selection epoch 300: best 1.549 at 28
+repeat 5 fold 1 KANO_full: selected 50 epochs (best 26, stopped 326); refitting
+repeat 5 fold 0 KANO_graph: selected 50 epochs (best 28, stopped 328); refitting
+repeat 5 fold 1 KANO_graph: selection epoch 300: best 1.267 at 22
+repeat 5 fold 2 KANO_full: selection epoch 100: best 1.455 at 36
+repeat 5 fold 1 KANO_graph: selected 50 epochs (best 22, stopped 322); refitting
+repeat 5 fold 1 KANO_full: best epoch 26, stopped 326, test R2 0.723, 2096 s
+repeat 5 fold 2 KANO_full: selection epoch 200: best 1.455 at 36
+repeat 5 fold 0 KANO_graph: best epoch 28, stopped 328, test R2 0.460, 2181 s
+repeat 5 fold 1 KANO_graph: best epoch 22, stopped 322, test R2 0.727, 2062 s
+repeat 5 fold 2 KANO_graph: selection epoch 100: best 1.553 at 30
+repeat 5 fold 2 KANO_full: selection epoch 300: best 1.455 at 36
+repeat 5 fold 3 KANO_full: selection epoch 100: best 1.534 at 28
+repeat 5 fold 2 KANO_full: selected 50 epochs (best 36, stopped 336); refitting
+repeat 5 fold 3 KANO_graph: selection epoch 100: best 1.378 at 88
+repeat 5 fold 2 KANO_graph: selection epoch 200: best 1.553 at 30
+repeat 5 fold 3 KANO_full: selection epoch 200: best 1.534 at 28
+repeat 5 fold 2 KANO_full: best epoch 36, stopped 336, test R2 0.597, 2061 s
+repeat 5 fold 3 KANO_graph: selection epoch 200: best 1.374 at 192
+repeat 5 fold 2 KANO_graph: selection epoch 300: best 1.553 at 30
+repeat 5 fold 3 KANO_full: selection epoch 300: best 1.534 at 28
+repeat 5 fold 2 KANO_graph: selected 50 epochs (best 30, stopped 330); refitting
+repeat 5 fold 3 KANO_full: selected 50 epochs (best 28, stopped 328); refitting
+repeat 5 fold 3 KANO_graph: selection epoch 300: best 1.371 at 273
+repeat 5 fold 4 KANO_full: selection epoch 100: best 1.184 at 34
+repeat 5 fold 2 KANO_graph: best epoch 30, stopped 330, test R2 0.598, 2029 s
+repeat 5 fold 3 KANO_graph: selection epoch 400: best 1.371 at 334
+repeat 5 fold 4 KANO_full: selection epoch 200: best 1.184 at 34
+repeat 5 fold 3 KANO_full: best epoch 28, stopped 328, test R2 0.688, 2169 s
+repeat 5 fold 4 KANO_graph: selection epoch 100: best 1.193 at 39
+repeat 5 fold 3 KANO_graph: selection epoch 500: best 1.368 at 488
+repeat 5 fold 4 KANO_full: selection epoch 300: best 1.184 at 34
+repeat 5 fold 4 KANO_full: selected 50 epochs (best 34, stopped 334); refitting
+repeat 5 fold 4 KANO_graph: selection epoch 200: best 1.193 at 39
+repeat 5 fold 3 KANO_graph: selection epoch 600: best 1.359 at 584
+repeat 5 fold 4 KANO_full: best epoch 34, stopped 334, test R2 0.791, 1929 s
+repeat 5 fold 4 KANO_graph: selection epoch 300: best 1.193 at 39
+repeat 5 fold 3 KANO_graph: selection epoch 700: best 1.359 at 584
+repeat 5 fold 4 KANO_graph: selected 50 epochs (best 39, stopped 339); refitting
+repeat 5 fold 3 KANO_graph: selection epoch 800: best 1.359 at 584
+repeat 5 fold 4 KANO_graph: best epoch 39, stopped 339, test R2 0.780, 1617 s
+repeat 5 fold 3 KANO_graph: selected 584 epochs (best 584, stopped 884); refitting
+repeat 5 fold 3 KANO_graph: best epoch 584, stopped 884, test R2 0.702, 6756 s
+repeat 0:
+               R2   RMSE
+model                   
+KANO_full   0.602  1.526
+KANO_graph  0.596  1.542
+repeat 1:
+               R2   RMSE
+model                   
+KANO_full   0.673  1.385
+KANO_graph  0.688  1.337
+repeat 2:
+               R2   RMSE
+model                   
+KANO_full   0.642  1.442
+KANO_graph  0.635  1.459
+repeat 3:
+               R2   RMSE
+model                   
+KANO_full   0.614  1.505
+KANO_graph  0.598  1.533
+repeat 4:
+               R2   RMSE
+model                   
+KANO_full   0.654  1.415
+KANO_graph  0.643  1.435
+repeat 5:
+               R2   RMSE
+model                   
+KANO_full   0.658  1.406
+KANO_graph  0.654  1.412

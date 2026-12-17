@@ -1,0 +1,17 @@
+--- nested_features.py.orig	2026-12-09 20:49:31.996065630 +0900
++++ nested_features.py	2026-12-09 20:49:32.024778208 +0900
+@@ -22,7 +22,7 @@
+  T.scale_graph=select; scores=[]
+  for k in (3,6,9):
+   active=order[:k]
+-  for epochs,rmse in T.run_fit(raw,it,iv,'GINE_full',17,160,True).items():scores.append((rmse,k,epochs))
++  s=T.run_fit(raw,it,iv,'GINE_full',17,None,True);scores.append((s['best_rmse'],k,max(int(s['best_epoch']),T.SWA)))  # revision: early stopping
+  err,k,epochs=min(scores);active=rank(descriptors(raw,outer),obs.loc[outer])[:k]
+  pr=np.mean([T.run_fit(raw,outer,test.row_id.to_numpy(),'GINE_full',s,epochs,False)[0] for s in T.SEEDS],axis=0,dtype=float)
+  out=test.assign(predicted=pr,features=k,epochs=epochs,selected_descriptors='|'.join(T.TABULAR_FEATURE_NAMES_V23[i] for i in active))
+@@ -32,4 +32,4 @@
+  with ProcessPoolExecutor(max_workers=5) as pool:results=list(pool.map(evaluate,range(5)))
+  pd.concat([r[0] for r in results]).to_csv(R/'nested_feature_predictions.csv',index=False)
+  pd.concat([r[1] for r in results]).to_csv(R/'nested_feature_selection.csv',index=False)
+-
++

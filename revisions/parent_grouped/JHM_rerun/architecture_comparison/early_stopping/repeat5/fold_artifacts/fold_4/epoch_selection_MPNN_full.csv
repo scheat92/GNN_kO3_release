@@ -1,0 +1,2 @@
+model,outer_fold,epochs,inner_rmse,stopped_epoch
+MPNN_full,4,856,1.087701719661391,1156

@@ -1,0 +1,2 @@
+model,outer_fold,epochs,inner_rmse,stopped_epoch
+MPNN_graph,1,1014,1.246290995819073,1314

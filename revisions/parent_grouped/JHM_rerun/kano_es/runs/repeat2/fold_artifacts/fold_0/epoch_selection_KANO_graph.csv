@@ -1,0 +1,2 @@
+model,outer_fold,epochs,inner_rmse,stopped_epoch,seconds_selection,seconds_total
+KANO_graph,0,908,1.6090479346234778,1208,8109,19426

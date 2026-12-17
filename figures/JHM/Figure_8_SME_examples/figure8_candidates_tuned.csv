@@ -1,0 +1,339 @@
+row_id,record_id,compound,parent_id,cohort,logk,predicted,error,fg_name,atoms,sme
+381,release-381,tetrahydrothiophene,RAOIDOHSFRTOEL,Aliphatic S,6.2788,5.2508,-1.0279,Thioether_Sulfide,3,3.3258
+380,release-380,tert-butyl thiol,WMXCDAVJEZZYLT,Aliphatic S,5.8062,4.3568,-1.4493,Thioether_Sulfide,4,2.825
+368,release-368,dipheynyl sulfide,LTYMSROWYAPPGB,Aliphatic S,5.9294,4.5418,-1.3877,Thioether_Sulfide,6,2.7076
+367,release-367,dimethyl sulfide,QMMFVYPAHWMCMS,Aliphatic S,6.1461,5.7721,-0.374,Thioether_Sulfide,1,2.1979
+345,release-345,(S)-S-tert-butyl 2-methylpropane-2-sulfinothioate,ZFKIFCIQBZYNIQ,Aliphatic S,0.716,2.9508,2.2348,Thioether_Sulfide,4,1.5917
+359,release-359,2-methylthiazoline,JUIQOABNSLTJSW,Aliphatic S,4.2788,2.4985,-1.7803,Thioether_Sulfide,5,1.574
+39,release-39,Molinate,DEDOPGXGGQYYMW,Aliphatic S,2.6021,1.932,-0.6701,Thioether_Sulfide,2,1.3869
+364,release-364,aldicarb,QGLZXHRNAYXIBU,Aliphatic S,5.8167,3.411,-2.4058,Thioether_Sulfide,10,1.2152
+374,release-374,Methomyl,UHXUZOCRWCRNSJ,Aliphatic S,1.8388,4.4197,2.5808,Thioether_Sulfide,8,1.21
+285,release-285,"S-ethyl-N,N-dipropylthiocarbamate",GUVLYNGULCJVDO,Aliphatic S,2.699,1.0805,-1.6185,Thioether_Sulfide,9,0.9544
+379,release-379,S-(2-acetamidoethyl)2-acetamidoethane-1-sulfinothioate,MDRSCZVLVWVUTC,Aliphatic S,1.1139,1.2687,0.1548,Thioether_Sulfide,6,0.7994
+370,release-370,furfuryl-methyl-sulfide,SKSFHXVDHVKIBN,Aliphatic S,6.415,6.1093,-0.3056,Thioether_Sulfide,1,0.3769
+360,release-360,"3,3'-dithiodipropionic acid (dianion)",YCLSOMLVSHPPFV,Aliphatic S,5.4624,2.8016,-2.6608,Thioether_Sulfide,5,0.0684
+388,release-388,"trans-4,5-dihydroxy-1,2-dithiane",YPGMOWHXEQDBBV,Aliphatic S,5.3686,4.3038,-1.0648,Thioether_Sulfide,4,0.0468
+298,release-298,"trans-1,2-Dithiane-4,5-diol",YPGMOWHXEQDBBV,Aliphatic S,5.3222,4.5628,-0.7594,Thioether_Sulfide,5,0.0416
+178,release-178,bis(2-Hydroxyethyl)disulfide,KYNFOMQIXZUKRK,Aliphatic S,5.2304,3.5507,-1.6798,Thioether_Sulfide,3,0.0112
+430,release-430,Allyl alcohol,XXROGKLTLUQVRX,Alkene,2.3222,5.1414,2.8192,Alkene,0 1,4.9901
+401,release-401,"cis-2-buten-1,4-diol",ORTVZLZNOYNASJ,Alkene,4.0792,4.837,0.7578,Alkene,1 2,4.8691
+392,release-392,3-buten-1-ol,ZSPTYLOMNJNZNG,Alkene,5.5563,4.5891,-0.9672,Alkene,0 1,4.8531
+240,release-240,Methacrylic acid,CERQOIWHTDAKMF,Alkene,5.1761,4.7572,-0.4189,Alkene,1 2,4.6636
+277,release-277,Propene,QQONPFPTGQHPMA,Alkene,5.9031,4.852,-1.0511,Alkene,1 2,4.6567
+190,release-190,cis-3-Hexen-1-ol,UFLHIIWVXFIJGU,Alkene,5.7324,4.3022,-1.4302,Alkene,2 3,4.6049
+327,release-327,Lovastatin,IDGAYATWJVZTRV,Alkene,5.9777,5.1572,-0.8205,Alkene,13 14,4.4713
+154,release-154,Acrylic acid,NIXOWILDQLNWCW,Alkene,4.4472,4.2719,-0.1753,Alkene,0 1,4.4184
+1057,W26-057,methacrolein,STNJBCKSHOAVAJ,Alkene,4.3802,5.0922,0.712,Alkene,1 2,4.3685
+15,release-15,acrylonitrile,NLHHRLWOUZZQLW,Alkene,2.8261,4.3123,1.4862,Alkene,0 1,4.2763
+133,release-133,4-Nitrocinnamic acid (anion),XMMRNCHTDONGRJ,Alkene,5.0792,4.4356,-0.6436,Alkene,3 4,4.176
+328,release-328,Simvastatin,OAAYTJPJHBKBSJ,Alkene,5.7853,5.7211,-0.0643,Alkene,14 15,4.1489
+181,release-181,But-1-en-2-ol,IKZZIQXKLWDPCD,Alkene,4.8976,4.4267,-0.4709,Alkene,2 3,4.1215
+410,release-410,trans-2-methyl-2-butenal,ACWQBUSCFPJUPN,Alkene,4.6232,4.9165,0.2932,Alkene,1 2,3.926
+411,release-411,trans-2-pentanal,DTCCTIQRPGSLPT,Alkene,4.0,5.094,1.094,Alkene,2 3,3.7808
+312,release-312,Vinyl acetate,XTXRWKRVRITETP,Alkene,5.2041,3.7888,-1.4154,Alkene,4 5,3.7793
+399,release-399,"cis-1,4-dichloro-2-butene",FQDIANVAWVHZIR,Alkene,4.2788,3.992,-0.2867,Alkene,1 2,3.7557
+5,release-5,2-hexenoic acid (anion),NIONDZDPPYHYKY,Alkene,5.3802,5.6105,0.2303,Alkene,3 4,3.6687
+31,release-31,Cinnamic acid,WBYWAXJHAXSJNI,Alkene,4.787,4.6338,-0.1532,Alkene,6 7,3.5414
+314,release-314,Vinyl chloride,BZHJMEDXRYGGRV,Alkene,4.1461,3.9225,-0.2236,Alkene,0 1,3.5232
+153,release-153,Acrylamide,HRPVXLWXLXDGHG,Alkene,5.0,3.7902,-1.2098,Alkene,0 1,3.4809
+313,release-313,Vinyl bromide,INLLPKCGLOXCIV,Alkene,4.0,4.0007,0.0007,Alkene,0 1,3.4786
+14,release-14,acrylic acid (anion),NIXOWILDQLNWCW,Alkene,5.2041,5.0878,-0.1163,Alkene,0 1,3.4153
+44,release-44,β-cyclocitral,MOQGCGNUWBPGTQ,Alkene,3.7118,4.0708,0.359,Alkene,1 2,3.402
+318,release-318,Vinylsulfonate ion (anion),NLVXSWCKKBEXTG,Alkene,3.9191,3.7528,-0.1663,Alkene,0 1,3.3889
+393,release-393,3-buten-2-ol,MKUWVMRNQOOSAT,Alkene,4.9956,3.3115,-1.6842,Alkene,2 3,3.381
+431,release-431,Allylbenzene,HJWLCRVIBGQPNF,Alkene,5.0792,4.3145,-0.7647,Alkene,0 1,3.2409
+199,release-199,Diethyl vinylphosphonate,DREPONDJUKIQLX,Alkene,3.5185,3.6972,0.1787,Alkene,5 6,3.1948
+36,release-36,Maleic acid,VZCYOOQTPOCHFL,Alkene,2.6611,3.2122,0.551,Alkene,0 1,3.1808
+33,release-33,Fumaric acid,VZCYOOQTPOCHFL,Alkene,3.8098,3.194,-0.6158,Alkene,0 1,3.1654
+389,release-389,1-acetyl-1-cyclohexane,LTYLUDGDHUEBGX,Alkene,5.301,4.5214,-0.7796,Alkene,3 4,3.0353
+75,release-75,1-Penten-3-one,JLIDVCMBCGBIEY,Alkene,4.7709,4.6576,-0.1132,Alkene,4 5,3.018
+241,release-241,Methacrylic acid (anion),CERQOIWHTDAKMF,Alkene,6.5682,5.2795,-1.2887,Alkene,0 1,3.0122
+32,release-32,Cinnamic acid (anion),WBYWAXJHAXSJNI,Alkene,5.8711,5.3295,-0.5416,Alkene,3 4,2.9696
+398,release-398,Cinnamate,WBYWAXJHAXSJNI,Alkene,5.9494,5.3268,-0.6226,Alkene,6 7,2.9619
+1066,W26-066,methyl vinyl ketone,FUSUHKVFWTUUBE,Alkene,4.6435,4.8354,0.1919,Alkene,3 4,2.9415
+409,release-409,"trans-2-buten-1,4-dial",JGEMYUOFGVHXKV,Alkene,3.4771,3.6147,0.1376,Alkene,0 1,2.9209
+47,release-47,"1,1-Dichloroethene",LGXVIGDEPROXKC,Alkene,2.0414,2.6914,0.65,Alkene,0 1,2.8865
+189,release-189,"cis-1,2-Dichloroethene",KFUSEUYYWQURPO,Alkene,2.7324,2.7357,0.0034,Alkene,0 1,2.7701
+342,release-342,styrene,PPBRXRYQALVLMV,Alkene,5.0414,4.5173,-0.5241,Alkene,0 1,2.7502
+390,release-390,2-cyclopenten-1-one,BZKFMUIJRXWWQK,Alkene,3.6232,3.4964,-0.1269,Alkene,4 5,2.7458
+400,release-400,"cis-2-buten-1,4-dial",JGEMYUOFGVHXKV,Alkene,3.8451,3.4114,-0.4337,Alkene,0 1,2.7345
+239,release-239,Medroxyprogesterone,FRQMUZJSZHZSGN,Alkene,2.7466,3.6091,0.8625,Alkene,18 19,2.5518
+26,release-26,phenyl vinylsulfonate,CILDJVVXNMDAGY,Alkene,2.301,3.8585,1.5574,Alkene,0 1,2.5219
+403,release-403,maleic acid (monoanion),VZCYOOQTPOCHFL,Alkene,3.3802,4.0918,0.7115,Alkene,3 4,2.41
+274,release-274,Progesterone,RJKFOVLPORLFTN,Alkene,2.6812,3.613,0.9317,Alkene,14 15,2.4023
+315,release-315,Vinyl phosphonic acid,ZTWTYVWXUKTLCP,Alkene,4.0,3.1778,-0.8222,Alkene,0 1,2.3673
+28,release-28,"trans-1,2-dichloroethene",KFUSEUYYWQURPO,Alkene,3.8129,2.3286,-1.4843,Alkene,0 1,2.3618
+37,release-37,maleic acid (dianion),VZCYOOQTPOCHFL,Alkene,3.7847,4.2931,0.5084,Alkene,3 4,2.3035
+1083,W26-083,"1,1,2,3-tetrachloro-1,3-butadiene",RCBKHVTUYAGMLB,Alkene,2.4771,2.4823,0.0052,Alkene,0 1,2.3
+48,release-48,"1,1-Dichloropropene",ZAIDIVBQUMFXEC,Alkene,3.415,2.0597,-1.3553,Alkene,1 2,2.2495
+34,release-34,Fumaric acid (dianion),VZCYOOQTPOCHFL,Alkene,4.9756,4.2597,-0.7159,Alkene,3 4,2.2477
+402,release-402,fumaric acid (monoanion),VZCYOOQTPOCHFL,Alkene,4.3222,3.9067,-0.4155,Alkene,3 4,2.2441
+397,release-397,"4-cyclopentene-1,3-dione",MCFZBCCYOPSZLG,Alkene,2.3617,3.1943,0.8326,Alkene,3 4,2.1639
+235,release-235,Levonorgestrel,WWYNJERNGUHSAO,Alkene,3.1553,3.2478,0.0925,Alkene,16 17,1.4707
+188,release-188,"cis-1,2-Dibromoethene",UWTUEMKLYAGTNQ,Alkene,3.1761,2.2303,-0.9458,Alkene,0 1,1.4093
+19,release-19,Dichloromaleic acid,PNNFEYPWPCDLOC,Alkene,1.0,1.5237,0.5237,Alkene,0 1,1.1732
+405,release-405,sorbic aldehyde,BATOPAZDIZEVQF,Alkene,5.2553,5.2579,0.0026,Alkene,1 2,0.9028
+41,release-41,Sorbic acid,WSWCOQWTEOXDQX,Alkene,5.5743,5.3564,-0.2179,Alkene,1 2,0.8445
+182,release-182,Carbamazepine,FFGPTBGBLSHEPO,Alkene,5.4771,2.145,-3.3321,Alkene,6 7,0.8328
+42,release-42,sorbic acid (anion),WSWCOQWTEOXDQX,Alkene,6.1417,6.0472,-0.0944,Alkene,1 2,0.6967
+30,release-30,β-ionone,PSQYTAPXSHCGMF,Alkene,5.2041,4.43,-0.7741,Alkene,1 2,0.5548
+262,release-262,Norethindrone,VIKNJXKGJWUCNN,Alkene,3.3464,2.9413,-0.405,Alkene,15 16,0.5168
+1072,W26-072,"1,1,2,4,4-pentachloro-1,3-butadiene",WVFBDVFCOCLEFM,Alkene,1.0,1.1302,0.1302,Alkene,0 1,0.4451
+317,release-317,Vinyl phosphonic acid (dianion),ZTWTYVWXUKTLCP,Alkene,5.0,6.5391,1.5391,Alkene,0 1,0.3778
+300,release-300,Trichloroethene,XSTXAVWGXDQKEL,Alkene,1.1461,-0.1351,-1.2812,Alkene,0 1,0.294
+309,release-309,Tylosin (protonated),WBPYTXDJUQJLPQ,Alkene,4.8865,5.2293,0.3428,Alkene,46 48,0.2256
+299,release-299,"trans-cis-2,6-Nonadienal",HZYHMHHBBBSGHB,Alkene,5.9395,4.3464,-1.5931,Alkene,6 7,0.2214
+404,release-404,sorbic alcohol,MEIRRNXMZYDVDW,Alkene,5.8921,4.9144,-0.9777,Alkene,1 2,0.2036
+316,release-316,Vinyl phosphonic acid (monoanion),ZTWTYVWXUKTLCP,Alkene,4.4314,5.7926,1.3612,Alkene,0 1,0.1119
+1049,W26-049,isoprene,RRHGJUQNOFWUDK,Alkene,5.6128,5.2325,-0.3803,Alkene,1 2,0.0182
+59,release-59,"1,4-Benzoquinone",AZQWKYJCGOJGHM,Alkene,3.3979,2.4199,-0.9781,Alkene,0 1,-0.0059
+226,release-226,Hexachlorocyclopentadiene,VUNCWTMEJYMOOR,Alkene,1.9542,1.1952,-0.7591,Alkene,0 1,-0.0554
+407,release-407,"trans,trans-muconic acid (monoanion)",TXXHDPDFNKHHGW,Alkene,4.0792,5.0713,0.9921,Alkene,3 4,-0.0723
+406,release-406,"trans,trans-muconic acid",TXXHDPDFNKHHGW,Alkene,3.9191,4.573,0.6539,Alkene,5 6,-0.1084
+408,release-408,"trans,trans-muconic acid (dianion)",TXXHDPDFNKHHGW,Alkene,5.2304,5.3482,0.1177,Alkene,3 4,-0.1243
+1084,W26-084,"1,1,4,4-tetrachloro-1,3-butadiene",NDJKZBLOOIFFAS,Alkene,2.4314,1.8176,-0.6138,Alkene,4 5,-0.1539
+27,release-27,tetrachloroethene,CYTYCFOTNPOANT,Alkene,-1.301,0.8029,2.1039,Alkene,0 1,-0.2238
+17,release-17,cis-cis-muconic acid,TXXHDPDFNKHHGW,Alkene,4.4232,3.9465,-0.4767,Alkene,0 1,-0.226
+192,release-192,Cyclohexylamine,PAFZNILMFXTMIY,Alkylamine,4.6902,4.8849,0.1947,Alkylamine_PriSec,6,3.8067
+291,release-291,tert-Butylamine,YBRBMKDOPFTVDT,Alkylamine,4.6532,4.8782,0.225,Alkylamine_PriSec,4,3.4723
+283,release-283,sec-Butylamine,BHRZNVHARXXAHW,Alkylamine,4.716,4.7789,0.0629,Alkylamine_PriSec,4,3.3392
+252,release-252,Morpholine,YNAVUWVOSKDBBP,Alkylamine,5.2553,5.7502,0.4949,Alkylamine_PriSec,5,3.2031
+191,release-191,Cyclohexanemethylamine,AVKNGPAMCBSNSO,Alkylamine,4.8513,4.7422,-0.1091,Alkylamine_PriSec,7,3.0918
+307,release-307,Trimethylamine,GETQZCLCWQTVFV,Alkylamine,5.7076,7.1989,1.4914,Alkylamine_Tert,1,2.9899
+259,release-259,n-Butylamine,HQABUPZFAYXKJW,Alkylamine,5.0682,4.8553,-0.2129,Alkylamine_PriSec,4,2.8481
+214,release-214,Ethyl N-piperazine carboxylate,LNOQURRKNJKKBU,Alkylamine,6.0414,5.0561,-0.9853,Alkylamine_PriSec,8,2.6688
+273,release-273,Phenylalanine,COLNVLDHVKWLRT,Alkylamine,5.5821,4.5496,-1.0325,Alkylamine_PriSec,9,2.5682
+275,release-275,Proline,ONIBWKKTOPOVIA,Alkylamine,6.6335,5.66,-0.9735,Alkylamine_PriSec,6,2.4785
+311,release-311,Valine,KZSNJWFQEVHDMF,Alkylamine,4.8325,4.7689,-0.0636,Alkylamine_PriSec,7,2.4679
+220,release-220,Glutamine,ZDXPYRJPNDTMRX,Alkylamine,4.415,4.5616,0.1466,Alkylamine_PriSec,9,2.4446
+169,release-169,Atenolol,METKIMKYRPQLGS,Alkylamine,5.7993,6.6147,0.8153,Alkylamine_PriSec,3,2.423
+151,release-151,Acebutolol,GOEMGAFJFRBGGG,Alkylamine,5.4624,5.5703,0.1079,Alkylamine_PriSec,16,2.3778
+303,release-303,Triethylamine,ZMANZCXQSJIPKH,Alkylamine,6.6128,6.0143,-0.5985,Alkylamine_Tert,2,2.2829
+200,release-200,Diethylamine,HPNMFZURTQLUMO,Alkylamine,5.959,6.1476,0.1885,Alkylamine_PriSec,2,2.2759
+234,release-234,Leucine,ROHFNLRQFUQHCH,Alkylamine,4.7243,5.0732,0.3489,Alkylamine_PriSec,8,2.1698
+61,release-61,"1,4-Diazabicyclo[2.2.2]octane (monoprotonated)",IMNIMPAHZVJRPE,Alkylamine,3.5441,5.0795,1.5354,Alkylamine_Tert,5,2.1524
+292,release-292,Threonine,AYFVYJQAPQTCCC,Alkylamine,4.6532,4.9316,0.2784,Alkylamine_PriSec,6,2.1458
+247,release-247,Metoprolol,IUBSYMUCCVWXPE,Alkylamine,7.9345,5.9339,-2.0006,Alkylamine_PriSec,3,2.035
+336,release-336,daminozide,NOQGZXFMHARMLW,Alkylamine,5.6902,3.9659,-1.7243,Alkylamine_Tert,1,2.0074
+288,release-288,Spectinomycin (protonated),UNFWWIHTNXNPBV,Alkylamine,5.5185,5.024,-0.4945,Alkylamine_PriSec,1,1.9573
+231,release-231,Isoleucine,AGPKZVBTJJNPAG,Alkylamine,4.7482,4.8618,0.1136,Alkylamine_PriSec,8,1.9271
+203,release-203,Dimethylamine,ROSDSFDQCJNGOL,Alkylamine,7.2788,5.558,-1.7208,Alkylamine_PriSec,1,1.8686
+263,release-263,N-α-Acetyllysine,VEYYWZRYIYDQJM,Alkylamine,5.0128,4.4221,-0.5907,Alkylamine_PriSec,9,1.8361
+281,release-281,Roxithromycin,RXZBMPWDPOLZGW,Alkylamine,7.0,6.2606,-0.7394,Alkylamine_Tert,47,1.8081
+256,release-256,"N,N-Dimethylcyclohexylamine",SVYKKECYCPFKGB,Alkylamine,6.5682,5.8337,-0.7345,Alkylamine_Tert,1,1.741
+297,release-297,Tramadol,TVYLLZQTGLZFBW,Alkylamine,6.0,7.1558,1.1558,Alkylamine_Tert,1,1.7401
+264,release-264,N-ϵ-Acetyllysine,DTERQYGMUDWYAZ,Alkylamine,4.3802,4.6297,0.2495,Alkylamine_PriSec,12,1.6646
+176,release-176,Benzylamine,WGQKYBSKWIADBV,Alkylamine,4.7993,4.842,0.0427,Alkylamine_PriSec,7,1.6326
+166,release-166,Asparagine,DCXYFEDJOCDNAF,Alkylamine,4.6232,4.4841,-0.1391,Alkylamine_PriSec,5,1.6226
+74,release-74,1-Methylpyrrolidine,AVFZOVWCLRSYKC,Alkylamine,6.301,6.3022,0.0012,Alkylamine_Tert,1,1.6208
+284,release-284,Serine,MTCFGRXMJLQNBG,Alkylamine,5.1106,4.9321,-0.1784,Alkylamine_PriSec,5,1.585
+206,release-206,Dimethylethanolamine,UEEJHVSXFDXPFK,Alkylamine,7.0414,5.6967,-1.3447,Alkylamine_Tert,1,1.4206
+162,release-162,Anatoxin-a,SGNXVBOIDPPRJJ,Alkylamine,5.9395,6.0808,0.1412,Alkylamine_PriSec,11,1.3266
+223,release-223,Glycine,DHMQDGOQFOQNFH,Alkylamine,5.3181,4.9718,-0.3463,Alkylamine_PriSec,4,1.304
+236,release-236,Lincomycin,OJMMVQQUTAEWLP,Alkylamine,6.4409,5.686,-0.7549,Alkylamine_Tert,6,1.2001
+334,release-334,unsymmetrical dimethylhydrazine (protonated),RHUYHJGZWVXEHW,Alkylamine,3.7076,2.2775,-1.4301,Alkylamine_PriSec,3,1.1609
+310,release-310,Tylosine,WBPYTXDJUQJLPQ,Alkylamine,6.4314,7.0579,0.6265,Alkylamine_Tert,41,1.1056
+170,release-170,Azithromycin,MQTOSJVFKKJCRP,Alkylamine,6.7782,6.8518,0.0737,Alkylamine_Tert,40,0.8559
+184,release-184,Cephalexin (anion),ZAIPMKNFIOOWCQ,Alkylamine,4.9685,4.5877,-0.3808,Alkylamine_PriSec,18,0.8384
+245,release-245,Methylchloramine,QXJIABOUHLYVHP,Alkylamine,2.9085,3.3067,0.3983,Alkylamine_PriSec,1,0.7809
+335,release-335,unsymmetrical dimethylhydrazine,RHUYHJGZWVXEHW,Alkylamine,6.3222,6.0021,-0.3201,Alkylamine_Tert,1,0.6641
+205,release-205,Dimethylchloramine,MAGVJLLHDZWQFM,Alkylamine,3.2788,3.908,0.6292,Alkylamine_Tert,1,0.6209
+330,release-330,metformin,XZWYZXLIPXDOLR,Alkylamine,0.0792,0.6662,0.587,Alkylamine_PriSec,5,0.3592
+320,release-320,Creatinine,DDRJAANPRJIHGJ,Alkylamine,0.301,0.3099,0.0089,Alkylamine_PriSec,7,0.3529
+114,release-114,3H-Cytosine (protonated),OPTASPLRGRRNAP,Alkylamine,1.2553,0.4867,-0.7686,Alkylamine_PriSec,0,0.2406
+68,release-68,1H-7H-Aciclovir (protonated),MKUXAQIIEYXACX,Alkylamine,2.3979,2.1346,-0.2634,Alkylamine_PriSec,0,0.2303
+25,release-25,N-nitrosodimethylamine,UMFJAHHVKNCGLG,Alkylamine,-1.284,0.2604,1.5444,Alkylamine_Tert,1,0.1731
+69,release-69,1H-7H-Guanosine (protonated),NYHBQMYGNKIUIF,Alkylamine,2.4771,1.7262,-0.7509,Alkylamine_PriSec,0,0.1076
+324,release-324,N-nitrosodi-n-propylamine,YLKFDHTUAUWZPQ,Alkylamine,-1.3979,1.0187,2.4166,Alkylamine_Tert,3,0.0587
+287,release-287,Spectinomycin,UNFWWIHTNXNPBV,Alkylamine,6.1038,5.9352,-0.1686,Alkylamine_PriSec,16,0.0164
+249,release-249,Microcystin-LR,ZYZCGGRZINLQBL,Alkylamine,5.6128,7.9064,2.2936,Alkylamine_PriSec,53,-0.0068
+60,release-60,"1,4-Diazabicyclo[2.2.2]octane",IMNIMPAHZVJRPE,Alkylamine,6.5051,5.2403,-1.2648,Alkylamine_Tert,5,-0.011
+325,release-325,N-nitrosopyrrolidine,WNYADZVDBIBLJJ,Alkylamine,-0.3979,0.1826,0.5806,Alkylamine_Tert,2,-0.2533
+323,release-323,N-nitrosodiethylamine,WBNQDOYYEUMPFS,Alkylamine,1.4314,-1.1597,-2.5911,Alkylamine_Tert,2,-0.4113
+164,release-164,Anisole,RDOXTESZEPMUJZ,Aryl Ether,2.4624,4.0489,1.5865,Aryl_Alkoxy,0 1 2,3.2235
+76,release-76,1-Phenoxy-2-propanol,IBLKWZIFZMJLFL,Aryl Ether,2.5051,3.1874,0.6822,Aryl_Alkoxy,2 3 4,2.6062
+177,release-177,Bezafibrate,IIBYAHWJQTYFKB,Aryl Ether,2.7709,2.3787,-0.3921,Aryl_Alkoxy,1 6 7,2.4652
+18,release-18,clofibric acid,TXCGAZHTZHNUAI,Aryl Ether,2.211,1.3454,-0.8657,Aryl_Alkoxy,1 6 7,1.4856
+79,release-79,"2,4,6-Tribromoanisole",YXTRCOAFNXQTKL,Aryl Ether,-1.699,1.0879,2.7869,Aryl_Alkoxy,0 1 2,1.4355
+20,release-20,Gemfibrozil,HEMJJKBWTPKOJG,Aryl Ether,4.6595,2.8643,-1.7953,Aryl_Alkoxy,3 8 9,1.4132
+168,release-168,Atenolol (protonated),METKIMKYRPQLGS,Aryl Ether,2.0414,2.9605,0.9191,Aryl_Alkoxy,7 8 9,1.3983
+248,release-248,Metoprolol (protonated),IUBSYMUCCVWXPE,Aryl Ether,2.5185,2.3731,-0.1454,Aryl_Alkoxy,7 8 9,1.3129
+127,release-127,4-Methoxy-1-naphthalenesulfonic acid,NPLRGULPDAYSHW,Aryl Ether,3.5563,2.1061,-1.4502,Aryl_Alkoxy,0 1 2,1.2622
+100,release-100,2-Methyl-4-chlorophenoxypropionic acid,WNTGYJSOUMFZEP,Aryl Ether,1.0864,1.5041,0.4177,Aryl_Alkoxy,2 8 9,1.1242
+99,release-99,2-Methyl-4-chlorophenoxyacetic acid,WHKUVVPPKQRRBV,Aryl Ether,1.0682,1.3519,0.2837,Aryl_Alkoxy,2 8 9,0.9253
+258,release-258,Naproxen (anion),CMWTZPSULFXXJA,Aryl Ether,5.301,4.3292,-0.9719,Aryl_Alkoxy,0 1 2,0.8861
+150,release-150,Acebutolol (protonated),GOEMGAFJFRBGGG,Aryl Ether,1.7782,1.7878,0.0096,Aryl_Alkoxy,9 10 11,0.8586
+8,release-8,"3,4-dimethoxybenzene",ABDKAPXRBAPSQN,Aryl Ether,4.9494,4.5791,-0.3702,Aryl_Alkoxy,0 1 2,0.839
+62,release-62,"1,4-Dimethoxybenzene",OHBQPCCCRFSCAX,Aryl Ether,5.1139,4.2498,-0.8641,Aryl_Alkoxy,5 8 9,0.7417
+128,release-128,4-Methoxycinnamic acid,AFDXODALSZRGIH,Aryl Ether,5.1139,5.763,0.649,Aryl_Alkoxy,0 1 2,0.6562
+129,release-129,4-Methoxycinnamic acid (anion),AFDXODALSZRGIH,Aryl Ether,5.8325,6.3603,0.5278,Aryl_Alkoxy,0 1 2,0.5392
+80,release-80,"2,4,6-Trichloroanisole",WCVOGSZTONGSQY,Aryl Ether,-1.301,0.0316,1.3327,Aryl_Alkoxy,0 1 2,0.4053
+183,release-183,Carbofuran,DUEPRVBVGDRKAG,Aryl Ether,2.7924,2.8437,0.0513,Aryl_Alkoxy,1 4 5,0.3984
+97,release-97,2-Isopropyl-3-methoxypyrazine (IPMP),NTOPKICPEQUPPH,Aryl Ether,1.699,0.4995,-1.1995,Aryl_Alkoxy,8 9 10,0.3706
+85,release-85,"2,4-Dichlorophenoxyacetic acid",OVSKIKFHRZPJSS,Aryl Ether,0.7243,0.1204,-0.6038,Aryl_Alkoxy,2 8 9,0.3529
+1103,W26-103,tamoxifen (+1),NKANXQFJJICGDU,Aryl Ether,4.1959,4.3046,0.1087,Aryl_Alkoxy,13 16 17,0.3321
+1104,W26-104,toremifene (+1),XFCLJVABOIYOMF,Aryl Ether,3.6405,4.5636,0.9231,Aryl_Alkoxy,4 5 6,0.272
+103,release-103,"3,4,5-Trimethoxytoluene",KCIZTNZGSBSSRM,Aryl Ether,5.4472,5.2418,-0.2054,Aryl_Alkoxy,4 9 10,0.2685
+1401,W26-401,"3,4-dimethoxytoluene",GYPMBQZAVBFUIZ,Aryl Ether,4.95,4.5381,-0.4119,Aryl_Alkoxy,4 7 8,0.227
+243,release-243,Methoxychlor,IAKOZHOLGAGEJT,Aryl Ether,2.4314,2.5369,0.1055,Aryl_Alkoxy,0 1 2,0.1822
+50,release-50,"1,3,5-Trimethoxybenzene",LKUDPHPHKOZXCD,Aryl Ether,5.9731,4.3494,-1.6238,Aryl_Alkoxy,4 10 11,0.0356
+11,release-11,4-(Methylsulfonyl)aniline,XJEVFFNOMKXBLU,Arylamine,4.6721,6.0656,1.3935,Arylamine_PriSec,7 10,6.3844
+107,release-107,3-Chloroaniline,PNPCRKVUWYDDST,Arylamine,6.8943,6.7955,-0.0989,Arylamine_PriSec,2 7,6.2585
+132,release-132,4-Nitroaniline,TYMLOMAKGOJONV,Arylamine,5.1461,5.3654,0.2192,Arylamine_PriSec,5 6,6.1963
+120,release-120,4-Chloroaniline,QSNSCYSYFYORTR,Arylamine,7.017,6.2748,-0.7422,Arylamine_PriSec,5 6,5.6301
+119,release-119,3-Nitroaniline,XJCVRTZCHMZPBD,Arylamine,6.3766,4.8514,-1.5251,Arylamine_PriSec,2 9,5.4879
+108,release-108,3-Fluoroaniline,QZVQQUVWFIZUBQ,Arylamine,6.9096,6.9763,0.0667,Arylamine_PriSec,2 7,5.327
+95,release-95,2-Fluoroaniline,FTZQXOJYPFINKJ,Arylamine,6.8621,6.8066,-0.0555,Arylamine_PriSec,4 6,5.2595
+116,release-116,3-Iodoaniline,FFCSRWGYGMRBGD,Arylamine,6.8704,6.5834,-0.287,Arylamine_PriSec,2 7,5.1965
+124,release-124,4-Fluoroaniline,KRZCOLNOCZKSDF,Arylamine,7.0899,6.6925,-0.3974,Arylamine_PriSec,5 6,4.937
+163,release-163,Aniline,PAYRUJLWNCNPSJ,Arylamine,7.1461,7.1392,-0.007,Arylamine_PriSec,3 6,4.9047
+126,release-126,4-Iodoaniline,VLVCDUSVTXIWGW,Arylamine,6.9657,6.6147,-0.351,Arylamine_PriSec,5 6,4.709
+117,release-117,3-Methylaniline,JJYPMNFTHPTTDI,Arylamine,7.2742,6.8946,-0.3795,Arylamine_PriSec,3 7,4.5154
+289,release-289,Sulfamethoxazole,JLKIGFTWXXRPMT,Arylamine,4.6721,5.0315,0.3594,Arylamine_PriSec,13 16,3.3835
+329,release-329,sulfamethazine,ASWVTGNCAZCNNR,Arylamine,6.2553,4.8132,-1.4421,Arylamine_PriSec,14 17,3.0773
+98,release-98,2-Methoxyaniline,VMPITZXILSNTON,Arylamine,7.2355,7.3498,0.1143,Arylamine_PriSec,7 8,2.6586
+70,release-70,1H-9H-Adenine (protonated),GFFGJBXGBJISGV,Arylamine,0.699,2.3817,1.6827,Arylamine_PriSec,0 1,2.558
+290,release-290,Sulfamethoxazole (anion),JLKIGFTWXXRPMT,Arylamine,5.7559,5.1077,-0.6481,Arylamine_PriSec,11 12,2.477
+195,release-195,Cytidine,UHDGCWIWMRVCDJ,Arylamine,3.5441,3.6806,0.1365,Arylamine_PriSec,6 7,1.8808
+71,release-71,1H-Aciclovir,MKUXAQIIEYXACX,Arylamine,4.2553,4.4025,0.1472,Arylamine_PriSec,11 15,1.8569
+196,release-196,Cytidine (protonated),UHDGCWIWMRVCDJ,Arylamine,1.6021,3.3045,1.7025,Arylamine_PriSec,0 1,1.5512
+66,release-66,1H-2'-Deoxyguanosine,YKBGVTZYEHREMT,Arylamine,4.2788,4.1078,-0.171,Arylamine_PriSec,11 15,1.5455
+73,release-73,1H-Guanosine,NYHBQMYGNKIUIF,Arylamine,4.2041,4.1126,-0.0915,Arylamine_PriSec,15 19,1.5397
+112,release-112,3H-Cytosine,OPTASPLRGRRNAP,Arylamine,3.1461,3.3672,0.2211,Arylamine_PriSec,1 7,1.4426
+93,release-93,2'-Deoxycytidine,CKTSBUTUHBMZGZ,Arylamine,3.5441,3.2834,-0.2607,Arylamine_PriSec,8 12,1.4053
+102,release-102,3-(Dimethylaminomethyl)indole,OCDGBSUVYYVKQZ,Arylamine,6.3802,7.2558,0.8756,Indole_like,4 5 6 7 8 9 10 11 12,1.1672
+67,release-67,1H-5'-Deoxyguanylic acid,LTFMZDNNPPEQNG,Arylamine,4.699,3.9374,-0.7615,Arylamine_PriSec,11 15,0.8892
+304,release-304,Trimethoprim (monoprotonated),IEDVJHCEMCRBQM,Arylamine,4.8692,3.9801,-0.8891,Arylamine_PriSec,9 10,0.7284
+113,release-113,3H-Cytosine (anion),OPTASPLRGRRNAP,Arylamine,6.1761,5.2556,-0.9204,Arylamine_PriSec,0 1,0.6839
+92,release-92,2'-Deoxyadenosine,OLXZPDWKRNYJJZ,Arylamine,1.1461,1.5027,0.3566,Arylamine_PriSec,9 14,0.6801
+145,release-145,5'-Deoxycytidylic acid,NCMVOABPESMRCP,Arylamine,3.1461,3.6056,0.4594,Arylamine_PriSec,8 12,0.6597
+152,release-152,Aciclovir (anion),MKUXAQIIEYXACX,Arylamine,6.5315,6.254,-0.2775,Arylamine_PriSec,0 1,0.6516
+306,release-306,Trimethoprim,IEDVJHCEMCRBQM,Arylamine,5.716,5.2235,-0.4925,Arylamine_PriSec,16 20,0.5757
+305,release-305,Trimethoprim (diprotonated),IEDVJHCEMCRBQM,Arylamine,4.5185,3.6068,-0.9118,Arylamine_PriSec,9 10,0.5409
+157,release-157,Adenosine,OIRDTQYFTABQOQ,Arylamine,1.2041,1.3451,0.141,Arylamine_PriSec,2 18,0.5371
+46,release-46,"(7,9H-)Adenine",GFFGJBXGBJISGV,Arylamine,1.0792,1.3024,0.2232,Arylamine_PriSec,6 9,0.5107
+141,release-141,5'-Adenylic acid,UDMBCSSLTHHNCD,Arylamine,2.301,1.6717,-0.6293,Arylamine_PriSec,2 22,0.3791
+123,release-123,4-Dimethylaminoantipyrine,RMMXTBMQSGEXHJ,Arylamine,5.2304,3.5258,-1.7047,Arylamine_Tert,2 14,0.344
+83,release-83,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",RXYIYUOOCZCTQP,Arylamine,3.4624,1.8279,-1.6345,Arylamine_PriSec,7 8,0.2654
+82,release-82,"2,4-Diamino-5-methylpyrimidine",RXYIYUOOCZCTQP,Arylamine,6.1139,2.7358,-3.3782,Arylamine_PriSec,6 7,0.259
+224,release-224,Guanosine (anion),NYHBQMYGNKIUIF,Arylamine,6.6021,6.1254,-0.4766,Arylamine_PriSec,0 1,0.0965
+84,release-84,"2,4-Diamino-5-methylpyrimidine (diprotonated)",RXYIYUOOCZCTQP,Arylamine,2.699,1.1667,-1.5322,Arylamine_PriSec,4 5,0.0965
+254,release-254,N-(4)-Acetylsulfamethoxazole,GXPIUNZCALHVBA,Arylamine,1.301,1.6494,0.3483,Arylamine_PriSec,3 6,0.064
+45,release-45,diclofenac (anion),DCOPUUMXTXDBNB,Arylamine,5.8883,4.705,-1.1833,Arylamine_PriSec,10 11,-0.0014
+1122,W26-122,norfloxacin (-1),OGJPXUAPXNRGGI,Arylamine,5.6571,5.7606,0.1036,Arylamine_Tert,10 13,-0.0753
+373,release-373,irgarol,HDHLIWCXDDZUFH,Arylamine,3.3617,1.829,-1.5327,Arylamine_PriSec,9 11,-0.0924
+1124,W26-124,norfloxacin (+1),OGJPXUAPXNRGGI,Arylamine,2.8573,3.0009,0.1436,Arylamine_Tert,10 13,-0.1337
+1119,W26-119,levofloxacin (-1),GSDSWSVVBLHKDQ,Arylamine,6.1239,5.9608,-0.163,Arylamine_Tert,14 15,-0.1809
+156,release-156,Adenine (anion),GFFGJBXGBJISGV,Arylamine,5.1139,5.2964,0.1824,Arylamine_PriSec,0 1,-0.1835
+321,release-321,Ciprofloxacin (protonated),MYSWGUAQZAJSOK,Arylamine,2.6021,2.7084,0.1064,Arylamine_Tert,11 12,-0.2214
+1121,W26-121,levofloxacin (+1),GSDSWSVVBLHKDQ,Arylamine,3.1139,2.4818,-0.6321,Arylamine_Tert,14 15,-0.2387
+187,release-187,Ciprofloxacin (anion),MYSWGUAQZAJSOK,Arylamine,5.9542,5.7181,-0.2361,Arylamine_Tert,11 12,-0.2414
+286,release-286,Simazine,ODCWYMIRDDJXKW,Arylamine,0.6812,0.9086,0.2273,Arylamine_PriSec,2 3,-0.2538
+208,release-208,Enrofloxacin,SPFYMRJSYKOXGV,Arylamine,5.8921,6.0135,0.1214,Arylamine_Tert,5 6,-0.2676
+332,release-332,atrazine,MXWJVTOOROXGIU,Arylamine,0.7993,1.073,0.2736,Arylamine_PriSec,5 10,-0.3502
+204,release-204,Dimethylaniline,JLTDJTHDQAWBAV,Arylamine,7.301,3.3159,-3.9851,Arylamine_Tert,1 3,-0.6017
+1037,W26-037,"furan-3,4-diyldimethanol",RNKXUVJWMOMTHV,Heteroaromatic,6.2304,5.9624,-0.268,Furan_like,0 1 2 3 4,6.0885
+1030,W26-030,"2,5-dimethylfuran",GSNUFIFRDBKVIE,Heteroaromatic,5.3424,6.2705,0.9281,5MR_Thiazole_like,1 2 3 4 5,5.9299
+1040,W26-040,furfuryl alcohol,XPFVYQJUAUNWIW,Heteroaromatic,6.2304,5.4224,-0.808,5MR_Thiazole_like,0 1 2 3 4,5.6753
+354,release-354,2-methyloxazole,ZCHCHJQEWYIJDQ,Heteroaromatic,4.6721,4.4834,-0.1887,5MR_Thiazole_like,1 2 3 4 5,4.3253
+352,release-352,1-benzofuran,IANQTJSKSUMEQM,Heteroaromatic,5.8573,5.5198,-0.3375,Furan_like,3 4 6 7 8,4.269
+130,release-130,4-Methylimidazole,XLSZMDLNRCVEIJ,Heteroaromatic,6.4914,3.8609,-2.6305,5MR_Thiazole_like,1 2 3 4 5,3.634
+40,release-40,pyrrole,KAESVJOAVNADME,Heteroaromatic,6.13,6.224,0.094,Pyrrole_like,2,3.5283
+35,release-35,imidazole (protonated),RAXXELZNTBOGNW,Heteroaromatic,2.2802,3.3433,1.063,Pyrrole_like,4,3.4822
+355,release-355,2-methyloxazole-4-carboxamide,OBFUZQPNGSXDLY,Heteroaromatic,3.8388,4.1246,0.2858,5MR_Thiazole_like,1 2 3 4 5,3.2573
+377,release-377,oxazole-4-carboxamide,VAELWSLNTRVXQS,Heteroaromatic,3.3222,3.3087,-0.0135,5MR_Thiazole_like,0 1 2 3 4,3.147
+143,release-143,5-Chlorobenzotriazole (anion),PZBQVZFITSVHAW,Heteroaromatic,2.7993,3.5722,0.7729,HetAryl_N_fallback,6,2.7773
+357,release-357,2-methylthiazole,VZWOXDYRBDIHMA,Heteroaromatic,3.301,2.8761,-0.4249,5MR_Thiazole_like,1 2 3 4 5,2.7316
+371,release-371,imidazole,RAXXELZNTBOGNW,Heteroaromatic,5.4462,4.2132,-1.233,HetAryl_N_fallback,4,2.7122
+353,release-353,1-benzothiophene,FCEHBMOGCRZNNI,Heteroaromatic,5.2553,3.0528,-2.2024,5MR_Thiazole_like,3 4 6 7 8,2.3313
+365,release-365,benzimidazole,HYZJCKYKOHLVJF,Heteroaromatic,0.3802,4.3291,3.9489,HetAryl_N_fallback,6,2.3123
+140,release-140,"5,6-Dimethylbenzotriazole (anion)",MVPKIPGHRNIOPT,Heteroaromatic,5.5185,3.9448,-1.5737,HetAryl_N_fallback,5,2.2204
+347,release-347,"1,2,3-triazole (monoanion)",QWENRTYMTSOGBR,Heteroaromatic,3.5315,2.4266,-1.1049,HetAryl_N_fallback,3,2.1282
+106,release-106,"3,5-Dimethylisoxazole",FICAQKBMCKEFDI,Heteroaromatic,1.7324,2.3186,0.5862,5MR_Thiazole_like,1 2 3 4 5,2.1085
+366,release-366,benzotriazole (monoanion),QRUDEWIWKLJBPS,Heteroaromatic,3.3222,3.2486,-0.0736,HetAryl_N_fallback,5,2.0662
+147,release-147,5-Methylbenzotriazole (anion),LRUDIIUSNGCQKF,Heteroaromatic,4.0,4.854,0.854,HetAryl_N_fallback,6,2.004
+358,release-358,2-methylthiazole-4-carboxamide,JFBXSNFENTXBSX,Heteroaromatic,2.1761,2.7909,0.6148,5MR_Thiazole_like,1 2 3 4 5,1.6285
+361,release-361,4-oxazolecarboxaldehyde,JBWIIXBEPINWPB,Heteroaromatic,2.9542,3.3309,0.3766,5MR_Oxazole_like,0 1 2 3 4,1.6124
+378,release-378,pyrazole,WTKZEGDFNFYCGP,Heteroaromatic,1.7482,1.5016,-0.2465,Pyrrole_like,2,1.4684
+384,release-384,thiazole-4-carboxaldehyde,WRFKSVINLIQRKF,Heteroaromatic,1.0414,1.6692,0.6278,5MR_Thiazole_like,0 1 2 3 4,0.9656
+142,release-142,5-Chlorobenzotriazole,PZBQVZFITSVHAW,Heteroaromatic,1.1139,1.3373,0.2233,Pyrrole_like,4,0.6163
+216,release-216,Flumequine,DPSPPJIUMHPXMA,Heteroaromatic,0.0792,3.9055,3.8263,HetAryl_N_fallback,6,0.3951
+346,release-346,"1,2,3-triazole",QWENRTYMTSOGBR,Heteroaromatic,-0.4437,-0.2043,0.2394,HetAryl_N_fallback,2,0.3748
+351,release-351,"1,3-benzoxazole",BCMCBBGGLRIHSE,Heteroaromatic,1.9542,2.633,0.6788,5MR_Oxazole_like,3 4 6 7 8,0.3543
+72,release-72,1H-Adenosine (protonated),OIRDTQYFTABQOQ,Heteroaromatic,0.699,0.7779,0.0789,HetAryl_N_fallback,9,0.2951
+146,release-146,5-Methylbenzotriazole,LRUDIIUSNGCQKF,Heteroaromatic,2.2148,2.4967,0.2819,HetAryl_N_fallback,5,0.2826
+139,release-139,"5,6-Dimethylbenzotriazole",MVPKIPGHRNIOPT,Heteroaromatic,2.9445,1.9826,-0.9618,HetAryl_N_fallback,5,0.2337
+65,release-65,1H-2'-Deoxyadenosine (protonated),OLXZPDWKRNYJJZ,Heteroaromatic,0.699,0.7876,0.0886,HetAryl_N_fallback,9,0.2161
+217,release-217,Flumequine (anion),DPSPPJIUMHPXMA,Heteroaromatic,3.2553,4.9155,1.6603,Electrodeficient_HetAryl_N,17,0.1711
+382,release-382,tetrazole,KJUGUADJHNHALS,Heteroaromatic,-1.0,-0.4809,0.5191,Pyrrole_like,2,0.138
+175,release-175,Benzotriazole,QRUDEWIWKLJBPS,Heteroaromatic,1.5441,0.9815,-0.5626,HetAryl_N_fallback,4,0.124
+326,release-326,Caffeine,RYYVLZVUVIJVGH,Heteroaromatic,2.8129,4.265,1.4521,HetAryl_N_fallback,8,0.1024
+255,release-255,N-(4)-Acetylsulfamethoxazole (anion),GXPIUNZCALHVBA,Heteroaromatic,2.415,3.1919,0.7769,HetAryl_N_fallback,17,0.0424
+279,release-279,Pyridine (protonated),JUJWROOIHBZHMG,Heteroaromatic,-2.0,-0.5591,1.4409,HetAryl_N_fallback,3,0.0253
+349,release-349,"1,2-isoxazole",CTAPFRYPJLPFDF,Heteroaromatic,1.415,1.1779,-0.237,HetAryl_N_fallback,3,-0.2127
+350,release-350,"1,3-benzothiazole",IOJUPLGTWVMSFF,Heteroaromatic,0.3617,2.0604,1.6986,5MR_Thiazole_like,3 4 6 7 8,-0.214
+348,release-348,"1,2-isothiazole",ZLTPDFXIESTBQG,Heteroaromatic,-0.301,1.4402,1.7412,HetAryl_N_fallback,3,-0.2415
+376,release-376,oxazole,ZCQWOFVYLHDMMC,Heteroaromatic,3.8751,3.9728,0.0977,HetAryl_N_fallback,4,-0.3607
+383,release-383,thiazole,FZWLAAWBMGSTSO,Heteroaromatic,2.1761,2.3273,0.1512,HetAryl_N_fallback,4,-0.3704
+280,release-280,Quinoline,SMWDFEZZVXVKRB,Heteroaromatic,1.7076,0.7203,-0.9873,Electrodeficient_HetAryl_N,9,-0.5622
+338,release-338,3-bromomethylparaben (anion),RKUNSPWAQIUGEZ,Phenol/Phenoxide,8.0792,8.8914,0.8122,Phenoxide,7 8,8.0871
+417,release-417,"2,4,6-trichlorophenol (anion)",LINPIYWFGCPVIE,Phenol/Phenoxide,7.7482,7.8002,0.052,Phenoxide,0 1,7.9397
+91,release-91,2-Chlorophenol (anion),ISPYQTSUDJAMAB,Phenol/Phenoxide,8.301,8.5775,0.2764,Phenoxide,0 1,7.4713
+415,release-415,"2,4-dichlorophenol (anion)",HFZWRUODUSTPEG,Phenol/Phenoxide,8.7853,7.9382,-0.8472,Phenoxide,0 1,7.4514
+337,release-337,3-chloromethylparaben (anion),ZSBIMTDWIGWJPW,Phenol/Phenoxide,8.0792,8.9156,0.8364,Phenoxide,7 8,7.3442
+135,release-135,4-Nitrophenol (anion),BTJIUGUIPKRLHP,Phenol/Phenoxide,7.2041,6.9701,-0.234,Phenoxide,6 7,7.164
+270,release-270,Pentachlorophenol (anion),IZUPBVBPLAPZRR,Phenol/Phenoxide,6.0792,6.7608,0.6816,Phenoxide,0 1,7.069
+423,release-423,"2,3,4,6-tetrachlorophenol (anion)",VGVRPFIJEJYOFN,Phenol/Phenoxide,7.2788,6.8306,-0.4481,Phenoxide,0 1,6.9844
+269,release-269,Pentabromophenol (anion),SVHOVVJFOWGYJO,Phenol/Phenoxide,6.2304,6.7457,0.5152,Phenoxide,0 1,6.8668
+64,release-64,17β-Estradiol (anion),VOXZDWNPVJITMN,Phenol/Phenoxide,9.567,9.161,-0.406,Phenoxide,8 9,6.807
+212,release-212,Estrone (anion),DNXHEGUUPJUMQT,Phenol/Phenoxide,9.6274,8.7306,-0.8967,Phenoxide,8 9,6.7924
+122,release-122,4-Chlorophenol (anion),WXNZTHHGJRFXKQ,Phenol/Phenoxide,8.7782,8.3136,-0.4646,Phenoxide,0 1,6.7187
+413,release-413,Acetaminophen (anion),RZVAJINKPMORJF,Phenol/Phenoxide,8.9961,7.8106,-1.1855,Phenoxide,7 8,6.7136
+272,release-272,Phenol (anion),ISWSIDIOOBJBQZ,Phenol/Phenoxide,9.1461,8.8959,-0.2502,Phenoxide,0 1,6.4641
+137,release-137,4-n-Nonylphenol (anion),IGFHQQFPSIBGKE,Phenol/Phenoxide,9.8344,9.3,-0.5344,Phenoxide,12 13,6.399
+81,release-81,"2,4,6-Triiodophenol (anion)",VAPDZNUFNKUROY,Phenol/Phenoxide,6.8325,7.6494,0.8169,Phenoxide,0 1,6.2924
+3,release-3,"2,4,6-trimethylphenol (anion)",BPRYUXCVCCNUFE,Phenol/Phenoxide,9.6021,9.3802,-0.2218,Phenoxide,5 6,5.8778
+341,release-341,"3,5-dibromomethylparaben",NVGJGYZKXBLIKY,Phenol/Phenoxide,7.9243,5.5867,-2.3376,Phenol,7 11,5.549
+2,release-2,17a-ethinylestradiol (anion),BFPYWIDHMRZLRN,Phenol/Phenoxide,9.5623,8.3471,-1.2152,Phenoxide,12 13,5.4459
+134,release-134,4-Nitrophenol,BTJIUGUIPKRLHP,Phenol/Phenoxide,1.699,4.4478,2.7488,Phenol,2 9,5.386
+426,release-426,1-naphthol (anion),KJCVRFUGPWSIIH,Phenol/Phenoxide,9.699,8.8499,-0.849,Phenoxide,0 1,5.2236
+340,release-340,3-chloro-5-bromomethylparaben,VWBVKTLKVPLPTE,Phenol/Phenoxide,7.9294,4.9885,-2.9409,Phenol,8 9,5.1424
+302,release-302,Triclosan (anion),XEFQLINVKFYRCS,Phenol/Phenoxide,8.7076,7.9185,-0.7891,Phenoxide,0 1,5.0062
+180,release-180,Bisphenol-A (monoanion),IISBACLAFKSPIT,Phenol/Phenoxide,9.0253,8.8499,-0.1754,Phenoxide,6 7,4.5142
+6,release-6,2-methoxyphenol (anion),LHGVFZTZFXWLCP,Phenol/Phenoxide,9.0792,9.1825,0.1033,Phenoxide,7 8,4.4024
+416,release-416,"2,4,6-trichlorophenol",LINPIYWFGCPVIE,Phenol/Phenoxide,3.7747,3.9317,0.157,Phenol,0 1,4.3463
+422,release-422,"2,3,4,6-tetrachlorophenol",VGVRPFIJEJYOFN,Phenol/Phenoxide,3.9798,3.6554,-0.3244,Phenol,2 9,4.0832
+77,release-77,"2,3-Dichlorophenol",UMPSXRYVXUPCOS,Phenol/Phenoxide,3.301,3.2376,-0.0635,Phenol,2 8,3.6889
+271,release-271,Phenol,ISWSIDIOOBJBQZ,Phenol/Phenoxide,3.1139,4.4324,1.3185,Phenol,3 6,3.5175
+420,release-420,tetrachlorocatechol (anion),SBQZVLLSNGZXLX,Phenol/Phenoxide,7.8261,7.6256,-0.2005,Phenoxide,0 1,3.5006
+121,release-121,4-Chlorophenol,WXNZTHHGJRFXKQ,Phenol/Phenoxide,2.7782,3.5709,0.7927,Phenol,5 6,3.4643
+414,release-414,"2,4-dichlorophenol",HFZWRUODUSTPEG,Phenol/Phenoxide,3.1956,3.233,0.0374,Phenol,0 1,3.428
+90,release-90,2-Chlorophenol,ISPYQTSUDJAMAB,Phenol/Phenoxide,3.0414,3.3888,0.3474,Phenol,4 6,3.3475
+282,release-282,Salicylic acid (anion),YGSDEFSMJLZEOE,Phenol/Phenoxide,4.4771,4.2156,-0.2615,Phenol,8 9,3.1058
+209,release-209,Estriol,PROQIPRRNZUXQM,Phenol/Phenoxide,5.0043,4.6688,-0.3355,Phenol,18 20,3.0499
+63,release-63,17β-Estradiol,VOXZDWNPVJITMN,Phenol/Phenoxide,5.3444,4.632,-0.7124,Phenol,17 19,2.9988
+136,release-136,4-n-Nonylphenol,IGFHQQFPSIBGKE,Phenol/Phenoxide,4.5798,4.8768,0.297,Phenol,12 15,2.9368
+211,release-211,Estrone,DNXHEGUUPJUMQT,Phenol/Phenoxide,5.1847,4.1505,-1.0342,Phenol,17 19,2.8392
+412,release-412,Acetaminophen,RZVAJINKPMORJF,Phenol/Phenoxide,3.1492,2.9946,-0.1546,Phenol,7 10,2.7789
+138,release-138,4-n-Octylphenol,NTDQQZYCCIDJRK,Phenol/Phenoxide,4.6335,4.6702,0.0367,Phenol,11 14,2.7786
+118,release-118,3-Methylphenol,RLSSMJSEOOYNOY,Phenol/Phenoxide,4.1139,4.4472,0.3333,Phenol,3 7,2.7422
+131,release-131,4-Methylphenol,IWDCLRJOBJJRNH,Phenol/Phenoxide,4.4771,4.4486,-0.0285,Phenol,4 7,2.554
+87,release-87,"2,6-Dimethylphenol",NXXYKOUNUYWIHA,Phenol/Phenoxide,4.29,4.7759,0.4859,Phenol,2 8,2.3582
+105,release-105,"3,4-Dimethylphenol",YCOXTKKNXUZSKD,Phenol/Phenoxide,4.9948,4.6619,-0.3329,Phenol,4 7,2.3486
+78,release-78,"2,3-Dimethylphenol",QWBBPBRQALCEIZ,Phenol/Phenoxide,4.3927,4.7106,0.3179,Phenol,3 7,2.1793
+418,release-418,4-chloroguaiacol,FVZQMMMRFNURSH,Phenol/Phenoxide,4.5758,3.9379,-0.638,Phenol,8 9,2.1335
+88,release-88,"2,6-di-tert-Butyl-4-methylphenol",NLZUEZXRPGMBCV,Phenol/Phenoxide,4.8692,4.7018,-0.1674,Phenol,4 11,2.13
+86,release-86,"2,4-Dimethylphenol",KUFFULVDNCHOFZ,Phenol/Phenoxide,4.9948,4.6709,-0.3239,Phenol,4 7,2.0268
+425,release-425,1-naphthol,KJCVRFUGPWSIIH,Phenol/Phenoxide,3.9345,4.8341,0.8996,Phenol,9 10,1.6834
+1,release-1,17a-ethinylestradiol,BFPYWIDHMRZLRN,Phenol/Phenoxide,5.2625,4.0431,-1.2193,Phenol,19 21,1.5496
+301,release-301,Triclosan,XEFQLINVKFYRCS,Phenol/Phenoxide,3.1139,3.4972,0.3833,Phenol,3 7,0.8945
+210,release-210,Estriol (anion),PROQIPRRNZUXQM,Phenol/Phenoxide,9.5899,5.8859,-3.7041,Phenol,8 9,0.521
+10,release-10,3-methoxy-4-hydroxycinnamic acid,KSEBMYQBYZTDHS,Phenol/Phenoxide,6.0414,5.9021,-0.1393,Phenol,3 13,0.5173
+9,release-9,3-methoxy-4-hydroxycinnamic acid (anion),KSEBMYQBYZTDHS,Phenol/Phenoxide,7.1461,6.5351,-0.611,Phenol,12 13,0.4403
+96,release-96,2-Hydroxyphenol,YCIMNLLNPGFGHC,Phenol/Phenoxide,5.4914,4.6278,-0.8636,Phenol,4 6,0.2966
+179,release-179,Bisphenol-A,IISBACLAFKSPIT,Phenol/Phenoxide,4.2253,4.3194,0.0941,Phenol,6 9,0.2682
+7,release-7,"3,4-Dihydroxycinnamic acid",QAIPRVGONGVQAS,Phenol/Phenoxide,6.301,5.6416,-0.6594,Phenol,3 11,0.1254
+421,release-421,tetrachlorocatechol,SBQZVLLSNGZXLX,Phenol/Phenoxide,4.1947,4.2463,0.0516,Phenol,0 1,0.1233
+104,release-104,"3,4-Dihydroxycinnamic acid (anion)",QAIPRVGONGVQAS,Phenol/Phenoxide,7.0792,6.2603,-0.8189,Phenol,10 11,0.1095
+115,release-115,3-Hydroxyphenol,GHMLBKRAJCXXBS,Phenol/Phenoxide,4.959,4.7286,-0.2305,Phenol,4 6,0.096
+125,release-125,4-Hydroxyphenol,QIGBRXMKCJKVMJ,Phenol/Phenoxide,6.2553,4.2563,-1.999,Phenol,5 6,0.0607

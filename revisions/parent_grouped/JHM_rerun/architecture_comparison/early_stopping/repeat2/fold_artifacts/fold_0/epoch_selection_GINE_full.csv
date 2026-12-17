@@ -1,0 +1,2 @@
+model,outer_fold,epochs,inner_rmse,stopped_epoch
+GINE_full,0,1334,1.0498563212447292,1634

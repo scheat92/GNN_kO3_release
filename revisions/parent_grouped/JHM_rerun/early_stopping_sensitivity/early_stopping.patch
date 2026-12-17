@@ -1,0 +1,74 @@
+--- JHM_CEJ_species_recovery/code/evaluate_parent_gine.py	2026-12-08 14:15:24.448231264 +0900
++++ JHM_CEJ_species_recovery/code/evaluate_parent_gine.py	2026-12-08 20:34:26.694290785 +0900
+@@ -49,8 +49,9 @@
+ 
+ DEFAULT_RESULTS = REPO_ROOT.parent / "results"
+ SEEDS = (17, 53)
+-BUDGETS = (80, 160)
+-SWA = 30
++MAX_EPOCHS = 3000   # revision: early stopping on the inner parent-grouped split
++PATIENCE = 300
++SWA = 50
+ BATCH_SIZE = 64
+ GNN_MODELS = ("GINE_full", "GINE_no_CC", "GINE_graph")
+ BASELINES = ("training_mean", "RF_descriptors", "RF_ECFP4")
+@@ -216,9 +217,27 @@
+     ev = Batch.from_data_list([scale_graph(raw[i], scaler, variant) for i in evaluate])
+     model = ParentGINE(variant)
+     opt = torch.optim.Adam(model.parameters(), lr=1e-3)
++    if selecting:
++        best, best_epoch, epoch = np.inf, 0, 0
++        for epoch in range(1, MAX_EPOCHS + 1):
++            model.train()
++            shuffle = rng.permutation(train)
++            for start in range(0, len(train), BATCH_SIZE):
++                batch = Batch.from_data_list([tr[i] for i in shuffle[start:start + BATCH_SIZE]])
++                opt.zero_grad(set_to_none=True)
++                loss = nn.functional.mse_loss(forward_batch(model, batch), batch.y)
++                loss.backward()
++                opt.step()
++            model.eval()
++            with torch.no_grad():
++                score = rmse(ev.y.numpy(), forward_batch(model, ev).numpy())
++            if score < best:
++                best, best_epoch = score, epoch
++            if epoch - best_epoch >= PATIENCE:
++                break
++        return {"best_epoch": best_epoch, "best_rmse": best, "stopped_epoch": epoch}
+     snapshots = {}
+-    validation = {}
+-    targets = BUDGETS if selecting else (budget,)
++    targets = (budget,)
+     for epoch in range(1, budget + 1):
+         model.train()
+         shuffle = rng.permutation(train)
+@@ -233,12 +252,6 @@
+                 snapshots[n] = AveragedModel(model)
+             if n - SWA < epoch <= n:
+                 snapshots[n].update_parameters(model)
+-            if selecting and epoch == n:
+-                snapshots[n].eval()
+-                with torch.no_grad():
+-                    validation[n] = rmse(ev.y.numpy(), forward_batch(snapshots[n], ev).numpy())
+-    if selecting:
+-        return validation
+     out = snapshots[budget].module.eval()
+     with torch.no_grad():
+         prediction = forward_batch(out, ev).numpy().copy()
+@@ -274,11 +287,11 @@
+     choices = {}
+     tuning = []
+     for variant in ("GINE_full", "GINE_graph"):
+-        scores = run_fit(raw, inner.row_id.to_numpy(), val.row_id.to_numpy(), variant, SEEDS[0], max(BUDGETS), True)
+-        choices[variant] = min(BUDGETS, key=lambda n: (scores[n], n))
+-        for n, score in scores.items():
+-            tuning.append({"model": variant, "outer_fold": fold, "epochs": n, "inner_rmse": score,
+-                           "selected": n == choices[variant]})
++        scores = run_fit(raw, inner.row_id.to_numpy(), val.row_id.to_numpy(), variant, SEEDS[0], None, True)
++        choices[variant] = max(int(scores["best_epoch"]), SWA)
++        tuning.append({"model": variant, "outer_fold": fold, "epochs": choices[variant],
++                       "inner_rmse": scores["best_rmse"], "stopped_epoch": scores["stopped_epoch"],
++                       "selected": True})
+     choices["GINE_no_CC"] = choices["GINE_full"]
+     write_csv(pd.DataFrame(tuning), folder / "epoch_selection.csv")
+     write_csv(train.assign(inner_role=np.where(train.row_id.isin(val.row_id), "validation", "train"))[

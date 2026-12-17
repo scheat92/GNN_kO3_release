@@ -1,0 +1,10 @@
+population,model,parents,mean_delta
+held-out,GINE_full,71,1.0705447738439267
+held-out,GINE_graph,71,1.8650082295340757
+held-out,GINE_no_CC,71,1.912825973678223
+in training,GINE_full,71,1.1663582211408432
+in training,GINE_graph,71,1.8718536222515354
+in training,GINE_no_CC,71,1.9230064868953232
+all fits,GINE_full,71,1.1471955316814597
+all fits,GINE_graph,71,1.870484543708044
+all fits,GINE_no_CC,71,1.9209703842519037

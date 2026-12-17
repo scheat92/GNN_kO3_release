@@ -1,105 +1,94 @@
-# GNN-kO3
+# GNN-kO3: graph neural networks for aqueous ozone reactivity
 
-Graph neural networks for predicting second-order rate constants of ozone
-reactions with organic micropollutants (log *k*<sub>O3</sub>), with
-substructure-level explanations (SHAP / Integrated Gradients / Substructure
-Mask Explanation, SME).
+Code, data and analysis outputs for the manuscript
 
-> Paper: _citation to be added_  ·  Archived weights & full outputs: _Zenodo DOI to be added_
+> **Graph neural networks to predict trace organic contaminant aqueous ozone reactivity: Performance and
+> modality-dependent graph sensitivity** (submitted to *Journal of Hazardous Materials*).
+> Citation and archive DOI will be added on publication.
 
-## Parent-grouped ozone kinetics revision
+The models predict second-order rate constants of ozone with organic contaminants (log *k*O3) from the
+molecular graph alone (single-modal) or from the graph plus nine molecular descriptors (multi-modal), and
+explain the predictions with substructure masking (SME) and GradientSHAP.
 
-[Code, datasets, trained weights and reproduction commands](revisions/parent_grouped/README.md) are available for the 413-record parent-grouped analysis and the 408- and 407-record endpoint comparisons. The original 432-record release is described below.
+This branch (`jhm-submission`) holds the analysis reported in the JHM manuscript. The earlier 432-record
+release is on `master`.
 
-## Repository layout
+## Main results
+
+413 kinetic records (335 parent compounds), 6 × 5 repeated parent-grouped cross-validation (30 outer
+folds; all species of one parent stay in the same fold), nested hyperparameter search, Nadeau–Bengio
+corrected resampled t-test.
+
+| Model | Mean test R² ± SD (30 folds) |
+| --- | ---: |
+| GINE multi-modal | 0.740 ± 0.083 |
+| GINE single-modal | 0.729 ± 0.100 |
+| GAT multi-modal | 0.726 ± 0.065 |
+| MPNN single / multi-modal | 0.706 / 0.706 |
+| KANO multi-modal | 0.641 ± 0.096 |
+| Best conventional baseline (gradient boosting, descriptors + ECFP4) | 0.633 ± 0.075 |
+
+Mean SME of 96 alkene fragments (log units): single-modal GINE 1.96, multi-modal GINE 0.82, multi-modal GINE
+retrained without the aliphatic C=C-count descriptor 1.85.
+
+## Layout
 
 ```
-project_paths.py            every path used by the code is defined here
-data/
-  FullDataset_ready_v4.xlsx 432 compound/speciation entries: Compound, logk, SMILES
-  features/                 SDF graphs (implicit/explicit H), atomic table,
-                            GFN2-xTB HOMO and Fukui(-) descriptors
-models/
-  {GINE,GAT,GNN,KANO}/{ImplicitH,ExplicitH}_{Kekule,delocalized}/{Multi,Single}/
-                            training scripts (<TAG>.py) + featurisers (mol_features_<TAG>.py)
-  GINE/ImplicitH_Kekule/Multi/*_v5.py   ablated multi-modal model (Fig. 4b, SI)
-  KANO/kano_benchmark_common_v4.py      shared KANO runner
-  baselines/{ECFP,MACCS}/               fingerprint + XGBoost / RF baselines
-explain/
-  <TAG>/                    SHAP/IG, true SME, cohort reclassification, explanation figures
-  sme_comparison/           Single- vs Multi-modal and full vs ablated SME statistics
-figures/                    scripts/notebooks that build every manuscript figure & SI table
-utils/                      featurisation, FG/cohort rulebook (FG_SMARTS_RULEBOOK_v4.md),
-                            experiment tracker
-results/                    outputs of all runs (see "Results" below)
+figures/JHM/                       one folder per manuscript figure (Figures 1-8, S1-S6, graphical abstract):
+                                   plotting script, plotted values (csv) and the figure (png / pdf)
+revisions/parent_grouped/
+  JHM_CEJ_final_DB/final_DB.csv    the 413-record dataset (SMILES, log kO3, parent, sources)
+  JHM_CEJ_final_DB/                dataset build, frozen five parent-grouped folds
+                                   (results/split_manifest.csv), archived checkpoints
+  JHM_CEJ_species_recovery/code/   model and featurization code (GINE training: evaluate_parent_gine.py),
+                                   pinned environment (environment_revision.yml)
+  JHM_analyses/                    source audit, external measurements, applicability domain
+  endpoint_comparison/             408- and 407-record endpoint refits
+  JHM_rerun/                       every analysis of the JHM manuscript (see its README):
+    repeated_cv/                   6 x 5 parent-grouped partitions
+    architecture_comparison/       GINE / MPNN / GAT, fixed template, early stopping
+    kano_es/                       KANO under the same folds
+    nested_tuning/                 nested hyperparameter search (main analysis), baselines,
+                                   SME / SHAP of the tuned models (explain/)
+    sme_cohorts/, shap_cohorts/    cohort-level SME and GradientSHAP, C=C-count ablation
+    si_tables/                     SI table numbers
 ```
-
-A run is identified by its **tag** `<ARCH>_<H>_<AROMATICITY>_<MODALITY>_<VERSION>`,
-e.g. `GINE_ImplicitH_Kekule_Multi_v4`. `GNN` is the edge-conditioned MPNN
-(labelled "MPNN" in the paper). `Multi` = graph + tabular descriptors;
-`Single` = graph only. The model analysed in the paper is
-**`GINE_ImplicitH_Kekule_{Multi,Single}_v4`**.
 
 ## Installation
 
-```bash
-conda env create -f environment.yml
-conda activate gnn_ko3
+```shell
+conda env create -f revisions/parent_grouped/JHM_CEJ_species_recovery/code/environment_revision.yml
+conda activate ozone-parent-reanalysis
+export BABEL_DATADIR=$CONDA_PREFIX/share/openbabel/3.1.0 OMP_NUM_THREADS=1
 ```
 
-KANO is not vendored. To re-run the KANO benchmark, clone
-[KANO](https://github.com/HICAI-ZJU/KANO) with its pretrained checkpoint
-(`dumped/pretrained_graph_encoder/original_CMPN_0623_1350_14000th_epoch.pkl`)
-into `external/KANO`, or set `KANO_DIR=/path/to/KANO`.
+KANO is not included. To re-run it, clone [KANO](https://github.com/HICAI-ZJU/KANO) with its pretrained
+encoder and set `KANO_DIR`.
 
-Scripts can be launched from any working directory; each one locates the
-repository root via `project_paths.py`.
+## Reproducing the figures
 
-## Reproducing the paper
+The stored outputs are enough to redraw every figure without training. From a figure folder:
 
-**Figures only (no training needed).** The light-weight summaries in
-`results/` are enough to rebuild every figure:
-
-```bash
-python figures/Figure_SHAP_by_cohort/Figure8_SHAP_heatmap_Multi_Single.py
-jupyter nbconvert --to notebook --execute --inplace figures/Figure_Benchmark/Figure3_1_OOF_R2_benchmark.ipynb
-# ... likewise for the other scripts/notebooks in figures/
+```shell
+cd figures/JHM/Figure_5_multi_vs_single
+JHM_TUNED=1 python figure5_multi_vs_single.py
 ```
 
-**Full pipeline** for one tag (shown for `GINE_ImplicitH_Kekule_Multi_v4`):
+`JHM_TUNED=1` selects the nested-tuned models used in the manuscript; without it the scripts draw the
+fixed-template sensitivity analysis. Figures 1 and 2 are schematics and are provided as drawings only.
 
-```bash
-TAG=GINE_ImplicitH_Kekule_Multi_v4
-# 1. 6×5-fold repeated CV with nested hyperopt, SWA, ensembles  -> results/results_$TAG{,_FGs}/
-python models/GINE/ImplicitH_Kekule/Multi/$TAG.py
-# 2. GradientSHAP + Integrated Gradients (per atom / per feature)
-python explain/$TAG/shap_ig_$TAG.py
-# 3. assign FG cohorts with rulebook v4
-python explain/$TAG/reclassify_fg_cohorts_$TAG.py
-# 4. true SME (Wu et al., Nat. Commun. 2023) and per-compound renderings
-python explain/$TAG/sme_true_$TAG.py
-python explain/$TAG/sme_render_all_compounds_from_shap_ig_$TAG.py --method true
-# 5. explanation figures
-python explain/$TAG/shap_heatmap_FG_$TAG.py
-# 6. cross-model SME statistics used by Fig. 4
-python explain/sme_comparison/SME_FG_Comparison_GINE_Kekule_Single_vs_Multi_v4/compare_sme_fg_single_vs_multi.py
-```
+## Re-running the analyses
 
-Each training script appends its metrics to `results/experiments.csv`.
+The commands, run times and checks for every analysis are in
+[revisions/parent_grouped/JHM_rerun/README.md](revisions/parent_grouped/JHM_rerun/README.md). The nested
+search was run on a GPU; all other fits are CPU fits with fixed seeds (17 and 53).
 
-## Results
-
-`results/results_<TAG>/` and `results/results_<TAG>_FGs/` hold, per run:
-
-| Kept in git | Archived on Zenodo only |
-|---|---|
-| `*_Results_Summary.xlsx` (30 folds), `*_Results_Prediction.xlsx`, `Fold_Model_Registry.xlsx`, `best_params_global.json` | `fold_models/` (`.pth` weights), `fold_norms/`, `fold_scalers/`, `fold_meta/` |
-| `CrossValidation_Ensemble_{Summary,Predictions}.xlsx`, `FG_Profile_*` | `shap_raw_peratom/`, `ig_raw_peratom/`, `*.pkl` |
-| `shap_values_{oof,full}_<TAG>.xlsx`, `ig_values_*`, `sme_local_*_true_*.{csv,xlsx}` | per-compound SME renderings (`*_individual_all_compounds_*/`) |
-
-To re-run explanation steps (2–5) without retraining, download the Zenodo
-archive and extract it over `results/`.
+Trained weights of the re-run (`*.pt`, about 1.3 GB) are not stored in Git; the scripts write them again
+when re-run.
 
 ## License
 
-_To be added._
+Code: MIT License (see `LICENSE`). Data (`final_DB.csv` and the other csv/xlsx tables): CC BY 4.0. The
+rate constants were compiled from the published studies cited in the manuscript and in
+`revisions/parent_grouped/JHM_analyses/external_provenance/training_audit.csv`; please cite those sources
+as well.

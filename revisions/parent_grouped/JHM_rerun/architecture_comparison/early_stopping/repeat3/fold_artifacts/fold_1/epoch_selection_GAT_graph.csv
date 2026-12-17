@@ -1,0 +1,2 @@
+model,outer_fold,epochs,inner_rmse,stopped_epoch
+GAT_graph,1,830,1.5615147217342502,1130

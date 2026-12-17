@@ -1,0 +1,7 @@
+row_id,record_id,compound,parent_id,cohort,logk,predicted,error,fg_name,atoms,sme
+64,release-64,17β-Estradiol (anion),VOXZDWNPVJITMN,Phenol/Phenoxide,9.567,9.161,-0.406,Phenoxide,8 9,6.807
+289,release-289,Sulfamethoxazole,JLKIGFTWXXRPMT,Arylamine,4.6721,5.0315,0.3594,Arylamine_PriSec,13 16,3.3835
+151,release-151,Acebutolol,GOEMGAFJFRBGGG,Alkylamine,5.4624,5.5703,0.1079,Alkylamine_PriSec,16,2.3778
+177,release-177,Bezafibrate,IIBYAHWJQTYFKB,Aryl Ether,2.7709,2.3787,-0.3921,Aryl_Alkoxy,1 6 7,2.4652
+44,release-44,β-cyclocitral,MOQGCGNUWBPGTQ,Alkene,3.7118,4.0708,0.359,Alkene,1 2,3.402
+39,release-39,Molinate,DEDOPGXGGQYYMW,Aliphatic S,2.6021,1.932,-0.6701,Thioether_Sulfide,2,1.3869

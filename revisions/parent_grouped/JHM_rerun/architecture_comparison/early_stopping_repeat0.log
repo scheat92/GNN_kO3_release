@@ -1,0 +1,26 @@
+fold 0 MPNN_graph: best epoch 632, stopped 932
+fold 0 MPNN_full: best epoch 939, stopped 1239
+fold 1 MPNN_full: best epoch 376, stopped 676
+fold 0 GAT_full: best epoch 528, stopped 828
+fold 1 GAT_full: best epoch 204, stopped 504
+fold 1 MPNN_graph: best epoch 1014, stopped 1314
+fold 0 GAT_graph: best epoch 994, stopped 1294
+fold 2 MPNN_full: best epoch 548, stopped 848
+fold 2 MPNN_graph: best epoch 715, stopped 1015
+fold 1 GAT_graph: best epoch 801, stopped 1101
+fold 3 MPNN_full: best epoch 311, stopped 611
+fold 2 GAT_full: best epoch 438, stopped 738
+fold 3 MPNN_graph: best epoch 994, stopped 1294
+fold 3 GAT_graph: best epoch 538, stopped 838
+fold 3 GAT_full: best epoch 830, stopped 1130
+fold 4 MPNN_full: best epoch 1111, stopped 1411
+fold 2 GAT_graph: best epoch 1621, stopped 1921
+fold 4 MPNN_graph: best epoch 1507, stopped 1807
+fold 4 GAT_full: best epoch 637, stopped 937
+fold 4 GAT_graph: best epoch 739, stopped 1039
+               R2   RMSE
+model                   
+GAT_full    0.669  1.367
+GAT_graph   0.691  1.343
+MPNN_full   0.696  1.303
+MPNN_graph  0.743  1.217

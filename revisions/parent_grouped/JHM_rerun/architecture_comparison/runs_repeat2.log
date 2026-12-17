@@ -1,0 +1,11 @@
+repeat 2 fold 3 done
+repeat 2 fold 1 done
+repeat 2 fold 2 done
+repeat 2 fold 0 done
+repeat 2 fold 4 done
+               R2   RMSE
+model                   
+GAT_full    0.629  1.478
+GAT_graph   0.571  1.595
+MPNN_full   0.561  1.607
+MPNN_graph  0.492  1.729

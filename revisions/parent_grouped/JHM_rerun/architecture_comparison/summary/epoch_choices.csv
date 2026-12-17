@@ -1,0 +1,5 @@
+model,160
+GAT_full,30
+GAT_graph,30
+MPNN_full,30
+MPNN_graph,30

@@ -1,0 +1,26 @@
+25 jobs
+repeat 1 fold 2: 243 epochs
+repeat 1 fold 0: 365 epochs
+repeat 1 fold 4: 553 epochs
+repeat 1 fold 1: 853 epochs
+repeat 1 fold 3: 1103 epochs
+repeat 2 fold 2: 360 epochs
+repeat 2 fold 3: 242 epochs
+repeat 2 fold 4: 448 epochs
+repeat 2 fold 0: 1334 epochs
+repeat 2 fold 1: 998 epochs
+repeat 3 fold 3: 220 epochs
+repeat 3 fold 1: 484 epochs
+repeat 3 fold 2: 481 epochs
+repeat 3 fold 0: 877 epochs
+repeat 3 fold 4: 292 epochs
+repeat 4 fold 2: 277 epochs
+repeat 4 fold 0: 384 epochs
+repeat 4 fold 4: 182 epochs
+repeat 5 fold 0: 142 epochs
+repeat 4 fold 1: 799 epochs
+repeat 5 fold 2: 421 epochs
+repeat 5 fold 1: 586 epochs
+repeat 4 fold 3: 1137 epochs
+repeat 5 fold 3: 480 epochs
+repeat 5 fold 4: 380 epochs

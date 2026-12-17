@@ -1,0 +1,121 @@
+=== GINE_full search 2026-12-14 19:48:17
+GINE_full: 390 of 390 trials to run
+  25/390 trials, 12.4 min
+  50/390 trials, 20.3 min
+  75/390 trials, 41.4 min
+  100/390 trials, 49.9 min
+  125/390 trials, 64.9 min
+  150/390 trials, 70.5 min
+  175/390 trials, 86.2 min
+  200/390 trials, 99.4 min
+  225/390 trials, 103.0 min
+  250/390 trials, 109.0 min
+  275/390 trials, 134.2 min
+  300/390 trials, 141.5 min
+  325/390 trials, 151.0 min
+  350/390 trials, 174.5 min
+  375/390 trials, 181.4 min
+  390/390 trials, 197.0 min
+=== GINE_full refit 2026-12-14 23:06:10
+GINE_full tuned test R2 0.732 +- 0.086
+=== GINE_graph search 2026-12-14 23:46:50
+GINE_graph: 390 of 390 trials to run
+  25/390 trials, 8.0 min
+  50/390 trials, 17.9 min
+  75/390 trials, 32.0 min
+  100/390 trials, 36.4 min
+  125/390 trials, 51.5 min
+  150/390 trials, 56.4 min
+  175/390 trials, 69.0 min
+  200/390 trials, 81.5 min
+  225/390 trials, 85.5 min
+  250/390 trials, 89.9 min
+  275/390 trials, 113.1 min
+  300/390 trials, 117.7 min
+  325/390 trials, 127.2 min
+  350/390 trials, 144.8 min
+  375/390 trials, 152.1 min
+  390/390 trials, 166.5 min
+=== GINE_graph refit 2026-12-15 02:33:53
+GINE_graph tuned test R2 0.725 +- 0.102
+=== MPNN_full search 2026-12-15 03:14:06
+MPNN_full: 390 of 390 trials to run
+  25/390 trials, 10.1 min
+  50/390 trials, 20.2 min
+  75/390 trials, 32.9 min
+  100/390 trials, 40.9 min
+  125/390 trials, 53.2 min
+  150/390 trials, 57.7 min
+  175/390 trials, 68.3 min
+  200/390 trials, 84.0 min
+  225/390 trials, 89.7 min
+  250/390 trials, 96.8 min
+  275/390 trials, 118.6 min
+  300/390 trials, 125.1 min
+  325/390 trials, 139.5 min
+  350/390 trials, 161.5 min
+  375/390 trials, 168.1 min
+  390/390 trials, 177.8 min
+=== MPNN_full refit 2026-12-15 06:12:24
+MPNN_full tuned test R2 0.706 +- 0.090
+=== MPNN_graph search 2026-12-15 06:46:08
+MPNN_graph: 390 of 390 trials to run
+  25/390 trials, 8.5 min
+  50/390 trials, 14.8 min
+  75/390 trials, 21.6 min
+  100/390 trials, 26.3 min
+  125/390 trials, 37.3 min
+  150/390 trials, 42.6 min
+  175/390 trials, 51.4 min
+  200/390 trials, 63.0 min
+  225/390 trials, 68.8 min
+  250/390 trials, 72.2 min
+  275/390 trials, 91.2 min
+  300/390 trials, 98.5 min
+  325/390 trials, 109.4 min
+  350/390 trials, 125.1 min
+  375/390 trials, 133.4 min
+  390/390 trials, 147.6 min
+=== MPNN_graph refit 2026-12-15 09:14:01
+MPNN_graph tuned test R2 0.706 +- 0.078
+=== GAT_full search 2026-12-15 09:52:46
+GAT_full: 390 of 390 trials to run
+  25/390 trials, 14.4 min
+  50/390 trials, 36.2 min
+  75/390 trials, 48.5 min
+  100/390 trials, 74.7 min
+  125/390 trials, 88.3 min
+  150/390 trials, 107.3 min
+  175/390 trials, 126.9 min
+  200/390 trials, 143.6 min
+  225/390 trials, 162.0 min
+  250/390 trials, 188.2 min
+  275/390 trials, 218.7 min
+  300/390 trials, 236.6 min
+  325/390 trials, 263.8 min
+  350/390 trials, 278.4 min
+  375/390 trials, 295.0 min
+  390/390 trials, 313.0 min
+=== GAT_full refit 2026-12-15 15:06:04
+GAT_full tuned test R2 0.726 +- 0.065
+=== GAT_graph search 2026-12-15 16:33:44
+GAT_graph: 390 of 390 trials to run
+  25/390 trials, 14.4 min
+  50/390 trials, 38.2 min
+  75/390 trials, 55.3 min
+  100/390 trials, 75.4 min
+  125/390 trials, 87.2 min
+  150/390 trials, 111.2 min
+  175/390 trials, 140.3 min
+  200/390 trials, 159.1 min
+  225/390 trials, 191.1 min
+  250/390 trials, 207.1 min
+  275/390 trials, 244.8 min
+  300/390 trials, 254.3 min
+  325/390 trials, 308.9 min
+  350/390 trials, 338.5 min
+  375/390 trials, 359.1 min
+  390/390 trials, 388.8 min
+=== GAT_graph refit 2026-12-15 23:02:52
+GAT_graph tuned test R2 0.650 +- 0.102
+=== all done 2026-12-16 00:42:10

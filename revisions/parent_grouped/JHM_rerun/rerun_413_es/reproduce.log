@@ -1,0 +1,54 @@
+Completed outer fold 2; selected epochs {'GINE_full': 149, 'GINE_graph': 231, 'GINE_no_CC': 149}
+Completed outer fold 1; selected epochs {'GINE_full': 195, 'GINE_graph': 175, 'GINE_no_CC': 195}
+Completed outer fold 0; selected epochs {'GINE_full': 269, 'GINE_graph': 311, 'GINE_no_CC': 269}
+Completed outer fold 3; selected epochs {'GINE_full': 392, 'GINE_graph': 217, 'GINE_no_CC': 392}
+Completed outer fold 4; selected epochs {'GINE_full': 252, 'GINE_graph': 180, 'GINE_no_CC': 252}
+         model  rows  parents        R2     RMSE      MAE
+     GINE_full   389      313  0.694835 1.348119 0.925829
+    GINE_no_CC   389      313  0.713228 1.306859 0.904365
+    GINE_graph   389      313  0.690798 1.357006 0.941986
+ training_mean   389      313 -0.004906 2.446378 1.996817
+RF_descriptors   389      313  0.578999 1.583443 1.193778
+      RF_ECFP4   389      313  0.327445 2.001357 1.470487
+Verified 30 checkpoints; largest absolute prediction deviation 4.76e-07
+Completed outer fold 1; selected epochs {'GINE_full': 231, 'GINE_graph': 798, 'GINE_no_CC': 231}
+Completed outer fold 2; selected epochs {'GINE_full': 666, 'GINE_graph': 363, 'GINE_no_CC': 666}
+Completed outer fold 3; selected epochs {'GINE_full': 801, 'GINE_graph': 783, 'GINE_no_CC': 801}
+Completed outer fold 0; selected epochs {'GINE_full': 1102, 'GINE_graph': 781, 'GINE_no_CC': 1102}
+Completed outer fold 4; selected epochs {'GINE_full': 1225, 'GINE_graph': 346, 'GINE_no_CC': 1225}
+         model  rows  parents        R2     RMSE      MAE
+     GINE_full   413      335  0.725841 1.282600 0.852138
+    GINE_no_CC   413      335  0.739790 1.249546 0.819336
+    GINE_graph   413      335  0.728276 1.276891 0.848525
+ training_mean   413      335 -0.004362 2.454908 2.011439
+RF_descriptors   413      335  0.575722 1.595569 1.204793
+      RF_ECFP4   413      335  0.309056 2.036158 1.492472
+Verified 30 checkpoints; largest absolute prediction deviation 4.75e-07
+ training_DB    test_population      model  rows  parents  folds  R2_mean    R2_sd  RMSE_mean  MAE_mean  delta_mean_R2_vs_389
+         389       original_389  GINE_full   389      313      5 0.682710 0.118859   1.334918  0.923865              0.000000
+         389       original_389 GINE_graph   389      313      5 0.681419 0.105472   1.345113  0.940967              0.000000
+         413 entire_expanded_DB  GINE_full   413      335      5 0.714435 0.122743   1.264011  0.852039              0.031725
+         413 entire_expanded_DB GINE_graph   413      335      5 0.721263 0.098479   1.261576  0.848695              0.039844
+         413       original_389  GINE_full   389      313      5 0.699463 0.128188   1.291051  0.872445              0.016753
+         413       original_389 GINE_graph   389      313      5 0.707336 0.105221   1.285856  0.863930              0.025917
+    model  paired_common_rows  replicates  delta_R2  conditional_p025  conditional_p975
+GINE_full                 389        5000  0.016753         -0.015672          0.049605
+         mask fragment          a          b  parents    mean_a    mean_b  difference    ci_low   ci_high
+ all_incident   alkene GINE_no_CC  GINE_full       71  1.997644  0.867454    1.130190  0.918294  1.347373
+ all_incident   alkene  GINE_full GINE_graph       71  0.867454  1.907859   -1.040405 -1.310520 -0.791863
+ all_incident  control GINE_no_CC  GINE_full       58 -0.711304 -0.834863    0.123560 -0.019805  0.276774
+ all_incident  control  GINE_full GINE_graph       58 -0.834863 -0.390022   -0.444841 -0.646807 -0.254086
+internal_only   alkene GINE_no_CC  GINE_full       71  2.389566  1.634768    0.754798  0.613924  0.900873
+internal_only   alkene  GINE_full GINE_graph       71  1.634768  2.171567   -0.536799 -0.707888 -0.372928
+internal_only  control GINE_no_CC  GINE_full       58 -0.189276 -0.166199   -0.023078 -0.094842  0.043442
+internal_only  control  GINE_full GINE_graph       58 -0.166199 -0.056479   -0.109720 -0.207777 -0.016237
+   compound   state      parent_id      model  published_k  predicted_logk  predicted_k  log10_error                   kinetic_doi
+ octinoxate neutral YBGZDTIWKVFICR  GINE_full     52500.00        5.270082 1.862438e+05     0.549923 10.1016/j.jhazmat.2017.05.016
+octocrylene neutral FMJSMJQBSVNSBF  GINE_full         1.58        1.892192 7.801746e+01     1.693535 10.1016/j.jhazmat.2017.05.016
+ oxybenzone neutral DXGLGDHPHMLXJC  GINE_full       380.00        3.450361 2.820725e+03     0.870577 10.1016/j.jhazmat.2017.05.016
+ oxybenzone   anion DXGLGDHPHMLXJC  GINE_full   1510000.00        8.404179 2.536173e+08     2.225202 10.1016/j.jhazmat.2017.05.016
+ octinoxate neutral YBGZDTIWKVFICR GINE_graph     52500.00        5.689580 4.893052e+05     0.969421 10.1016/j.jhazmat.2017.05.016
+octocrylene neutral FMJSMJQBSVNSBF GINE_graph         1.58        1.715677 5.196094e+01     1.517020 10.1016/j.jhazmat.2017.05.016
+ oxybenzone neutral DXGLGDHPHMLXJC GINE_graph       380.00        3.846783 7.027218e+03     1.267000 10.1016/j.jhazmat.2017.05.016
+ oxybenzone   anion DXGLGDHPHMLXJC GINE_graph   1510000.00        8.168554 1.474190e+08     1.989577 10.1016/j.jhazmat.2017.05.016
+Record and parent coverage 0.9346246973365617 0.9194029850746268

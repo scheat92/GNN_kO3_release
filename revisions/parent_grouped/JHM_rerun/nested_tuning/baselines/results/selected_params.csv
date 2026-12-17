@@ -1,0 +1,37 @@
+model,input,parameter,default_selected,values
+GB,desc,n_estimators,3,800 (9); 400 (9); 100 (8); 200 (4)
+GB,desc,learning_rate,3,median 0.0478 [0.0318–0.0897]
+GB,desc,max_depth,3,4 (12); 5 (9); 3 (7); 2 (2)
+GB,desc,subsample,3,median 0.752 [0.649–0.864]
+GB,desc,min_samples_leaf,3,1 (13); 3 (9); 5 (4); 10 (4)
+GB,desc,max_features,3,0.3 (14); None (11); sqrt (5)
+GB,desc_ecfp,n_estimators,1,800 (12); 400 (8); 100 (5); 200 (5)
+GB,desc_ecfp,learning_rate,1,median 0.0698 [0.0411–0.113]
+GB,desc_ecfp,max_depth,1,5 (15); 3 (8); 4 (7)
+GB,desc_ecfp,subsample,1,median 0.693 [0.634–0.894]
+GB,desc_ecfp,min_samples_leaf,1,1 (12); 5 (9); 3 (7); 10 (2)
+GB,desc_ecfp,max_features,1,nan (16); 0.3 (14)
+GB,ecfp,n_estimators,2,800 (13); 400 (10); 200 (4); 100 (3)
+GB,ecfp,learning_rate,2,median 0.0624 [0.0225–0.103]
+GB,ecfp,max_depth,2,5 (12); 3 (8); 4 (7); 2 (3)
+GB,ecfp,subsample,2,median 0.828 [0.687–0.919]
+GB,ecfp,min_samples_leaf,2,5 (12); 3 (9); 10 (5); 1 (4)
+GB,ecfp,max_features,2,None (15); 0.3 (9); sqrt (6)
+RF,desc,max_features,12,1.0 (13); 0.5 (8); sqrt (7); 0.33 (2)
+RF,desc,min_samples_leaf,12,1 (24); 2 (5); 3 (1)
+RF,desc,max_depth,12,nan (16); 16.0 (11); 8.0 (3)
+RF,desc_ecfp,max_features,15,1.0 (21); 0.5 (7); 0.33 (2)
+RF,desc_ecfp,min_samples_leaf,15,1 (22); 2 (5); 3 (2); 5 (1)
+RF,desc_ecfp,max_depth,15,nan (22); 16.0 (8)
+RF,ecfp,max_features,8,1.0 (17); 0.33 (6); 0.5 (5); sqrt (2)
+RF,ecfp,min_samples_leaf,8,1 (15); 3 (5); 2 (5); 5 (5)
+RF,ecfp,max_depth,8,nan (22); 16.0 (8)
+SVR,desc,C,9,median 10 [7.36–15]
+SVR,desc,gamma_mult,9,median 1 [0.498–1.49]
+SVR,desc,epsilon,9,median 0.128 [0.1–0.288]
+SVR,desc_ecfp,C,1,median 211 [112–367]
+SVR,desc_ecfp,gamma_mult,1,median 0.266 [0.176–0.455]
+SVR,desc_ecfp,epsilon,1,median 0.184 [0.106–0.304]
+SVR,ecfp,C,3,median 121 [32.6–226]
+SVR,ecfp,gamma_mult,3,median 0.317 [0.11–0.731]
+SVR,ecfp,epsilon,3,median 0.185 [0.1–0.315]

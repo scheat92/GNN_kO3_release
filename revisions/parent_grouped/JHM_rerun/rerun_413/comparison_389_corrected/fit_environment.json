@@ -1,0 +1,18 @@
+{
+  "python": "3.9.23",
+  "torch": "2.4.0+cu121",
+  "device": "cpu",
+  "pyg": "2.6.1",
+  "rdkit": "2025.09.1",
+  "openbabel": "3.1.0",
+  "numpy": "2.0.2",
+  "pandas": "2.3.1",
+  "scikit_learn": "1.6.1",
+  "threads": 1,
+  "seeds": [
+    17,
+    53
+  ],
+  "split_column": "outer_fold",
+  "manifest_sha256": "411e0bd72c923831295a92c40ddd252c2208aa9f7887d29d57f4d1b63ff49e5f"
+}

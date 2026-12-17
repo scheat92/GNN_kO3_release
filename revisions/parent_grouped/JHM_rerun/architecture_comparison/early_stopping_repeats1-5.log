@@ -1,0 +1,196 @@
+150 jobs
+repeat 1 fold 0 GINE_full: best epoch 365, stopped 665
+repeat 1 fold 0 GINE_graph: best epoch 479, stopped 779
+repeat 1 fold 0 MPNN_graph: best epoch 790, stopped 1090
+repeat 1 fold 0 MPNN_full: best epoch 809, stopped 1109
+repeat 1 fold 1 GINE_graph: best epoch 189, stopped 489
+repeat 1 fold 1 MPNN_full: best epoch 435, stopped 735
+repeat 1 fold 1 GINE_full: best epoch 853, stopped 1153
+repeat 1 fold 0 GAT_full: best epoch 527, stopped 827
+repeat 1 fold 0 GAT_graph: best epoch 532, stopped 832
+repeat 1 fold 2 GINE_full: best epoch 243, stopped 543
+repeat 1 fold 1 MPNN_graph: best epoch 712, stopped 1012
+repeat 1 fold 2 GINE_graph: best epoch 313, stopped 613
+repeat 1 fold 2 MPNN_full: best epoch 232, stopped 532
+repeat 1 fold 2 MPNN_graph: best epoch 304, stopped 604
+repeat 1 fold 1 GAT_graph: best epoch 582, stopped 882
+repeat 1 fold 2 GAT_full: best epoch 260, stopped 560
+repeat 1 fold 2 GAT_graph: best epoch 267, stopped 567
+repeat 1 fold 3 GINE_graph: best epoch 511, stopped 811
+repeat 1 fold 3 GINE_full: best epoch 1103, stopped 1403
+repeat 1 fold 3 MPNN_full: best epoch 668, stopped 968
+repeat 1 fold 3 MPNN_graph: best epoch 445, stopped 745
+repeat 1 fold 4 GINE_full: best epoch 553, stopped 853
+repeat 1 fold 1 GAT_full: best epoch 1673, stopped 1973
+repeat 1 fold 3 GAT_full: best epoch 719, stopped 1019
+repeat 1 fold 3 GAT_graph: best epoch 743, stopped 1043
+repeat 1 fold 4 GINE_graph: best epoch 1099, stopped 1399
+repeat 1 fold 4 MPNN_full: best epoch 1148, stopped 1448
+repeat 1 fold 4 MPNN_graph: best epoch 950, stopped 1250
+repeat 2 fold 0 GINE_graph: best epoch 382, stopped 682
+repeat 2 fold 0 GINE_full: best epoch 1334, stopped 1634
+repeat 2 fold 0 MPNN_full: best epoch 556, stopped 856
+repeat 2 fold 0 MPNN_graph: best epoch 453, stopped 753
+repeat 1 fold 4 GAT_full: best epoch 1064, stopped 1364
+repeat 1 fold 4 GAT_graph: best epoch 1172, stopped 1472
+repeat 2 fold 0 GAT_full: best epoch 437, stopped 737
+repeat 2 fold 1 GINE_graph: best epoch 479, stopped 779
+repeat 2 fold 1 MPNN_full: best epoch 306, stopped 606
+repeat 2 fold 0 GAT_graph: best epoch 436, stopped 736
+repeat 2 fold 1 GINE_full: best epoch 998, stopped 1298
+repeat 2 fold 2 GINE_full: best epoch 360, stopped 660
+repeat 2 fold 1 GAT_full: best epoch 175, stopped 475
+repeat 2 fold 1 MPNN_graph: best epoch 1132, stopped 1432
+repeat 2 fold 2 GINE_graph: best epoch 495, stopped 795
+repeat 2 fold 2 MPNN_full: best epoch 471, stopped 771
+repeat 2 fold 1 GAT_graph: best epoch 556, stopped 856
+repeat 2 fold 3 GINE_full: best epoch 242, stopped 542
+repeat 2 fold 2 MPNN_graph: best epoch 865, stopped 1165
+repeat 2 fold 2 GAT_full: best epoch 410, stopped 710
+repeat 2 fold 3 MPNN_full: best epoch 609, stopped 909
+repeat 2 fold 3 MPNN_graph: best epoch 449, stopped 749
+repeat 2 fold 3 GINE_graph: best epoch 971, stopped 1271
+repeat 2 fold 4 GINE_full: best epoch 448, stopped 748
+repeat 2 fold 4 GINE_graph: best epoch 376, stopped 676
+repeat 2 fold 3 GAT_graph: best epoch 478, stopped 778
+repeat 2 fold 2 GAT_graph: best epoch 1446, stopped 1746
+repeat 2 fold 4 MPNN_full: best epoch 703, stopped 1003
+repeat 2 fold 4 MPNN_graph: best epoch 492, stopped 792
+repeat 3 fold 0 GINE_full: best epoch 877, stopped 1177
+repeat 3 fold 0 GINE_graph: best epoch 212, stopped 512
+repeat 2 fold 4 GAT_graph: best epoch 584, stopped 884
+repeat 2 fold 4 GAT_full: best epoch 717, stopped 1017
+repeat 3 fold 0 MPNN_graph: best epoch 711, stopped 1011
+repeat 2 fold 3 GAT_full: best epoch 1920, stopped 2220
+repeat 3 fold 1 GINE_full: best epoch 484, stopped 784
+repeat 3 fold 0 MPNN_full: best epoch 2031, stopped 2331
+repeat 3 fold 1 GINE_graph: best epoch 423, stopped 723
+repeat 3 fold 1 MPNN_graph: best epoch 620, stopped 920
+repeat 3 fold 1 MPNN_full: best epoch 855, stopped 1155
+repeat 3 fold 0 GAT_graph: best epoch 851, stopped 1151
+repeat 3 fold 1 GAT_full: best epoch 179, stopped 479
+repeat 3 fold 2 GINE_full: best epoch 481, stopped 781
+repeat 3 fold 2 GINE_graph: best epoch 251, stopped 551
+repeat 3 fold 2 MPNN_full: best epoch 308, stopped 608
+repeat 3 fold 0 GAT_full: best epoch 1671, stopped 1971
+repeat 3 fold 2 MPNN_graph: best epoch 661, stopped 961
+repeat 3 fold 3 GINE_full: best epoch 220, stopped 520
+repeat 3 fold 1 GAT_graph: best epoch 830, stopped 1130
+repeat 3 fold 3 GINE_graph: best epoch 232, stopped 532
+repeat 3 fold 2 GAT_graph: best epoch 408, stopped 708
+repeat 3 fold 3 MPNN_full: best epoch 374, stopped 674
+repeat 3 fold 2 GAT_full: best epoch 821, stopped 1121
+repeat 3 fold 4 GINE_full: best epoch 292, stopped 592
+repeat 3 fold 3 GAT_full: best epoch 226, stopped 526
+repeat 3 fold 3 MPNN_graph: best epoch 1186, stopped 1486
+repeat 3 fold 3 GAT_graph: best epoch 313, stopped 613
+repeat 3 fold 4 GINE_graph: best epoch 191, stopped 491
+repeat 3 fold 4 MPNN_full: best epoch 412, stopped 712
+repeat 3 fold 4 MPNN_graph: best epoch 383, stopped 683
+repeat 4 fold 0 GINE_full: best epoch 384, stopped 684
+repeat 3 fold 4 GAT_graph: best epoch 426, stopped 726
+repeat 3 fold 4 GAT_full: best epoch 475, stopped 775
+repeat 4 fold 0 MPNN_full: best epoch 617, stopped 917
+repeat 4 fold 0 MPNN_graph: best epoch 545, stopped 845
+repeat 4 fold 0 GAT_full: best epoch 432, stopped 732
+repeat 4 fold 0 GAT_graph: best epoch 384, stopped 684
+repeat 4 fold 0 GINE_graph: best epoch 2157, stopped 2457
+repeat 4 fold 1 GINE_full: best epoch 799, stopped 1099
+repeat 4 fold 1 GINE_graph: best epoch 357, stopped 657
+repeat 4 fold 1 MPNN_full: best epoch 664, stopped 964
+repeat 4 fold 1 GAT_full: best epoch 276, stopped 576
+repeat 4 fold 2 GINE_full: best epoch 277, stopped 577
+repeat 4 fold 2 GINE_graph: best epoch 253, stopped 553
+repeat 4 fold 1 MPNN_graph: best epoch 1413, stopped 1713
+repeat 4 fold 2 MPNN_full: best epoch 637, stopped 937
+repeat 4 fold 2 GAT_full: best epoch 216, stopped 516
+repeat 4 fold 1 GAT_graph: best epoch 816, stopped 1116
+repeat 4 fold 2 MPNN_graph: best epoch 1442, stopped 1742
+repeat 4 fold 3 GINE_graph: best epoch 514, stopped 814
+repeat 4 fold 2 GAT_graph: best epoch 359, stopped 659
+repeat 4 fold 3 MPNN_full: best epoch 317, stopped 617
+repeat 4 fold 3 GINE_full: best epoch 1137, stopped 1437
+repeat 4 fold 4 GINE_full: best epoch 182, stopped 482
+repeat 4 fold 3 GAT_full: best epoch 299, stopped 599
+repeat 4 fold 4 GINE_graph: best epoch 196, stopped 496
+repeat 4 fold 4 MPNN_full: best epoch 211, stopped 511
+repeat 4 fold 3 MPNN_graph: best epoch 1151, stopped 1451
+repeat 4 fold 3 GAT_graph: best epoch 506, stopped 806
+repeat 4 fold 4 MPNN_graph: best epoch 403, stopped 703
+repeat 5 fold 0 GINE_full: best epoch 142, stopped 442
+repeat 4 fold 4 GAT_full: best epoch 199, stopped 499
+repeat 5 fold 0 GINE_graph: best epoch 211, stopped 511
+repeat 5 fold 0 MPNN_graph: best epoch 395, stopped 695
+repeat 4 fold 4 GAT_graph: best epoch 474, stopped 774
+repeat 5 fold 0 MPNN_full: best epoch 730, stopped 1030
+repeat 5 fold 1 GINE_full: best epoch 586, stopped 886
+repeat 5 fold 0 GAT_full: best epoch 568, stopped 868
+repeat 5 fold 1 GINE_graph: best epoch 769, stopped 1069
+repeat 5 fold 1 MPNN_full: best epoch 418, stopped 718
+repeat 5 fold 0 GAT_graph: best epoch 514, stopped 814
+repeat 5 fold 1 MPNN_graph: best epoch 304, stopped 604
+repeat 5 fold 2 GINE_full: best epoch 421, stopped 721
+repeat 5 fold 2 GINE_graph: best epoch 534, stopped 834
+repeat 5 fold 1 GAT_full: best epoch 383, stopped 683
+repeat 5 fold 2 MPNN_full: best epoch 608, stopped 908
+repeat 5 fold 1 GAT_graph: best epoch 649, stopped 949
+repeat 5 fold 2 GAT_full: best epoch 232, stopped 532
+repeat 5 fold 2 MPNN_graph: best epoch 1071, stopped 1371
+repeat 5 fold 3 GINE_graph: best epoch 405, stopped 705
+repeat 5 fold 3 GINE_full: best epoch 480, stopped 780
+repeat 5 fold 2 GAT_graph: best epoch 372, stopped 672
+repeat 5 fold 3 MPNN_graph: best epoch 546, stopped 846
+repeat 5 fold 4 GINE_full: best epoch 380, stopped 680
+repeat 5 fold 3 GAT_graph: best epoch 404, stopped 704
+repeat 5 fold 3 GAT_full: best epoch 551, stopped 851
+repeat 5 fold 3 MPNN_full: best epoch 1678, stopped 1978
+repeat 5 fold 4 GINE_graph: best epoch 605, stopped 905
+repeat 5 fold 4 MPNN_full: best epoch 856, stopped 1156
+repeat 5 fold 4 MPNN_graph: best epoch 1159, stopped 1459
+repeat 5 fold 4 GAT_graph: best epoch 686, stopped 986
+repeat 5 fold 4 GAT_full: best epoch 975, stopped 1275
+repeat 1:
+               R2   RMSE
+model                   
+GAT_full    0.751  1.213
+GAT_graph   0.689  1.350
+GINE_full   0.788  1.116
+GINE_graph  0.766  1.158
+MPNN_full   0.735  1.248
+MPNN_graph  0.722  1.278
+repeat 2:
+               R2   RMSE
+model                   
+GAT_full    0.698  1.323
+GAT_graph   0.680  1.365
+GINE_full   0.770  1.157
+GINE_graph  0.741  1.231
+MPNN_full   0.721  1.281
+MPNN_graph  0.721  1.277
+repeat 3:
+               R2   RMSE
+model                   
+GAT_full    0.682  1.364
+GAT_graph   0.684  1.352
+GINE_full   0.745  1.212
+GINE_graph  0.693  1.333
+MPNN_full   0.695  1.333
+MPNN_graph  0.698  1.326
+repeat 4:
+               R2   RMSE
+model                   
+GAT_full    0.707  1.309
+GAT_graph   0.719  1.270
+GINE_full   0.738  1.228
+GINE_graph  0.710  1.300
+MPNN_full   0.719  1.273
+MPNN_graph  0.764  1.164
+repeat 5:
+               R2   RMSE
+model                   
+GAT_full    0.713  1.295
+GAT_graph   0.708  1.300
+GINE_full   0.756  1.162
+GINE_graph  0.754  1.193
+MPNN_full   0.742  1.221
+MPNN_graph  0.734  1.251

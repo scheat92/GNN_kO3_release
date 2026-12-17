@@ -1,0 +1,3 @@
+2 jobs
+repeat 0 fold 0 KANO_full: best epoch 32, stopped 332, test R2 0.700, 1303 s
+repeat 0 fold 0 KANO_graph: best epoch 29, stopped 329, test R2 0.672, 1331 s

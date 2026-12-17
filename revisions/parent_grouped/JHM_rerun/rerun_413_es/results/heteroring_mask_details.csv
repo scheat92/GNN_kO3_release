@@ -1,0 +1,637 @@
+record_id,parent_id,compound,model,seed,motif,atom_indices,delta
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_full,17,5-member N,"5,4,3,7,6",0.29775673151016235
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_full,17,6-member N,"1,6,5,4,3,2",-2.9890921115875244
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_full,17,5-member N,"7,6,5,9,8",-0.4153122901916504
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_full,17,5-member N,"0,1,2,3,4",-0.03857755661010742
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_full,17,6-member N,"14,15,16,17,2,3",-0.585085391998291
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_full,17,5-member N,"1,2,3,5,6",-1.9989969730377197
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_full,17,6-member N,"0,5,4,3,2,1",-3.9173901081085205
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_full,17,5-member N,"7,6,4,3,8",-3.5868237018585205
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_full,17,5-member N,"3,2,6,5,4",-0.8268187046051025
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_full,17,5-member N,"5,4,8,7,6",1.1513731479644775
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_full,17,6-member N,"0,5,4,3,2,1",-4.04114031791687
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_full,17,5-member N,"7,6,4,3,8",-3.724931478500366
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_full,17,5-member N,"3,2,6,5,4",-0.968878984451294
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_full,17,6-member N,"1,19,17,4,3,2",0.3927292823791504
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_full,17,5-member N,"5,4,3,7,6",-0.04415321350097656
+release-332,MXWJVTOOROXGIU,atrazine,GINE_full,17,6-member N,"3,8,7,6,5,4",-2.6530925631523132
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_full,17,5-member O,"6,4,3,8,7",0.5531406402587891
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_full,17,"5-member N,O","1,2,3,4,5",-0.37146997451782227
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_full,17,5-member N,"4,3,7,6,5",0.35953307151794434
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_full,17,"5-member N,S","0,1,2,3,4",-1.3357973098754883
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_full,17,5-member O,"0,1,2,3,4",5.143183946609497
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_full,53,5-member N,"5,4,3,7,6",0.23779535293579102
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_full,53,6-member N,"1,6,5,4,3,2",-2.3634978532791138
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_full,53,5-member N,"7,6,5,9,8",-0.6684252023696899
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_full,53,5-member N,"0,1,2,3,4",0.5821614265441895
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_full,53,6-member N,"14,15,16,17,2,3",0.011799335479736328
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_full,53,5-member N,"1,2,3,5,6",-2.090695381164551
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_full,53,6-member N,"0,5,4,3,2,1",-2.374785900115967
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_full,53,5-member N,"7,6,4,3,8",-1.3530359268188477
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_full,53,5-member N,"3,2,6,5,4",-2.1370142698287964
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_full,53,5-member N,"5,4,8,7,6",-0.8087892532348633
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_full,53,6-member N,"0,5,4,3,2,1",-3.0463201999664307
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_full,53,5-member N,"7,6,4,3,8",-2.394243001937866
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_full,53,5-member N,"3,2,6,5,4",-3.0548667907714844
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_full,53,6-member N,"1,19,17,4,3,2",1.416694164276123
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_full,53,5-member N,"5,4,3,7,6",0.932314395904541
+release-332,MXWJVTOOROXGIU,atrazine,GINE_full,53,6-member N,"3,8,7,6,5,4",-3.0022727251052856
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_full,53,5-member O,"6,4,3,8,7",1.5115375518798828
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_full,53,"5-member N,O","1,2,3,4,5",0.8618969917297363
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_full,53,5-member N,"4,3,7,6,5",-2.055108070373535
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_full,53,"5-member N,S","0,1,2,3,4",-1.284117341041565
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_full,53,5-member O,"0,1,2,3,4",4.855835676193237
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_no_CC,17,5-member N,"5,4,3,7,6",1.2008547484874725
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_no_CC,17,6-member N,"1,6,5,4,3,2",-1.5790516138076782
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_no_CC,17,5-member N,"7,6,5,9,8",-0.6057677268981934
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_no_CC,17,5-member N,"0,1,2,3,4",-1.2509050369262695
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_no_CC,17,6-member N,"14,15,16,17,2,3",1.1059587001800537
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_no_CC,17,5-member N,"1,2,3,5,6",-1.2808513641357422
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_no_CC,17,6-member N,"0,5,4,3,2,1",-1.586817979812622
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_no_CC,17,5-member N,"7,6,4,3,8",-3.5209813117980957
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_no_CC,17,5-member N,"3,2,6,5,4",-2.6583021879196167
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_no_CC,17,5-member N,"5,4,8,7,6",-1.5906453132629395
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_no_CC,17,6-member N,"0,5,4,3,2,1",-2.0379287004470825
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_no_CC,17,5-member N,"7,6,4,3,8",-4.346773028373718
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_no_CC,17,5-member N,"3,2,6,5,4",-2.898044228553772
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_no_CC,17,6-member N,"1,19,17,4,3,2",2.166757345199585
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_no_CC,17,5-member N,"5,4,3,7,6",-0.6524868011474609
+release-332,MXWJVTOOROXGIU,atrazine,GINE_no_CC,17,6-member N,"3,8,7,6,5,4",-3.589717984199524
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_no_CC,17,5-member O,"6,4,3,8,7",0.4349479675292969
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_no_CC,17,"5-member N,O","1,2,3,4,5",0.09990048408508301
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_no_CC,17,5-member N,"4,3,7,6,5",-1.7141542434692383
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_no_CC,17,"5-member N,S","0,1,2,3,4",-0.6712615489959717
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_no_CC,17,5-member O,"0,1,2,3,4",5.827128291130066
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_no_CC,53,5-member N,"5,4,3,7,6",0.3844311237335205
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_no_CC,53,6-member N,"1,6,5,4,3,2",-2.449131727218628
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_no_CC,53,5-member N,"7,6,5,9,8",0.07477951049804688
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_no_CC,53,5-member N,"0,1,2,3,4",0.04954195022583008
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_no_CC,53,6-member N,"14,15,16,17,2,3",-0.2964596748352051
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_no_CC,53,5-member N,"1,2,3,5,6",-2.2510383129119873
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_no_CC,53,6-member N,"0,5,4,3,2,1",-1.5683071613311768
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_no_CC,53,5-member N,"7,6,4,3,8",-1.5669708251953125
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_no_CC,53,5-member N,"3,2,6,5,4",-1.6037373542785645
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_no_CC,53,5-member N,"5,4,8,7,6",0.333559513092041
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_no_CC,53,6-member N,"0,5,4,3,2,1",-3.235135316848755
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_no_CC,53,5-member N,"7,6,4,3,8",-1.6942131519317627
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_no_CC,53,5-member N,"3,2,6,5,4",-3.0292028188705444
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_no_CC,53,6-member N,"1,19,17,4,3,2",1.0972356796264648
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_no_CC,53,5-member N,"5,4,3,7,6",0.15569496154785156
+release-332,MXWJVTOOROXGIU,atrazine,GINE_no_CC,53,6-member N,"3,8,7,6,5,4",-2.402329683303833
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_no_CC,53,5-member O,"6,4,3,8,7",2.9292569160461426
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_no_CC,53,"5-member N,O","1,2,3,4,5",4.043486982584
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_no_CC,53,5-member N,"4,3,7,6,5",-1.9287636280059814
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_no_CC,53,"5-member N,S","0,1,2,3,4",-0.7618945837020874
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_no_CC,53,5-member O,"0,1,2,3,4",5.363240838050842
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_graph,17,5-member N,"5,4,3,7,6",1.370153546333313
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_graph,17,6-member N,"1,6,5,4,3,2",-2.8760969638824463
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_graph,17,5-member N,"7,6,5,9,8",0.2223185896873474
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_graph,17,5-member N,"0,1,2,3,4",-0.11655950546264648
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_graph,17,6-member N,"14,15,16,17,2,3",0.2390289306640625
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_graph,17,5-member N,"1,2,3,5,6",-1.2036118507385254
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_graph,17,6-member N,"0,5,4,3,2,1",-1.9668803215026855
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_graph,17,5-member N,"7,6,4,3,8",-1.9739725589752197
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_graph,17,5-member N,"3,2,6,5,4",-0.8472096920013428
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_graph,17,5-member N,"5,4,8,7,6",1.6442104578018188
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_graph,17,6-member N,"0,5,4,3,2,1",-2.686934471130371
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_graph,17,5-member N,"7,6,4,3,8",-2.3608450889587402
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_graph,17,5-member N,"3,2,6,5,4",-0.24142491817474365
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_graph,17,6-member N,"1,19,17,4,3,2",2.3850276470184326
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_graph,17,5-member N,"5,4,3,7,6",0.4705972671508789
+release-332,MXWJVTOOROXGIU,atrazine,GINE_graph,17,6-member N,"3,8,7,6,5,4",-2.7344771027565002
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_graph,17,5-member O,"6,4,3,8,7",4.0603554248809814
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_graph,17,"5-member N,O","1,2,3,4,5",3.337825059890747
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_graph,17,5-member N,"4,3,7,6,5",1.7824382185935974
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_graph,17,"5-member N,S","0,1,2,3,4",-0.23336195945739746
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_graph,17,5-member O,"0,1,2,3,4",5.678240180015564
+release-69,NYHBQMYGNKIUIF,1H-7H-Guanosine (protonated),GINE_graph,53,5-member N,"5,4,3,7,6",2.15359228849411
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_graph,53,6-member N,"1,6,5,4,3,2",-3.7459757328033447
+release-72,OIRDTQYFTABQOQ,1H-Adenosine (protonated),GINE_graph,53,5-member N,"7,6,5,9,8",1.1365530490875244
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_graph,53,5-member N,"0,1,2,3,4",0.17426776885986328
+release-73,NYHBQMYGNKIUIF,1H-Guanosine,GINE_graph,53,6-member N,"14,15,16,17,2,3",-0.6995773315429688
+release-123,RMMXTBMQSGEXHJ,4-Dimethylaminoantipyrine,GINE_graph,53,5-member N,"1,2,3,5,6",-1.6671738624572754
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_graph,53,6-member N,"0,5,4,3,2,1",-2.1004157066345215
+release-141,UDMBCSSLTHHNCD,5'-Adenylic acid,GINE_graph,53,5-member N,"7,6,4,3,8",-0.6225528717041016
+release-142,PZBQVZFITSVHAW,5-Chlorobenzotriazole,GINE_graph,53,5-member N,"3,2,6,5,4",-1.7616552114486694
+release-143,PZBQVZFITSVHAW,5-Chlorobenzotriazole (anion),GINE_graph,53,5-member N,"5,4,8,7,6",2.6738197803497314
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_graph,53,6-member N,"0,5,4,3,2,1",-3.701686143875122
+release-157,OIRDTQYFTABQOQ,Adenosine,GINE_graph,53,5-member N,"7,6,4,3,8",-0.6715484857559204
+release-175,QRUDEWIWKLJBPS,Benzotriazole,GINE_graph,53,5-member N,"3,2,6,5,4",-2.7031090259552
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_graph,53,6-member N,"1,19,17,4,3,2",0.7794861793518066
+release-224,NYHBQMYGNKIUIF,Guanosine (anion),GINE_graph,53,5-member N,"5,4,3,7,6",-0.6756067276000977
+release-332,MXWJVTOOROXGIU,atrazine,GINE_graph,53,6-member N,"3,8,7,6,5,4",-3.209969997406006
+release-352,IANQTJSKSUMEQM,1-benzofuran,GINE_graph,53,5-member O,"6,4,3,8,7",4.684193015098572
+release-355,OBFUZQPNGSXDLY,2-methyloxazole-4-carboxamide,GINE_graph,53,"5-member N,O","1,2,3,4,5",3.5683892965316772
+release-366,QRUDEWIWKLJBPS,benzotriazole (monoanion),GINE_graph,53,5-member N,"4,3,7,6,5",-0.1962718963623047
+release-384,WRFKSVINLIQRKF,thiazole-4-carboxaldehyde,GINE_graph,53,"5-member N,S","0,1,2,3,4",0.26572656631469727
+W26-040,XPFVYQJUAUNWIW,furfuryl alcohol,GINE_graph,53,5-member O,"0,1,2,3,4",6.6621100306510925
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_full,17,6-member N,"1,8,6,5,3,2",2.8230788707733154
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_full,17,6-member N,"6,7,8,9,10,5",1.734354019165039
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_full,17,6-member N,"1,8,6,5,3,2",1.2079479694366455
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_full,17,6-member N,"3,22,21,9,5,4",-0.1510143280029297
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_full,17,6-member N,"0,6,5,3,2,1",0.6537632942199707
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_full,17,6-member N,"1,16,14,4,3,2",0.4531991481781006
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_full,17,6-member N,"0,6,5,3,2,1",0.7489738464355469
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_full,17,6-member N,"6,7,8,9,3,4",-2.942935347557068
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_full,17,6-member N,"3,22,21,9,5,4",-0.8713333606719971
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_full,17,6-member N,"1,6,5,4,3,2",-0.026126861572265625
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_full,17,"5-member N,O","6,4,3,8,7",-1.4286978244781494
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_full,17,5-member S,"6,4,3,8,7",-0.7387301921844482
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_full,17,"5-member N,O","1,2,3,4,5",1.7290222644805908
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_full,17,"5-member N,O","0,1,2,3,4",2.473001718521118
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_full,17,6-member N,"5,10,9,8,7,6",-2.345664620399475
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_full,53,6-member N,"1,8,6,5,3,2",2.8996243476867676
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_full,53,6-member N,"6,7,8,9,10,5",0.7114098072052002
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_full,53,6-member N,"1,8,6,5,3,2",0.6199908256530762
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_full,53,6-member N,"3,22,21,9,5,4",-0.20489215850830078
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_full,53,6-member N,"0,6,5,3,2,1",0.24719715118408203
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_full,53,6-member N,"1,16,14,4,3,2",0.24375033378601074
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_full,53,6-member N,"0,6,5,3,2,1",0.683480978012085
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_full,53,6-member N,"6,7,8,9,3,4",-1.2225834131240845
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_full,53,6-member N,"3,22,21,9,5,4",-1.426283597946167
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_full,53,6-member N,"1,6,5,4,3,2",1.0706586837768555
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_full,53,"5-member N,O","6,4,3,8,7",1.1107168197631836
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_full,53,5-member S,"6,4,3,8,7",0.7203249931335449
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_full,53,"5-member N,O","1,2,3,4,5",3.6787726879119873
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_full,53,"5-member N,O","0,1,2,3,4",3.31020587682724
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_full,53,6-member N,"5,10,9,8,7,6",-0.17528057098388672
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_no_CC,17,6-member N,"1,8,6,5,3,2",3.2543673515319824
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_no_CC,17,6-member N,"6,7,8,9,10,5",0.5493292808532715
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_no_CC,17,6-member N,"1,8,6,5,3,2",1.6017088890075684
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_no_CC,17,6-member N,"3,22,21,9,5,4",-0.05261516571044922
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_no_CC,17,6-member N,"0,6,5,3,2,1",-0.604804515838623
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_no_CC,17,6-member N,"1,16,14,4,3,2",-0.8643603324890137
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_no_CC,17,6-member N,"0,6,5,3,2,1",1.998504400253296
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_no_CC,17,6-member N,"6,7,8,9,3,4",-3.3360886573791504
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_no_CC,17,6-member N,"3,22,21,9,5,4",-0.45569777488708496
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_no_CC,17,6-member N,"1,6,5,4,3,2",0.3621964454650879
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_no_CC,17,"5-member N,O","6,4,3,8,7",-0.847296953201294
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_no_CC,17,5-member S,"6,4,3,8,7",-0.3738093376159668
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_no_CC,17,"5-member N,O","1,2,3,4,5",0.9171900749206543
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_no_CC,17,"5-member N,O","0,1,2,3,4",4.3659239411354065
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_no_CC,17,6-member N,"5,10,9,8,7,6",-1.1135036945343018
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_no_CC,53,6-member N,"1,8,6,5,3,2",1.8225164413452148
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_no_CC,53,6-member N,"6,7,8,9,10,5",-0.7873439788818359
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_no_CC,53,6-member N,"1,8,6,5,3,2",0.25281858444213867
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_no_CC,53,6-member N,"3,22,21,9,5,4",-0.15380048751831055
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_no_CC,53,6-member N,"0,6,5,3,2,1",-1.53501558303833
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_no_CC,53,6-member N,"1,16,14,4,3,2",-1.9128153324127197
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_no_CC,53,6-member N,"0,6,5,3,2,1",-0.5744383335113525
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_no_CC,53,6-member N,"6,7,8,9,3,4",-1.8902074098587036
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_no_CC,53,6-member N,"3,22,21,9,5,4",-0.9505748748779297
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_no_CC,53,6-member N,"1,6,5,4,3,2",0.8424472808837891
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_no_CC,53,"5-member N,O","6,4,3,8,7",0.04233384132385254
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_no_CC,53,5-member S,"6,4,3,8,7",-0.07595396041870117
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_no_CC,53,"5-member N,O","1,2,3,4,5",2.966921091079712
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_no_CC,53,"5-member N,O","0,1,2,3,4",2.237493395805359
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_no_CC,53,6-member N,"5,10,9,8,7,6",-0.7349138259887695
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_graph,17,6-member N,"1,8,6,5,3,2",6.15877291560173
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_graph,17,6-member N,"6,7,8,9,10,5",1.09222412109375
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_graph,17,6-member N,"1,8,6,5,3,2",4.000048100948334
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_graph,17,6-member N,"3,22,21,9,5,4",-0.7254266738891602
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_graph,17,6-member N,"0,6,5,3,2,1",-0.7843632698059082
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_graph,17,6-member N,"1,16,14,4,3,2",-1.7949037551879883
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_graph,17,6-member N,"0,6,5,3,2,1",3.119830369949341
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_graph,17,6-member N,"6,7,8,9,3,4",-3.1925305128097534
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_graph,17,6-member N,"3,22,21,9,5,4",-1.7400496006011963
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_graph,17,6-member N,"1,6,5,4,3,2",0.26587915420532227
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_graph,17,"5-member N,O","6,4,3,8,7",-2.5963395833969116
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_graph,17,5-member S,"6,4,3,8,7",2.8514515161514282
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_graph,17,"5-member N,O","1,2,3,4,5",4.8654608726501465
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_graph,17,"5-member N,O","0,1,2,3,4",2.228953331708908
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_graph,17,6-member N,"5,10,9,8,7,6",-3.32400119304657
+release-111,SHVCSCWHWMSGTE,3H-6-Methyluracil (anion),GINE_graph,53,6-member N,"1,8,6,5,3,2",2.5429811477661133
+release-145,NCMVOABPESMRCP,5'-Deoxycytidylic acid,GINE_graph,53,6-member N,"6,7,8,9,10,5",0.2844209671020508
+release-149,SHVCSCWHWMSGTE,6-Methyluracil,GINE_graph,53,6-member N,"1,8,6,5,3,2",-0.0511021614074707
+release-187,MYSWGUAQZAJSOK,Ciprofloxacin (anion),GINE_graph,53,6-member N,"3,22,21,9,5,4",-0.7098073959350586
+release-195,UHDGCWIWMRVCDJ,Cytidine,GINE_graph,53,6-member N,"0,6,5,3,2,1",-1.2119944095611572
+release-196,UHDGCWIWMRVCDJ,Cytidine (protonated),GINE_graph,53,6-member N,"1,16,14,4,3,2",-2.099933624267578
+release-265,PXQPEWDEAKTCGB,Orotic acid,GINE_graph,53,6-member N,"0,6,5,3,2,1",-0.26619553565979004
+release-280,SMWDFEZZVXVKRB,Quinoline,GINE_graph,53,6-member N,"6,7,8,9,3,4",-2.2639307975769043
+release-321,MYSWGUAQZAJSOK,Ciprofloxacin (protonated),GINE_graph,53,6-member N,"3,22,21,9,5,4",-1.5868182182312012
+release-329,ASWVTGNCAZCNNR,sulfamethazine,GINE_graph,53,6-member N,"1,6,5,4,3,2",0.5729556083679199
+release-351,BCMCBBGGLRIHSE,"1,3-benzoxazole",GINE_graph,53,"5-member N,O","6,4,3,8,7",-1.941439151763916
+release-353,FCEHBMOGCRZNNI,1-benzothiophene,GINE_graph,53,5-member S,"6,4,3,8,7",2.542817860841751
+release-354,ZCHCHJQEWYIJDQ,2-methyloxazole,GINE_graph,53,"5-member N,O","1,2,3,4,5",3.942333936691284
+release-361,JBWIIXBEPINWPB,4-oxazolecarboxaldehyde,GINE_graph,53,"5-member N,O","0,1,2,3,4",0.14051055908203125
+release-373,HDHLIWCXDDZUFH,irgarol,GINE_graph,53,6-member N,"5,10,9,8,7,6",-2.821828842163086
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_full,17,5-member N,"0,1,2,7,8",-1.3920824527740479
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_full,17,6-member N,"3,4,5,6,7,2",-0.7372853755950928
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_full,17,5-member N,"6,5,9,8,7",1.2201428413391113
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_full,17,6-member N,"10,11,12,13,8,9",1.0620996952056885
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_full,17,6-member N,"1,9,5,4,3,2",0.5437279939651489
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_full,17,6-member N,"6,7,8,9,10,5",-1.1975045204162598
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_full,17,6-member N,"1,8,6,4,3,2",0.8762149810791016
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_full,17,6-member N,"0,6,5,3,2,1",-0.23060178756713867
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_full,17,6-member N,"1,7,5,4,3,2",0.2092733383178711
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_full,17,5-member N,"1,2,3,4,5",0.6191987991333008
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_full,17,6-member N,"0,7,5,4,2,1",-1.7897448539733887
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_full,17,5-member N,"4,3,7,6,5",-0.7435059547424316
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_full,17,5-member N,"5,4,8,7,6",0.5154457092285156
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_full,17,6-member N,"1,9,5,4,3,2",0.13024330139160156
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_full,17,5-member N,"6,5,9,8,7",1.9737133979797363
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_full,17,6-member N,"17,18,22,10,11,13",0.11949348449707031
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_full,17,"5-member N,O","1,2,3,4,5",-0.36124086380004883
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_full,17,"5-member N,O","13,12,17,16,14",-0.6346611976623535
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_full,17,6-member N,"1,7,6,4,3,2",0.1441173553466797
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_full,17,6-member N,"1,15,14,12,3,2",0.9730701446533203
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_full,17,6-member N,"1,12,10,5,4,2",0.491668701171875
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_full,17,5-member N,"6,5,4,8,7",0.07796955108642578
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_full,17,5-member N,"6,4,3,8,7",1.4718623161315918
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_full,53,5-member N,"0,1,2,7,8",-0.5572865009307861
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_full,53,6-member N,"3,4,5,6,7,2",-1.7751033306121826
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_full,53,5-member N,"6,5,9,8,7",1.0409650802612305
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_full,53,6-member N,"10,11,12,13,8,9",0.19515228271484375
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_full,53,6-member N,"1,9,5,4,3,2",0.682854175567627
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_full,53,6-member N,"6,7,8,9,10,5",-1.3124504089355469
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_full,53,6-member N,"1,8,6,4,3,2",1.1912755966186523
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_full,53,6-member N,"0,6,5,3,2,1",-0.11876392364501953
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_full,53,6-member N,"1,7,5,4,3,2",0.765528678894043
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_full,53,5-member N,"1,2,3,4,5",0.7324302196502686
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_full,53,6-member N,"0,7,5,4,2,1",-1.5422043800354004
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_full,53,5-member N,"4,3,7,6,5",-0.9999825954437256
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_full,53,5-member N,"5,4,8,7,6",0.4145474433898926
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_full,53,6-member N,"1,9,5,4,3,2",-0.4396662712097168
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_full,53,5-member N,"6,5,9,8,7",2.4171204566955566
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_full,53,6-member N,"17,18,22,10,11,13",-0.45652151107788086
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_full,53,"5-member N,O","1,2,3,4,5",0.04427146911621094
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_full,53,"5-member N,O","13,12,17,16,14",0.3871912956237793
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_full,53,6-member N,"1,7,6,4,3,2",0.7553768157958984
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_full,53,6-member N,"1,15,14,12,3,2",0.9623823165893555
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_full,53,6-member N,"1,12,10,5,4,2",-0.12110757827758789
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_full,53,5-member N,"6,5,4,8,7",0.42252278327941895
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_full,53,5-member N,"6,4,3,8,7",1.3391978740692139
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_no_CC,17,5-member N,"0,1,2,7,8",-2.001920700073242
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_no_CC,17,6-member N,"3,4,5,6,7,2",-1.227388858795166
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_no_CC,17,5-member N,"6,5,9,8,7",0.053194522857666016
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_no_CC,17,6-member N,"10,11,12,13,8,9",0.5852770805358887
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_no_CC,17,6-member N,"1,9,5,4,3,2",1.513420820236206
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_no_CC,17,6-member N,"6,7,8,9,10,5",-2.181044816970825
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_no_CC,17,6-member N,"1,8,6,4,3,2",0.0553889274597168
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_no_CC,17,6-member N,"0,6,5,3,2,1",-1.360417366027832
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_no_CC,17,6-member N,"1,7,5,4,3,2",-1.5057573318481445
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_no_CC,17,5-member N,"1,2,3,4,5",1.2959296703338623
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_no_CC,17,6-member N,"0,7,5,4,2,1",-1.419637680053711
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_no_CC,17,5-member N,"4,3,7,6,5",-0.8699145317077637
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_no_CC,17,5-member N,"5,4,8,7,6",0.39386558532714844
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_no_CC,17,6-member N,"1,9,5,4,3,2",0.7040576934814453
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_no_CC,17,5-member N,"6,5,9,8,7",1.1279635429382324
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_no_CC,17,6-member N,"17,18,22,10,11,13",0.14583683013916016
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_no_CC,17,"5-member N,O","1,2,3,4,5",0.34627628326416016
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_no_CC,17,"5-member N,O","13,12,17,16,14",0.4216604232788086
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_no_CC,17,6-member N,"1,7,6,4,3,2",0.26782941818237305
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_no_CC,17,6-member N,"1,15,14,12,3,2",0.4738912582397461
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_no_CC,17,6-member N,"1,12,10,5,4,2",1.557176113128662
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_no_CC,17,5-member N,"6,5,4,8,7",-1.1298794746398926
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_no_CC,17,5-member N,"6,4,3,8,7",1.497035026550293
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_no_CC,53,5-member N,"0,1,2,7,8",0.16893744468688965
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_no_CC,53,6-member N,"3,4,5,6,7,2",-0.1310882568359375
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_no_CC,53,5-member N,"6,5,9,8,7",0.4671931266784668
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_no_CC,53,6-member N,"10,11,12,13,8,9",1.703726053237915
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_no_CC,53,6-member N,"1,9,5,4,3,2",1.2050390243530273
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_no_CC,53,6-member N,"6,7,8,9,10,5",0.8172941207885742
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_no_CC,53,6-member N,"1,8,6,4,3,2",5.827014803886414
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_no_CC,53,6-member N,"0,6,5,3,2,1",2.049499750137329
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_no_CC,53,6-member N,"1,7,5,4,3,2",2.21298885345459
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_no_CC,53,5-member N,"1,2,3,4,5",5.7275320291519165
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_no_CC,53,6-member N,"0,7,5,4,2,1",2.9591705799102783
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_no_CC,53,5-member N,"4,3,7,6,5",-1.8050854206085205
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_no_CC,53,5-member N,"5,4,8,7,6",-0.22167110443115234
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_no_CC,53,6-member N,"1,9,5,4,3,2",-1.1703052520751953
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_no_CC,53,5-member N,"6,5,9,8,7",1.9709303379058838
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_no_CC,53,6-member N,"17,18,22,10,11,13",-0.3445611000061035
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_no_CC,53,"5-member N,O","1,2,3,4,5",1.7926895320415497
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_no_CC,53,"5-member N,O","13,12,17,16,14",2.0263532400131226
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_no_CC,53,6-member N,"1,7,6,4,3,2",2.19011127948761
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_no_CC,53,6-member N,"1,15,14,12,3,2",3.436972141265869
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_no_CC,53,6-member N,"1,12,10,5,4,2",0.5790107250213623
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_no_CC,53,5-member N,"6,5,4,8,7",1.1784489154815674
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_no_CC,53,5-member N,"6,4,3,8,7",0.7164051532745361
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_graph,17,5-member N,"0,1,2,7,8",-0.771395206451416
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_graph,17,6-member N,"3,4,5,6,7,2",-1.86138916015625
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_graph,17,5-member N,"6,5,9,8,7",0.9746201038360596
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_graph,17,6-member N,"10,11,12,13,8,9",-0.735410213470459
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_graph,17,6-member N,"1,9,5,4,3,2",-0.3148465156555176
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_graph,17,6-member N,"6,7,8,9,10,5",-0.9660427570343018
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_graph,17,6-member N,"1,8,6,4,3,2",3.632546544075012
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_graph,17,6-member N,"0,6,5,3,2,1",0.10282135009765625
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_graph,17,6-member N,"1,7,5,4,3,2",1.5288701057434082
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_graph,17,5-member N,"1,2,3,4,5",3.895347535610199
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_graph,17,6-member N,"0,7,5,4,2,1",1.0067371129989624
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_graph,17,5-member N,"4,3,7,6,5",-2.532094120979309
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_graph,17,5-member N,"5,4,8,7,6",0.2407398223876953
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_graph,17,6-member N,"1,9,5,4,3,2",-1.473475456237793
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_graph,17,5-member N,"6,5,9,8,7",3.3077744245529175
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_graph,17,6-member N,"17,18,22,10,11,13",-0.04107093811035156
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_graph,17,"5-member N,O","1,2,3,4,5",0.7697734832763672
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_graph,17,"5-member N,O","13,12,17,16,14",0.7309286594390869
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_graph,17,6-member N,"1,7,6,4,3,2",1.4971791505813599
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_graph,17,6-member N,"1,15,14,12,3,2",4.451350450515747
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_graph,17,6-member N,"1,12,10,5,4,2",-0.18402814865112305
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_graph,17,5-member N,"6,5,4,8,7",0.07666587829589844
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_graph,17,5-member N,"6,4,3,8,7",0.6625888347625732
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_graph,53,5-member N,"0,1,2,7,8",-1.373083472251892
+release-46,GFFGJBXGBJISGV,"(7,9H-)Adenine",GINE_graph,53,6-member N,"3,4,5,6,7,2",-2.6502774953842163
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_graph,53,5-member N,"6,5,9,8,7",0.5088911056518555
+release-67,LTFMZDNNPPEQNG,1H-5'-Deoxyguanylic acid,GINE_graph,53,6-member N,"10,11,12,13,8,9",0.3229546546936035
+release-70,GFFGJBXGBJISGV,1H-9H-Adenine (protonated),GINE_graph,53,6-member N,"1,9,5,4,3,2",-0.16072702407836914
+release-93,CKTSBUTUHBMZGZ,2'-Deoxycytidine,GINE_graph,53,6-member N,"6,7,8,9,10,5",-0.9587502479553223
+release-109,ZFTBZKVVGZNMJR,3H-5-Chlorouracil (anion),GINE_graph,53,6-member N,"1,8,6,4,3,2",2.4532437324523926
+release-112,OPTASPLRGRRNAP,3H-Cytosine,GINE_graph,53,6-member N,"0,6,5,3,2,1",-0.11194515228271484
+release-113,OPTASPLRGRRNAP,3H-Cytosine (anion),GINE_graph,53,6-member N,"1,7,5,4,3,2",1.209683895111084
+release-130,XLSZMDLNRCVEIJ,4-Methylimidazole,GINE_graph,53,5-member N,"1,2,3,4,5",4.805130869150162
+release-144,ZFTBZKVVGZNMJR,5-Chlorouracil,GINE_graph,53,6-member N,"0,7,5,4,2,1",0.5462040901184082
+release-146,LRUDIIUSNGCQKF,5-Methylbenzotriazole,GINE_graph,53,5-member N,"4,3,7,6,5",-1.7059102058410645
+release-147,LRUDIIUSNGCQKF,5-Methylbenzotriazole (anion),GINE_graph,53,5-member N,"5,4,8,7,6",0.11668777465820312
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_graph,53,6-member N,"1,9,5,4,3,2",-2.4430131912231445
+release-156,GFFGJBXGBJISGV,Adenine (anion),GINE_graph,53,5-member N,"6,5,9,8,7",4.153560757637024
+release-208,SPFYMRJSYKOXGV,Enrofloxacin,GINE_graph,53,6-member N,"17,18,22,10,11,13",-0.0630960464477539
+release-254,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole,GINE_graph,53,"5-member N,O","1,2,3,4,5",1.0224421918392181
+release-255,GXPIUNZCALHVBA,N-(4)-Acetylsulfamethoxazole (anion),GINE_graph,53,"5-member N,O","13,12,17,16,14",-0.7669186592102051
+release-293,IQFYYKKMVGJFEH,Thymidine,GINE_graph,53,6-member N,"1,7,6,4,3,2",1.4091811180114746
+release-294,IQFYYKKMVGJFEH,Thymidine (anion),GINE_graph,53,6-member N,"1,15,14,12,3,2",2.796567916870117
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_graph,53,6-member N,"1,12,10,5,4,2",1.3437628746032715
+release-326,RYYVLZVUVIJVGH,Caffeine,GINE_graph,53,5-member N,"6,5,4,8,7",0.4415426254272461
+release-365,HYZJCKYKOHLVJF,benzimidazole,GINE_graph,53,5-member N,"6,4,3,8,7",0.880183219909668
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_full,17,5-member O,"0,1,2,3,5",1.1909294128417969
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_full,17,5-member N,"5,4,3,7,6",1.2757353782653809
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_full,17,5-member N,"0,1,2,3,4",0.5940485000610352
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_full,17,6-member N,"10,11,12,13,2,3",0.2836723327636719
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_full,17,6-member N,"3,8,7,6,5,4",-0.40202149748802185
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_full,17,5-member N,"4,3,7,6,5",-0.09414148330688477
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_full,17,5-member N,"4,3,7,6,5",0.2860269546508789
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_full,17,6-member N,"1,15,13,4,3,2",1.6043405532836914
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_full,17,5-member N,"5,4,3,7,6",0.33423423767089844
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_full,17,6-member N,"7,8,9,11,5,6",1.5361289978027344
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_full,17,6-member N,"10,12,16,17,18,9",0.8294939994812012
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_full,17,5-member N,"15,14,18,17,16",1.795675277709961
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_full,17,"5-member N,O","1,2,3,4,5",-0.027894973754882812
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_full,17,"5-member N,O","1,2,3,15,16",0.2232670783996582
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_full,17,6-member N,"7,8,9,11,12,6",-0.20839309692382812
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_full,17,6-member N,"7,8,9,11,12,6",-0.4403045177459717
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_full,17,6-member N,"14,15,16,17,18,13",0.8849334716796875
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_full,17,"5-member N,S","1,2,3,4,5",0.7301156520843506
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_full,17,"5-member N,S","1,2,3,4,5",0.4616358280181885
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_full,17,"5-member N,O","0,1,2,3,4",3.5249924659729004
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_full,17,5-member O,"1,2,3,4,5",2.851015090942383
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_full,17,6-member N,"7,8,9,11,5,6",0.08867549896240234
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_full,17,6-member N,"7,8,9,11,5,6",0.49651408195495605
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_full,17,6-member N,"2,12,7,5,4,3",-0.25528430938720703
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_full,17,6-member N,"2,12,7,5,4,3",0.8658180236816406
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_full,53,5-member O,"0,1,2,3,5",0.9217801094055176
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_full,53,5-member N,"5,4,3,7,6",0.8265445232391357
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_full,53,5-member N,"0,1,2,3,4",0.15693092346191406
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_full,53,6-member N,"10,11,12,13,2,3",0.4757990837097168
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_full,53,6-member N,"3,8,7,6,5,4",0.1984844207763672
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_full,53,5-member N,"4,3,7,6,5",-2.154980421066284
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_full,53,5-member N,"4,3,7,6,5",-1.153787612915039
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_full,53,6-member N,"1,15,13,4,3,2",1.8166370391845703
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_full,53,5-member N,"5,4,3,7,6",0.1792306900024414
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_full,53,6-member N,"7,8,9,11,5,6",-0.32895898818969727
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_full,53,6-member N,"10,12,16,17,18,9",0.4302201271057129
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_full,53,5-member N,"15,14,18,17,16",2.277409076690674
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_full,53,"5-member N,O","1,2,3,4,5",0.9842772483825684
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_full,53,"5-member N,O","1,2,3,15,16",0.6515049934387207
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_full,53,6-member N,"7,8,9,11,12,6",-0.9740085601806641
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_full,53,6-member N,"7,8,9,11,12,6",-0.9606304168701172
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_full,53,6-member N,"14,15,16,17,18,13",0.21587324142456055
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_full,53,"5-member N,S","1,2,3,4,5",1.1657440662384033
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_full,53,"5-member N,S","1,2,3,4,5",3.0236276984214783
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_full,53,"5-member N,O","0,1,2,3,4",3.670059084892273
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_full,53,5-member O,"1,2,3,4,5",3.502746105194092
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_full,53,6-member N,"7,8,9,11,5,6",-0.650965690612793
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_full,53,6-member N,"7,8,9,11,5,6",-0.3705911636352539
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_full,53,6-member N,"2,12,7,5,4,3",-0.6230020523071289
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_full,53,6-member N,"2,12,7,5,4,3",-0.5525548458099365
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_no_CC,17,5-member O,"0,1,2,3,5",-1.635301113128662
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_no_CC,17,5-member N,"5,4,3,7,6",0.5186262130737305
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_no_CC,17,5-member N,"0,1,2,3,4",0.23861265182495117
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_no_CC,17,6-member N,"10,11,12,13,2,3",-0.03338336944580078
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_no_CC,17,6-member N,"3,8,7,6,5,4",-1.6526988744735718
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_no_CC,17,5-member N,"4,3,7,6,5",0.7486481666564941
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_no_CC,17,5-member N,"4,3,7,6,5",1.304943561553955
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_no_CC,17,6-member N,"1,15,13,4,3,2",0.8762969970703125
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_no_CC,17,5-member N,"5,4,3,7,6",0.303774356842041
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_no_CC,17,6-member N,"7,8,9,11,5,6",0.2716221809387207
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_no_CC,17,6-member N,"10,12,16,17,18,9",0.3667144775390625
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_no_CC,17,5-member N,"15,14,18,17,16",0.6032109260559082
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_no_CC,17,"5-member N,O","1,2,3,4,5",0.45673084259033203
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_no_CC,17,"5-member N,O","1,2,3,15,16",0.18900632858276367
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_no_CC,17,6-member N,"7,8,9,11,12,6",-1.8189001083374023
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_no_CC,17,6-member N,"7,8,9,11,12,6",-2.2525672912597656
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_no_CC,17,6-member N,"14,15,16,17,18,13",-1.5232305526733398
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_no_CC,17,"5-member N,S","1,2,3,4,5",-0.708838701248169
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_no_CC,17,"5-member N,S","1,2,3,4,5",0.0058138370513916016
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_no_CC,17,"5-member N,O","0,1,2,3,4",3.4184325337409973
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_no_CC,17,5-member O,"1,2,3,4,5",1.9656548500061035
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_no_CC,17,6-member N,"7,8,9,11,5,6",-0.5183343887329102
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_no_CC,17,6-member N,"7,8,9,11,5,6",0.7212891578674316
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_no_CC,17,6-member N,"2,12,7,5,4,3",0.3158740997314453
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_no_CC,17,6-member N,"2,12,7,5,4,3",1.0981860160827637
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_no_CC,53,5-member O,"0,1,2,3,5",-0.49793171882629395
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_no_CC,53,5-member N,"5,4,3,7,6",0.17049682140350342
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_no_CC,53,5-member N,"0,1,2,3,4",-0.0013103485107421875
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_no_CC,53,6-member N,"10,11,12,13,2,3",1.38411545753479
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_no_CC,53,6-member N,"3,8,7,6,5,4",0.09726406633853912
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_no_CC,53,5-member N,"4,3,7,6,5",-0.44800567626953125
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_no_CC,53,5-member N,"4,3,7,6,5",0.5786187648773193
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_no_CC,53,6-member N,"1,15,13,4,3,2",2.5548410415649414
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_no_CC,53,5-member N,"5,4,3,7,6",0.6913490295410156
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_no_CC,53,6-member N,"7,8,9,11,5,6",-0.019939661026000977
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_no_CC,53,6-member N,"10,12,16,17,18,9",0.7239503860473633
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_no_CC,53,5-member N,"15,14,18,17,16",1.1101300716400146
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_no_CC,53,"5-member N,O","1,2,3,4,5",0.8249969482421875
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_no_CC,53,"5-member N,O","1,2,3,15,16",0.11511421203613281
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_no_CC,53,6-member N,"7,8,9,11,12,6",-0.20156383514404297
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_no_CC,53,6-member N,"7,8,9,11,12,6",-0.10322380065917969
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_no_CC,53,6-member N,"14,15,16,17,18,13",1.2741475105285645
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_no_CC,53,"5-member N,S","1,2,3,4,5",2.982409954071045
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_no_CC,53,"5-member N,S","1,2,3,4,5",1.954449087381363
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_no_CC,53,"5-member N,O","0,1,2,3,4",2.240963749587536
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_no_CC,53,5-member O,"1,2,3,4,5",5.832521736621857
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_no_CC,53,6-member N,"7,8,9,11,5,6",-0.4798717498779297
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_no_CC,53,6-member N,"7,8,9,11,5,6",-0.38979506492614746
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_no_CC,53,6-member N,"2,12,7,5,4,3",-0.11093759536743164
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_no_CC,53,6-member N,"2,12,7,5,4,3",0.2383747100830078
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_graph,17,5-member O,"0,1,2,3,5",1.8607943058013916
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_graph,17,5-member N,"5,4,3,7,6",0.345011830329895
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_graph,17,5-member N,"0,1,2,3,4",-0.7033076286315918
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_graph,17,6-member N,"10,11,12,13,2,3",-0.8486909866333008
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_graph,17,6-member N,"3,8,7,6,5,4",0.5942735522985458
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_graph,17,5-member N,"4,3,7,6,5",-2.717758893966675
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_graph,17,5-member N,"4,3,7,6,5",-0.52545166015625
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_graph,17,6-member N,"1,15,13,4,3,2",1.448540210723877
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_graph,17,5-member N,"5,4,3,7,6",-0.24622821807861328
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_graph,17,6-member N,"7,8,9,11,5,6",-0.9982573986053467
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_graph,17,6-member N,"10,12,16,17,18,9",0.9741544723510742
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_graph,17,5-member N,"15,14,18,17,16",0.8800513744354248
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_graph,17,"5-member N,O","1,2,3,4,5",0.20705318450927734
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_graph,17,"5-member N,O","1,2,3,15,16",0.1856694221496582
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_graph,17,6-member N,"7,8,9,11,12,6",-1.834864616394043
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_graph,17,6-member N,"7,8,9,11,12,6",-2.3235013484954834
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_graph,17,6-member N,"14,15,16,17,18,13",0.40080881118774414
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_graph,17,"5-member N,S","1,2,3,4,5",-0.2215559482574463
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_graph,17,"5-member N,S","1,2,3,4,5",-0.38213467597961426
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_graph,17,"5-member N,O","0,1,2,3,4",2.4900465607643127
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_graph,17,5-member O,"1,2,3,4,5",3.5060911178588867
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_graph,17,6-member N,"7,8,9,11,5,6",0.08769559860229492
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_graph,17,6-member N,"7,8,9,11,5,6",-0.6336791515350342
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_graph,17,6-member N,"2,12,7,5,4,3",0.18386030197143555
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_graph,17,6-member N,"2,12,7,5,4,3",-0.6045553684234619
+release-29,VAYTZRYEBVHVLE,vinylene carbonate,GINE_graph,53,5-member O,"0,1,2,3,5",1.477959394454956
+release-68,MKUXAQIIEYXACX,1H-7H-Aciclovir (protonated),GINE_graph,53,5-member N,"5,4,3,7,6",0.770017147064209
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_graph,53,5-member N,"0,1,2,3,4",0.2165207862854004
+release-71,MKUXAQIIEYXACX,1H-Aciclovir,GINE_graph,53,6-member N,"10,11,12,13,2,3",0.3785228729248047
+release-97,NTOPKICPEQUPPH,2-Isopropyl-3-methoxypyrazine (IPMP),GINE_graph,53,6-member N,"3,8,7,6,5,4",0.3975865840911865
+release-139,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole",GINE_graph,53,5-member N,"4,3,7,6,5",-2.6727330684661865
+release-140,MVPKIPGHRNIOPT,"5,6-Dimethylbenzotriazole (anion)",GINE_graph,53,5-member N,"4,3,7,6,5",-0.5621871948242188
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_graph,53,6-member N,"1,15,13,4,3,2",2.647144317626953
+release-152,MKUXAQIIEYXACX,Aciclovir (anion),GINE_graph,53,5-member N,"5,4,3,7,6",-0.030930519104003906
+release-216,DPSPPJIUMHPXMA,Flumequine,GINE_graph,53,6-member N,"7,8,9,11,5,6",-2.0428030490875244
+release-217,DPSPPJIUMHPXMA,Flumequine (anion),GINE_graph,53,6-member N,"10,12,16,17,18,9",-1.4897222518920898
+release-230,NFYQSNJGHMJTRQ,Indigotrisulfonate,GINE_graph,53,5-member N,"15,14,18,17,16",0.8028244972229004
+release-289,JLKIGFTWXXRPMT,Sulfamethoxazole,GINE_graph,53,"5-member N,O","1,2,3,4,5",0.9374017715454102
+release-290,JLKIGFTWXXRPMT,Sulfamethoxazole (anion),GINE_graph,53,"5-member N,O","1,2,3,15,16",0.08244132995605469
+release-304,IEDVJHCEMCRBQM,Trimethoprim (monoprotonated),GINE_graph,53,6-member N,"7,8,9,11,12,6",-0.7867250442504883
+release-305,IEDVJHCEMCRBQM,Trimethoprim (diprotonated),GINE_graph,53,6-member N,"7,8,9,11,12,6",-0.5288105010986328
+release-306,IEDVJHCEMCRBQM,Trimethoprim,GINE_graph,53,6-member N,"14,15,16,17,18,13",1.0803236961364746
+release-357,VZWOXDYRBDIHMA,2-methylthiazole,GINE_graph,53,"5-member N,S","1,2,3,4,5",1.9929498434066772
+release-358,JFBXSNFENTXBSX,2-methylthiazole-4-carboxamide,GINE_graph,53,"5-member N,S","1,2,3,4,5",0.914494514465332
+release-377,VAELWSLNTRVXQS,oxazole-4-carboxamide,GINE_graph,53,"5-member N,O","0,1,2,3,4",3.0437950491905212
+W26-030,GSNUFIFRDBKVIE,"2,5-dimethylfuran",GINE_graph,53,5-member O,"1,2,3,4,5",5.5805429220199585
+W26-119,GSDSWSVVBLHKDQ,levofloxacin (-1),GINE_graph,53,6-member N,"7,8,9,11,5,6",-1.2970690727233887
+W26-121,GSDSWSVVBLHKDQ,levofloxacin (+1),GINE_graph,53,6-member N,"7,8,9,11,5,6",-1.282430648803711
+W26-122,OGJPXUAPXNRGGI,norfloxacin (-1),GINE_graph,53,6-member N,"2,12,7,5,4,3",-0.7805747985839844
+W26-124,OGJPXUAPXNRGGI,norfloxacin (+1),GINE_graph,53,6-member N,"2,12,7,5,4,3",-1.1612262725830078
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_full,17,6-member N,"1,7,6,4,3,2",-1.8194332122802734
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_full,17,6-member N,"1,7,5,4,3,2",0.10303211212158203
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_full,17,6-member N,"1,7,6,4,3,2",-1.5965089797973633
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_full,17,6-member N,"1,7,6,4,3,2",0.23470735549926758
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_full,17,6-member N,"0,6,5,3,2,1",-1.5952658653259277
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_full,17,6-member N,"1,6,5,4,3,2",-2.3200092911720276
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_full,17,5-member N,"7,6,5,9,8",0.6797056198120117
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_full,17,5-member N,"6,5,9,8,7",0.12337064743041992
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_full,17,6-member N,"10,11,12,13,8,9",0.6251392364501953
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_full,17,6-member N,"1,6,5,4,3,2",-0.786590576171875
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_full,17,6-member N,"1,7,6,4,3,2",-2.040605902671814
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_full,17,6-member N,"1,7,6,4,3,2",-1.9220538139343262
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_full,17,5-member N,"6,5,13,8,7",-1.7249135971069336
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_full,17,6-member N,"9,10,11,12,13,8",-2.5039453506469727
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_full,17,5-member N,"4,5,6,7,12",0.07803964614868164
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_full,17,"5-member N,O","1,2,3,4,5",-2.4825689792633057
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_full,17,6-member N,"1,7,6,4,3,2",1.5202946662902832
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_full,17,6-member N,"3,8,7,6,5,4",-2.8307206630706787
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_full,17,"5-member N,S","6,4,3,8,7",-3.285308003425598
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_full,17,5-member O,"3,4,5,6,7",-0.4607834815979004
+release-372,SIKJAQJRHWYJAI,indole,GINE_full,17,5-member N,"6,4,3,8,7",0.9122743606567383
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_full,17,5-member O,"0,1,2,3,4",5.814263999462128
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_full,53,6-member N,"1,7,6,4,3,2",2.537914514541626
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_full,53,6-member N,"1,7,5,4,3,2",2.9996557235717773
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_full,53,6-member N,"1,7,6,4,3,2",1.9395354986190796
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_full,53,6-member N,"1,7,6,4,3,2",3.9574315547943115
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_full,53,6-member N,"0,6,5,3,2,1",0.533552885055542
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_full,53,6-member N,"1,6,5,4,3,2",-1.3986918926239014
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_full,53,5-member N,"7,6,5,9,8",1.7099146842956543
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_full,53,5-member N,"6,5,9,8,7",0.6414272785186768
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_full,53,6-member N,"10,11,12,13,8,9",-0.043801307678222656
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_full,53,6-member N,"1,6,5,4,3,2",-0.24573373794555664
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_full,53,6-member N,"1,7,6,4,3,2",-0.8462101221084595
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_full,53,6-member N,"1,7,6,4,3,2",-0.6757938861846924
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_full,53,5-member N,"6,5,13,8,7",-1.169722318649292
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_full,53,6-member N,"9,10,11,12,13,8",-3.238978862762451
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_full,53,5-member N,"4,5,6,7,12",-0.27249574661254883
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_full,53,"5-member N,O","1,2,3,4,5",1.893310397863388
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_full,53,6-member N,"1,7,6,4,3,2",4.592172175645828
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_full,53,6-member N,"3,8,7,6,5,4",-3.5076100826263428
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_full,53,"5-member N,S","6,4,3,8,7",-1.514625906944275
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_full,53,5-member O,"3,4,5,6,7",0.8299975395202637
+release-372,SIKJAQJRHWYJAI,indole,GINE_full,53,5-member N,"6,4,3,8,7",2.1002275943756104
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_full,53,5-member O,"0,1,2,3,4",6.2359223663806915
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_no_CC,17,6-member N,"1,7,6,4,3,2",-2.4912296533584595
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_no_CC,17,6-member N,"1,7,5,4,3,2",0.5441017150878906
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_no_CC,17,6-member N,"1,7,6,4,3,2",-0.6705989837646484
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_no_CC,17,6-member N,"1,7,6,4,3,2",0.27825069427490234
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_no_CC,17,6-member N,"0,6,5,3,2,1",-0.7960596084594727
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_no_CC,17,6-member N,"1,6,5,4,3,2",-2.8790740966796875
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_no_CC,17,5-member N,"7,6,5,9,8",0.2398585081100464
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_no_CC,17,5-member N,"6,5,9,8,7",0.5562858581542969
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_no_CC,17,6-member N,"10,11,12,13,8,9",-0.6609482765197754
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_no_CC,17,6-member N,"1,6,5,4,3,2",-2.1698474884033203
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_no_CC,17,6-member N,"1,7,6,4,3,2",-2.9924988746643066
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_no_CC,17,6-member N,"1,7,6,4,3,2",-2.6912192702293396
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_no_CC,17,5-member N,"6,5,13,8,7",-2.6397154331207275
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_no_CC,17,6-member N,"9,10,11,12,13,8",-3.537493944168091
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_no_CC,17,5-member N,"4,5,6,7,12",0.6695594787597656
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_no_CC,17,"5-member N,O","1,2,3,4,5",-1.9022741317749023
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_no_CC,17,6-member N,"1,7,6,4,3,2",0.9387063980102539
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_no_CC,17,6-member N,"3,8,7,6,5,4",-2.2049505710601807
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_no_CC,17,"5-member N,S","6,4,3,8,7",-0.483853816986084
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_no_CC,17,5-member O,"3,4,5,6,7",-0.6767683029174805
+release-372,SIKJAQJRHWYJAI,indole,GINE_no_CC,17,5-member N,"6,4,3,8,7",4.365406632423401
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_no_CC,17,5-member O,"0,1,2,3,4",5.992110371589661
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_no_CC,53,6-member N,"1,7,6,4,3,2",-1.969672441482544
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_no_CC,53,6-member N,"1,7,5,4,3,2",-0.9237332344055176
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_no_CC,53,6-member N,"1,7,6,4,3,2",-1.9524433612823486
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_no_CC,53,6-member N,"1,7,6,4,3,2",-0.9024410247802734
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_no_CC,53,6-member N,"0,6,5,3,2,1",-3.1874144077301025
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_no_CC,53,6-member N,"1,6,5,4,3,2",-1.7914977073669434
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_no_CC,53,5-member N,"7,6,5,9,8",1.1804018318653107
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_no_CC,53,5-member N,"6,5,9,8,7",0.16693496704101562
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_no_CC,53,6-member N,"10,11,12,13,8,9",0.007631778717041016
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_no_CC,53,6-member N,"1,6,5,4,3,2",-0.7512454986572266
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_no_CC,53,6-member N,"1,7,6,4,3,2",-1.4264848232269287
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_no_CC,53,6-member N,"1,7,6,4,3,2",-1.6003780364990234
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_no_CC,53,5-member N,"6,5,13,8,7",-0.5598233938217163
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_no_CC,53,6-member N,"9,10,11,12,13,8",-2.820750117301941
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_no_CC,53,5-member N,"4,5,6,7,12",0.3378124237060547
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_no_CC,53,"5-member N,O","1,2,3,4,5",1.095121145248413
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_no_CC,53,6-member N,"1,7,6,4,3,2",3.441964626312256
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_no_CC,53,6-member N,"3,8,7,6,5,4",-2.880374848842621
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_no_CC,53,"5-member N,S","6,4,3,8,7",-2.629113554954529
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_no_CC,53,5-member O,"3,4,5,6,7",-0.23540878295898438
+release-372,SIKJAQJRHWYJAI,indole,GINE_no_CC,53,5-member N,"6,4,3,8,7",1.6996784210205078
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_no_CC,53,5-member O,"0,1,2,3,4",6.51231649518013
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_graph,17,6-member N,"1,7,6,4,3,2",0.910279393196106
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_graph,17,6-member N,"1,7,5,4,3,2",4.311078190803528
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_graph,17,6-member N,"1,7,6,4,3,2",1.8381524085998535
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_graph,17,6-member N,"1,7,6,4,3,2",4.913283348083496
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_graph,17,6-member N,"0,6,5,3,2,1",1.469148874282837
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_graph,17,6-member N,"1,6,5,4,3,2",-3.019750475883484
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_graph,17,5-member N,"7,6,5,9,8",-0.6230376958847046
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_graph,17,5-member N,"6,5,9,8,7",0.28287553787231445
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_graph,17,6-member N,"10,11,12,13,8,9",-0.026275157928466797
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_graph,17,6-member N,"1,6,5,4,3,2",-0.3410918712615967
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_graph,17,6-member N,"1,7,6,4,3,2",-0.6451327800750732
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_graph,17,6-member N,"1,7,6,4,3,2",-0.7144203186035156
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_graph,17,5-member N,"6,5,13,8,7",-2.5553354024887085
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_graph,17,6-member N,"9,10,11,12,13,8",-2.3235169649124146
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_graph,17,5-member N,"4,5,6,7,12",-0.017686843872070312
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_graph,17,"5-member N,O","1,2,3,4,5",1.2355868816375732
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_graph,17,6-member N,"1,7,6,4,3,2",3.570977047085762
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_graph,17,6-member N,"3,8,7,6,5,4",-3.734186291694641
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_graph,17,"5-member N,S","6,4,3,8,7",-2.3773339986801147
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_graph,17,5-member O,"3,4,5,6,7",0.735407829284668
+release-372,SIKJAQJRHWYJAI,indole,GINE_graph,17,5-member N,"6,4,3,8,7",1.9009699821472168
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_graph,17,5-member O,"0,1,2,3,4",5.018301367759705
+release-53,JSDBKAHWADVXFU,"1,3-Dimethyluracil",GINE_graph,53,6-member N,"1,7,6,4,3,2",-0.17618441581726074
+release-54,ISAKRJDGNUQOIC,"1,3-H Uracil (anion)",GINE_graph,53,6-member N,"1,7,5,4,3,2",2.083839178085327
+release-56,RWQNBRDOKXIBIV,"1,3H-Thymine",GINE_graph,53,6-member N,"1,7,6,4,3,2",-0.9092099666595459
+release-57,RWQNBRDOKXIBIV,"1,3H-Thymine (anion)",GINE_graph,53,6-member N,"1,7,6,4,3,2",2.952674388885498
+release-58,ISAKRJDGNUQOIC,"1,3H-Uracil",GINE_graph,53,6-member N,"0,6,5,3,2,1",-1.1822876930236816
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_graph,53,6-member N,"1,6,5,4,3,2",-2.7992635369300842
+release-65,OLXZPDWKRNYJJZ,1H-2'-Deoxyadenosine (protonated),GINE_graph,53,5-member N,"7,6,5,9,8",-0.438141405582428
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_graph,53,5-member N,"6,5,9,8,7",-0.11866283416748047
+release-66,YKBGVTZYEHREMT,1H-2'-Deoxyguanosine,GINE_graph,53,6-member N,"10,11,12,13,8,9",-0.41939878463745117
+release-82,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine",GINE_graph,53,6-member N,"1,6,5,4,3,2",-1.0034608840942383
+release-83,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (monoprotonated)",GINE_graph,53,6-member N,"1,7,6,4,3,2",-1.207322597503662
+release-84,RXYIYUOOCZCTQP,"2,4-Diamino-5-methylpyrimidine (diprotonated)",GINE_graph,53,6-member N,"1,7,6,4,3,2",-1.7194721698760986
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_graph,53,5-member N,"6,5,13,8,7",-1.6261909008026123
+release-92,OLXZPDWKRNYJJZ,2'-Deoxyadenosine,GINE_graph,53,6-member N,"9,10,11,12,13,8",-3.2855074405670166
+release-102,OCDGBSUVYYVKQZ,3-(Dimethylaminomethyl)indole,GINE_graph,53,5-member N,"4,5,6,7,12",0.5720229148864746
+release-106,FICAQKBMCKEFDI,"3,5-Dimethylisoxazole",GINE_graph,53,"5-member N,O","1,2,3,4,5",1.1875495910644531
+release-148,GYOZYWVXFNDGLU,5'-Thymidylic acid,GINE_graph,53,6-member N,"1,7,6,4,3,2",1.0191013813018799
+release-286,ODCWYMIRDDJXKW,Simazine,GINE_graph,53,6-member N,"3,8,7,6,5,4",-3.5791162252426147
+release-350,IOJUPLGTWVMSFF,"1,3-benzothiazole",GINE_graph,53,"5-member N,S","6,4,3,8,7",-0.353274941444397
+release-370,SKSFHXVDHVKIBN,furfuryl-methyl-sulfide,GINE_graph,53,5-member O,"3,4,5,6,7",0.5636544227600098
+release-372,SIKJAQJRHWYJAI,indole,GINE_graph,53,5-member N,"6,4,3,8,7",4.3181140422821045
+W26-037,RNKXUVJWMOMTHV,"furan-3,4-diyldimethanol",GINE_graph,53,5-member O,"0,1,2,3,4",4.76897120475769
